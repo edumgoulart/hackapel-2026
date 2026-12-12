@@ -1,0 +1,725 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="ESCOLAS_MUNICIPAIS" id="ESCOLAS_MUNICIPAIS">
+	<SimpleField name="OBJECTID_1" type="int"></SimpleField>
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="NOME" type="string"></SimpleField>
+	<SimpleField name="CODIGO" type="int"></SimpleField>
+	<SimpleField name="CODLOG" type="int"></SimpleField>
+	<SimpleField name="NUM" type="int"></SimpleField>
+	<SimpleField name="ENDERECO1" type="string"></SimpleField>
+	<SimpleField name="id" type="float"></SimpleField>
+	<SimpleField name="nome_1" type="string"></SimpleField>
+	<SimpleField name="log" type="float"></SimpleField>
+	<SimpleField name="num_1" type="string"></SimpleField>
+	<SimpleField name="cod_prv_1" type="string"></SimpleField>
+	<SimpleField name="POINT_X" type="float"></SimpleField>
+	<SimpleField name="POINT_Y" type="float"></SimpleField>
+</Schema>
+<Folder><name>ESCOLAS_MUNICIPAIS</name>
+  <Placemark id="ESCOLAS_MUNICIPAIS.1">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">1</SimpleData>
+		<SimpleData name="OBJECTID">1</SimpleData>
+		<SimpleData name="NOME">AFONSO VIZEU</SimpleData>
+		<SimpleData name="CODIGO">1</SimpleData>
+		<SimpleData name="CODLOG">1953</SimpleData>
+		<SimpleData name="NUM">285</SimpleData>
+		<SimpleData name="ENDERECO1">285 FRANCISCO MOREIRA</SimpleData>
+		<SimpleData name="id">18663.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Afonso Vizeu</SimpleData>
+		<SimpleData name="log">1953.00000000000</SimpleData>
+		<SimpleData name="num_1">285</SimpleData>
+		<SimpleData name="cod_prv_1">1953.285</SimpleData>
+		<SimpleData name="POINT_X">375509.16250999999</SimpleData>
+		<SimpleData name="POINT_Y">6485887.26711999997</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3149988904627,-31.7562315469796</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.2">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">2</SimpleData>
+		<SimpleData name="OBJECTID">2</SimpleData>
+		<SimpleData name="NOME">JOSE SALDANHA DA GAMA</SimpleData>
+		<SimpleData name="CODIGO">2</SimpleData>
+		<SimpleData name="CODLOG">1252</SimpleData>
+		<SimpleData name="NUM">341</SimpleData>
+		<SimpleData name="ENDERECO1">341 JOSE FAUSTINI</SimpleData>
+		<SimpleData name="id">18675.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. José  Saldanha  da Gama</SimpleData>
+		<SimpleData name="log">1252.00000000000</SimpleData>
+		<SimpleData name="num_1">341</SimpleData>
+		<SimpleData name="cod_prv_1">1252.341</SimpleData>
+		<SimpleData name="POINT_X">375256.75393900002</SimpleData>
+		<SimpleData name="POINT_Y">6487122.00741999969</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3175056701573,-31.7450669036294</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.3">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">3</SimpleData>
+		<SimpleData name="OBJECTID">3</SimpleData>
+		<SimpleData name="NOME">BIBIANO DE ALMEIDA</SimpleData>
+		<SimpleData name="CODIGO">3</SimpleData>
+		<SimpleData name="CODLOG">1956</SimpleData>
+		<SimpleData name="NUM">80</SimpleData>
+		<SimpleData name="ENDERECO1">80 PAZ</SimpleData>
+		<SimpleData name="id">18688.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Bibiano de Almeida</SimpleData>
+		<SimpleData name="log">1956.00000000000</SimpleData>
+		<SimpleData name="num_1">80</SimpleData>
+		<SimpleData name="cod_prv_1">1956.80</SimpleData>
+		<SimpleData name="POINT_X">375191.30023599998</SimpleData>
+		<SimpleData name="POINT_Y">6485907.61725000106</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3183517710206,-31.7560133113719</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.4">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">4</SimpleData>
+		<SimpleData name="OBJECTID">4</SimpleData>
+		<SimpleData name="NOME">CECILIA MEIRELES</SimpleData>
+		<SimpleData name="CODIGO">4</SimpleData>
+		<SimpleData name="CODLOG">3591</SimpleData>
+		<SimpleData name="NUM">439</SimpleData>
+		<SimpleData name="ENDERECO1">439 SOUZA LOBO</SimpleData>
+		<SimpleData name="id">18695.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Cecília  Meireles</SimpleData>
+		<SimpleData name="log">3591.00000000000</SimpleData>
+		<SimpleData name="num_1">439</SimpleData>
+		<SimpleData name="cod_prv_1">3591.439</SimpleData>
+		<SimpleData name="POINT_X">374646.91233199998</SimpleData>
+		<SimpleData name="POINT_Y">6486407.52794000041</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3240343355397,-31.7514446282426</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.5">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">5</SimpleData>
+		<SimpleData name="OBJECTID">5</SimpleData>
+		<SimpleData name="NOME">PIRATININO DE ALMEIDA</SimpleData>
+		<SimpleData name="CODIGO">5</SimpleData>
+		<SimpleData name="CODLOG">150</SimpleData>
+		<SimpleData name="NUM">4057</SimpleData>
+		<SimpleData name="ENDERECO1">4057 DOMINGOS JOSE DE ALMEIDA</SimpleData>
+		<SimpleData name="id">18679.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Piratinino de Almeida</SimpleData>
+		<SimpleData name="log">150.00000000000</SimpleData>
+		<SimpleData name="num_1">4057</SimpleData>
+		<SimpleData name="cod_prv_1">150.4057</SimpleData>
+		<SimpleData name="POINT_X">377311.12429299997</SimpleData>
+		<SimpleData name="POINT_Y">6486714.74718999956</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.2958725576974,-31.7489627215749</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.6">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">6</SimpleData>
+		<SimpleData name="OBJECTID">6</SimpleData>
+		<SimpleData name="NOME">JOAQUIM NABUCO</SimpleData>
+		<SimpleData name="CODIGO">6</SimpleData>
+		<SimpleData name="CODLOG">1276</SimpleData>
+		<SimpleData name="NUM">36</SimpleData>
+		<SimpleData name="ENDERECO1">36 SILVANO SOUZA</SimpleData>
+		<SimpleData name="id">18671.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Joaquim Nabucco</SimpleData>
+		<SimpleData name="log">1276.00000000000</SimpleData>
+		<SimpleData name="num_1">36</SimpleData>
+		<SimpleData name="cod_prv_1">1276.36</SimpleData>
+		<SimpleData name="POINT_X">374740.26606699999</SimpleData>
+		<SimpleData name="POINT_Y">6487543.13178000040</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3229032577566,-31.741211961793</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.7">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">7</SimpleData>
+		<SimpleData name="OBJECTID">7</SimpleData>
+		<SimpleData name="NOME">CARLOS LAQUINTINIE</SimpleData>
+		<SimpleData name="CODIGO">10</SimpleData>
+		<SimpleData name="CODLOG">151</SimpleData>
+		<SimpleData name="NUM">4</SimpleData>
+		<SimpleData name="ENDERECO1">4 DOMINGOS RODRIGUES</SimpleData>
+		<SimpleData name="id">18677.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Carlos Laquintinie</SimpleData>
+		<SimpleData name="log">151.00000000000</SimpleData>
+		<SimpleData name="num_1">4</SimpleData>
+		<SimpleData name="cod_prv_1">151.4</SimpleData>
+		<SimpleData name="POINT_X">373602.75586199999</SimpleData>
+		<SimpleData name="POINT_Y">6483065.50839999970</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3354892089677,-31.7814736594432</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.8">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">8</SimpleData>
+		<SimpleData name="OBJECTID">8</SimpleData>
+		<SimpleData name="NOME">DR. BALBINO MASCARENHAS</SimpleData>
+		<SimpleData name="CODIGO">11</SimpleData>
+		<SimpleData name="CODLOG">3521</SimpleData>
+		<SimpleData name="NUM">415</SimpleData>
+		<SimpleData name="ENDERECO1">415 CANDIDO AUGUSTO DE MELLO</SimpleData>
+		<SimpleData name="id">18676.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Balbino Mascarenhas</SimpleData>
+		<SimpleData name="log">3521.00000000000</SimpleData>
+		<SimpleData name="num_1">415</SimpleData>
+		<SimpleData name="cod_prv_1">3521.415</SimpleData>
+		<SimpleData name="POINT_X">371668.78225799999</SimpleData>
+		<SimpleData name="POINT_Y">6484311.03516000044</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3557463947641,-31.7700236596175</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.9">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">9</SimpleData>
+		<SimpleData name="OBJECTID">9</SimpleData>
+		<SimpleData name="NOME">FERREIRA VIANNA</SimpleData>
+		<SimpleData name="CODIGO">13</SimpleData>
+		<SimpleData name="CODLOG">600</SimpleData>
+		<SimpleData name="NUM">86</SimpleData>
+		<SimpleData name="ENDERECO1">86 JOAO THOMAS MUNHOZ</SimpleData>
+		<SimpleData name="id">18682.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Ferreira  Vianna</SimpleData>
+		<SimpleData name="log">600.00000000000</SimpleData>
+		<SimpleData name="num_1">86</SimpleData>
+		<SimpleData name="cod_prv_1">600.86</SimpleData>
+		<SimpleData name="POINT_X">374777.04268000001</SimpleData>
+		<SimpleData name="POINT_Y">6483347.92724000011</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3230533759802,-31.7790557603814</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.10">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">10</SimpleData>
+		<SimpleData name="OBJECTID">10</SimpleData>
+		<SimpleData name="NOME">LUCIANA DE ARAUJO</SimpleData>
+		<SimpleData name="CODIGO">14</SimpleData>
+		<SimpleData name="CODLOG">938</SimpleData>
+		<SimpleData name="NUM">1757</SimpleData>
+		<SimpleData name="ENDERECO1">1757 VOLUNTARIOS DA PATRIA</SimpleData>
+		<SimpleData name="id">18673.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Luciana de Araújo</SimpleData>
+		<SimpleData name="log">938.00000000000</SimpleData>
+		<SimpleData name="num_1">1757</SimpleData>
+		<SimpleData name="cod_prv_1">938.1757</SimpleData>
+		<SimpleData name="POINT_X">372276.00605400000</SimpleData>
+		<SimpleData name="POINT_Y">6484947.42416999955</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3492521210123,-31.7643517319201</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.11">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">11</SimpleData>
+		<SimpleData name="OBJECTID">11</SimpleData>
+		<SimpleData name="NOME">NOSSA SENHORA DO CARMO</SimpleData>
+		<SimpleData name="CODIGO">15</SimpleData>
+		<SimpleData name="CODLOG">155</SimpleData>
+		<SimpleData name="NUM">956</SimpleData>
+		<SimpleData name="ENDERECO1">956 AMARANTE</SimpleData>
+		<SimpleData name="id">18690.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Nossa Senhora  do  Carmo</SimpleData>
+		<SimpleData name="log">155.00000000000</SimpleData>
+		<SimpleData name="num_1">956</SimpleData>
+		<SimpleData name="cod_prv_1">155.956</SimpleData>
+		<SimpleData name="POINT_X">372420.79990699998</SimpleData>
+		<SimpleData name="POINT_Y">6485767.86808000039</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.347616251699,-31.7569677781445</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.12">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">12</SimpleData>
+		<SimpleData name="OBJECTID">12</SimpleData>
+		<SimpleData name="NOME">COL. MUNICIPAL PELOTENSE</SimpleData>
+		<SimpleData name="CODIGO">16</SimpleData>
+		<SimpleData name="CODLOG">605</SimpleData>
+		<SimpleData name="NUM">1597</SimpleData>
+		<SimpleData name="ENDERECO1">1597 MARCILIO DIAS</SimpleData>
+		<SimpleData name="id">18680.00000000000</SimpleData>
+		<SimpleData name="nome_1">Colégio Municipal Pelotense</SimpleData>
+		<SimpleData name="log">605.00000000000</SimpleData>
+		<SimpleData name="num_1">1597</SimpleData>
+		<SimpleData name="cod_prv_1">605.1597</SimpleData>
+		<SimpleData name="POINT_X">372498.16110199998</SimpleData>
+		<SimpleData name="POINT_Y">6485436.67095000017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3468428640728,-31.7599637073932</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.13">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">13</SimpleData>
+		<SimpleData name="OBJECTID">13</SimpleData>
+		<SimpleData name="NOME">DR. ALCIDES DE M. LIMA</SimpleData>
+		<SimpleData name="CODIGO">18</SimpleData>
+		<SimpleData name="CODLOG">2056</SimpleData>
+		<SimpleData name="NUM">213</SimpleData>
+		<SimpleData name="ENDERECO1">213 DIOGO FEIJO</SimpleData>
+		<SimpleData name="id">18785.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Dr. Alcides Mendonça Lima</SimpleData>
+		<SimpleData name="log">2056.00000000000</SimpleData>
+		<SimpleData name="num_1">213</SimpleData>
+		<SimpleData name="cod_prv_1">2056.213</SimpleData>
+		<SimpleData name="POINT_X">369728.01011099998</SimpleData>
+		<SimpleData name="POINT_Y">6485351.60943000019</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3760976439287,-31.7604183649052</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.14">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">14</SimpleData>
+		<SimpleData name="OBJECTID">14</SimpleData>
+		<SimpleData name="NOME">DONA MARIANA EUFRASIA</SimpleData>
+		<SimpleData name="CODIGO">19</SimpleData>
+		<SimpleData name="CODLOG">170</SimpleData>
+		<SimpleData name="NUM">900</SimpleData>
+		<SimpleData name="ENDERECO1">900 CAXIAS DE</SimpleData>
+		<SimpleData name="id">18624.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Mariana  Eufrásia</SimpleData>
+		<SimpleData name="log">170.00000000000</SimpleData>
+		<SimpleData name="num_1">900</SimpleData>
+		<SimpleData name="cod_prv_1">170.900</SimpleData>
+		<SimpleData name="POINT_X">368849.44916500000</SimpleData>
+		<SimpleData name="POINT_Y">6485796.98225999996</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3853124140367,-31.7563007744933</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.15">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">15</SimpleData>
+		<SimpleData name="OBJECTID">15</SimpleData>
+		<SimpleData name="NOME">NOSSA SENHORA DE LOURDES</SimpleData>
+		<SimpleData name="CODIGO">21</SimpleData>
+		<SimpleData name="CODLOG">2551</SimpleData>
+		<SimpleData name="NUM">165</SimpleData>
+		<SimpleData name="ENDERECO1">165 JOAO NUNES DA SILVA TAVARES</SimpleData>
+		<SimpleData name="id">18712.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Nossa Senhora  de Lourdes</SimpleData>
+		<SimpleData name="log">2551.00000000000</SimpleData>
+		<SimpleData name="num_1">165</SimpleData>
+		<SimpleData name="cod_prv_1">2551.165</SimpleData>
+		<SimpleData name="POINT_X">367697.95518500003</SimpleData>
+		<SimpleData name="POINT_Y">6486323.09690999892</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3973963796394,-31.7514227183266</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.16">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">17</SimpleData>
+		<SimpleData name="OBJECTID">17</SimpleData>
+		<SimpleData name="NOME">JACOB BROD</SimpleData>
+		<SimpleData name="CODIGO">27</SimpleData>
+		<SimpleData name="CODLOG">252</SimpleData>
+		<SimpleData name="NUM">5413</SimpleData>
+		<SimpleData name="ENDERECO1">5413 FERNANDO OSORIO</SimpleData>
+		<SimpleData name="id">18727.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Jacob Brod</SimpleData>
+		<SimpleData name="log">252.00000000000</SimpleData>
+		<SimpleData name="num_1">5413</SimpleData>
+		<SimpleData name="cod_prv_1">252.5413</SimpleData>
+		<SimpleData name="POINT_X">373075.94213099999</SimpleData>
+		<SimpleData name="POINT_Y">6493275.10477999970</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.339725791099,-31.68932731166</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.17">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">18</SimpleData>
+		<SimpleData name="OBJECTID">18</SimpleData>
+		<SimpleData name="NOME">MINISTRO FERNANDO OSORIO</SimpleData>
+		<SimpleData name="CODIGO">28</SimpleData>
+		<SimpleData name="CODLOG">252</SimpleData>
+		<SimpleData name="NUM">1522</SimpleData>
+		<SimpleData name="ENDERECO1">1522 FERNANDO OSORIO</SimpleData>
+		<SimpleData name="id">18719.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Ministro  Fernando  Osório</SimpleData>
+		<SimpleData name="log">252.00000000000</SimpleData>
+		<SimpleData name="num_1">1522</SimpleData>
+		<SimpleData name="cod_prv_1">252.1522</SimpleData>
+		<SimpleData name="POINT_X">372694.37579000002</SimpleData>
+		<SimpleData name="POINT_Y">6487968.49596999958</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3444414174188,-31.7371492809991</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.18">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">19</SimpleData>
+		<SimpleData name="OBJECTID">19</SimpleData>
+		<SimpleData name="NOME">NOSSA SENHORA DAS DORES</SimpleData>
+		<SimpleData name="CODIGO">29</SimpleData>
+		<SimpleData name="CODLOG">123</SimpleData>
+		<SimpleData name="NUM">308</SimpleData>
+		<SimpleData name="ENDERECO1">308 CRISTOVAO JOSE DOS SANTOS</SimpleData>
+		<SimpleData name="id">18731.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Nossa Senhora  das Dores</SimpleData>
+		<SimpleData name="log">123.00000000000</SimpleData>
+		<SimpleData name="num_1">308</SimpleData>
+		<SimpleData name="cod_prv_1">123.308</SimpleData>
+		<SimpleData name="POINT_X">373983.14434100001</SimpleData>
+		<SimpleData name="POINT_Y">6488504.18290000036</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3307704661821,-31.7324602853887</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.19">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">20</SimpleData>
+		<SimpleData name="OBJECTID">20</SimpleData>
+		<SimpleData name="NOME">OSVALDO CRUZ</SimpleData>
+		<SimpleData name="CODIGO">30</SimpleData>
+		<SimpleData name="CODLOG">3108</SimpleData>
+		<SimpleData name="NUM">259</SimpleData>
+		<SimpleData name="ENDERECO1">259 FRANCISCO</SimpleData>
+		<SimpleData name="id">18732.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Osvaldo Cruz</SimpleData>
+		<SimpleData name="log">3108.00000000000</SimpleData>
+		<SimpleData name="num_1">259</SimpleData>
+		<SimpleData name="cod_prv_1">3108.259</SimpleData>
+		<SimpleData name="POINT_X">372029.35676200001</SimpleData>
+		<SimpleData name="POINT_Y">6489453.55515000038</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3512656592129,-31.7236802430797</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.20">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">21</SimpleData>
+		<SimpleData name="OBJECTID">21</SimpleData>
+		<SimpleData name="NOME">JEREMIAS FROES</SimpleData>
+		<SimpleData name="CODIGO">35</SimpleData>
+		<SimpleData name="CODLOG">450</SimpleData>
+		<SimpleData name="NUM">107</SimpleData>
+		<SimpleData name="ENDERECO1">3 MAUA DE</SimpleData>
+		<SimpleData name="id">18689.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Jeremias  Froes</SimpleData>
+		<SimpleData name="log">450.00000000000</SimpleData>
+		<SimpleData name="num_1">107</SimpleData>
+		<SimpleData name="cod_prv_1">450.107</SimpleData>
+		<SimpleData name="POINT_X">372776.30738900002</SimpleData>
+		<SimpleData name="POINT_Y">6483043.70774000045</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3442186618618,-31.78157846875</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.21">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">22</SimpleData>
+		<SimpleData name="OBJECTID">22</SimpleData>
+		<SimpleData name="NOME">CIRCULO OPERARIO PELOTENSE</SimpleData>
+		<SimpleData name="CODIGO">36</SimpleData>
+		<SimpleData name="CODLOG">810</SimpleData>
+		<SimpleData name="NUM">1359</SimpleData>
+		<SimpleData name="ENDERECO1">1359 RAFAEL PINTO BANDEIRA</SimpleData>
+		<SimpleData name="id">18666.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Círculo  Operário  Pelotense</SimpleData>
+		<SimpleData name="log">810.00000000000</SimpleData>
+		<SimpleData name="num_1">1359</SimpleData>
+		<SimpleData name="cod_prv_1">810.1359</SimpleData>
+		<SimpleData name="POINT_X">374040.99296700000</SimpleData>
+		<SimpleData name="POINT_Y">6485902.24486999959</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3304954998629,-31.7559355219125</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.22">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">23</SimpleData>
+		<SimpleData name="OBJECTID">23</SimpleData>
+		<SimpleData name="NOME">NUCLEO HAB. GETULIO VARGAS</SimpleData>
+		<SimpleData name="CODIGO">37</SimpleData>
+		<SimpleData name="CODLOG">9312</SimpleData>
+		<SimpleData name="NUM">95</SimpleData>
+		<SimpleData name="ENDERECO1">95 DOZE LMT GETULIO VARGAS</SimpleData>
+		<SimpleData name="id">18722.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Núcleo Habitacional  Getúlio  Vargas</SimpleData>
+		<SimpleData name="log">9312.00000000000</SimpleData>
+		<SimpleData name="num_1">95</SimpleData>
+		<SimpleData name="cod_prv_1">9312.95</SimpleData>
+		<SimpleData name="POINT_X">375621.56262500002</SimpleData>
+		<SimpleData name="POINT_Y">6491788.57796000037</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3130613980238,-31.7030148826079</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.23">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">24</SimpleData>
+		<SimpleData name="OBJECTID">24</SimpleData>
+		<SimpleData name="NOME">NUCLEO HAB. DUNAS</SimpleData>
+		<SimpleData name="CODIGO">38</SimpleData>
+		<SimpleData name="CODLOG">326</SimpleData>
+		<SimpleData name="NUM">470</SimpleData>
+		<SimpleData name="ENDERECO1">470 TRES LMT DUNAS</SimpleData>
+		<SimpleData name="id">18696.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Núcleo Habitacional Dunas</SimpleData>
+		<SimpleData name="log">326.00000000000</SimpleData>
+		<SimpleData name="num_1">470</SimpleData>
+		<SimpleData name="cod_prv_1">326.470</SimpleData>
+		<SimpleData name="POINT_X">375036.01883500000</SimpleData>
+		<SimpleData name="POINT_Y">6487820.53847000096</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3197461960757,-31.7387421771836</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.24">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">25</SimpleData>
+		<SimpleData name="OBJECTID">25</SimpleData>
+		<SimpleData name="NOME">DELGAR SOARES</SimpleData>
+		<SimpleData name="CODIGO">40</SimpleData>
+		<SimpleData name="CODLOG">412</SimpleData>
+		<SimpleData name="NUM">17</SimpleData>
+		<SimpleData name="ENDERECO1">17 VINTE LMT DUNAS</SimpleData>
+		<SimpleData name="id">18693.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Jornalista  Deogar  Soares</SimpleData>
+		<SimpleData name="log">412.00000000000</SimpleData>
+		<SimpleData name="num_1">17</SimpleData>
+		<SimpleData name="cod_prv_1">412.17</SimpleData>
+		<SimpleData name="POINT_X">375985.62828000000</SimpleData>
+		<SimpleData name="POINT_Y">6486765.44639000110</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3098575661457,-31.7483623450215</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.25">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">36</SimpleData>
+		<SimpleData name="OBJECTID">37</SimpleData>
+		<SimpleData name="NOME">LUIZ AUGUSTO DE ASSUMPCAO</SimpleData>
+		<SimpleData name="CODIGO">8</SimpleData>
+		<SimpleData name="CODLOG">9509</SimpleData>
+		<SimpleData name="NUM">281</SimpleData>
+		<SimpleData name="ENDERECO1">269 ARATIBA</SimpleData>
+		<SimpleData name="id">18662.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Luis Augusto Assumpção</SimpleData>
+		<SimpleData name="log">9509.00000000000</SimpleData>
+		<SimpleData name="num_1">281</SimpleData>
+		<SimpleData name="cod_prv_1">9509.281</SimpleData>
+		<SimpleData name="POINT_X">385150.88780400000</SimpleData>
+		<SimpleData name="POINT_Y">6488323.36099999957</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.2129277706799,-31.7352675876327</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.26">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">37</SimpleData>
+		<SimpleData name="OBJECTID">38</SimpleData>
+		<SimpleData name="NOME">SANTA IRENE</SimpleData>
+		<SimpleData name="CODIGO">9</SimpleData>
+		<SimpleData name="CODLOG">6208</SimpleData>
+		<SimpleData name="NUM">511</SimpleData>
+		<SimpleData name="ENDERECO1">511 TRES NCL RES ANTONIO MANOEL PESTANO</SimpleData>
+		<SimpleData name="id">18733.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Santa  Irene</SimpleData>
+		<SimpleData name="log">6208.00000000000</SimpleData>
+		<SimpleData name="num_1">511</SimpleData>
+		<SimpleData name="cod_prv_1">6208.511</SimpleData>
+		<SimpleData name="POINT_X">374799.89781699999</SimpleData>
+		<SimpleData name="POINT_Y">6491626.94017999992</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3217509404014,-31.7043832648644</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.27">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">38</SimpleData>
+		<SimpleData name="OBJECTID">39</SimpleData>
+		<SimpleData name="NOME">DR. JOAQUIM ASSUMPCAO</SimpleData>
+		<SimpleData name="CODIGO">12</SimpleData>
+		<SimpleData name="CODLOG">55</SimpleData>
+		<SimpleData name="NUM">1679</SimpleData>
+		<SimpleData name="ENDERECO1">1679 BARROSO</SimpleData>
+		<SimpleData name="id">18687.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Joaquim Assumpção</SimpleData>
+		<SimpleData name="log">55.00000000000</SimpleData>
+		<SimpleData name="num_1">1679</SimpleData>
+		<SimpleData name="cod_prv_1">55.1679</SimpleData>
+		<SimpleData name="POINT_X">373302.98285799997</SimpleData>
+		<SimpleData name="POINT_Y">6484027.75664999895</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3385295438783,-31.7727612448373</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.28">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">39</SimpleData>
+		<SimpleData name="OBJECTID">40</SimpleData>
+		<SimpleData name="NOME">DR. BRUM DE AZEREDO</SimpleData>
+		<SimpleData name="CODIGO">20</SimpleData>
+		<SimpleData name="CODLOG">2055</SimpleData>
+		<SimpleData name="NUM">1290</SimpleData>
+		<SimpleData name="ENDERECO1">1290 MANUEL LUCAS DE OLIVEIRA</SimpleData>
+		<SimpleData name="id">18784.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Brum de Azeredo</SimpleData>
+		<SimpleData name="log">2055.00000000000</SimpleData>
+		<SimpleData name="num_1">1290</SimpleData>
+		<SimpleData name="cod_prv_1">2055.1290</SimpleData>
+		<SimpleData name="POINT_X">370244.26694200002</SimpleData>
+		<SimpleData name="POINT_Y">6485131.13207999989</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3706770218744,-31.7624657402645</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.29">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">40</SimpleData>
+		<SimpleData name="OBJECTID">41</SimpleData>
+		<SimpleData name="NOME">OLAVO BILAC</SimpleData>
+		<SimpleData name="CODIGO">22</SimpleData>
+		<SimpleData name="CODLOG">872</SimpleData>
+		<SimpleData name="NUM">276</SimpleData>
+		<SimpleData name="ENDERECO1">276 PAULO ZANOTTA DA CRUZ</SimpleData>
+		<SimpleData name="id">18623.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Olavo  Bilac</SimpleData>
+		<SimpleData name="log">872.00000000000</SimpleData>
+		<SimpleData name="num_1">276</SimpleData>
+		<SimpleData name="cod_prv_1">872.276</SimpleData>
+		<SimpleData name="POINT_X">368821.32078299997</SimpleData>
+		<SimpleData name="POINT_Y">6487532.43943000026</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3853762169772,-31.7406445028301</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.30">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">41</SimpleData>
+		<SimpleData name="OBJECTID">42</SimpleData>
+		<SimpleData name="NOME">ANTONIO JOAQUIM DIAS</SimpleData>
+		<SimpleData name="CODIGO">23</SimpleData>
+		<SimpleData name="CODLOG">103</SimpleData>
+		<SimpleData name="NUM">2640</SimpleData>
+		<SimpleData name="ENDERECO1">2640 CIDADE DE LISBOA</SimpleData>
+		<SimpleData name="id">18564.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Antonio  Joaquim  Dias</SimpleData>
+		<SimpleData name="log">103.00000000000</SimpleData>
+		<SimpleData name="num_1">2640</SimpleData>
+		<SimpleData name="cod_prv_1">103.2640</SimpleData>
+		<SimpleData name="POINT_X">366824.39198399999</SimpleData>
+		<SimpleData name="POINT_Y">6488768.04071000032</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.4062839691055,-31.7292691187586</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.31">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">42</SimpleData>
+		<SimpleData name="OBJECTID">43</SimpleData>
+		<SimpleData name="NOME">FREDERICO OZANAN</SimpleData>
+		<SimpleData name="CODIGO">26</SimpleData>
+		<SimpleData name="CODLOG">990</SimpleData>
+		<SimpleData name="NUM">0</SimpleData>
+		<SimpleData name="ENDERECO1">1944 ZEFERINO COSTA</SimpleData>
+		<SimpleData name="id">18721.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Frederico  Ozanan</SimpleData>
+		<SimpleData name="log">990.00000000000</SimpleData>
+		<SimpleData name="num_1">0</SimpleData>
+		<SimpleData name="cod_prv_1">990.0</SimpleData>
+		<SimpleData name="POINT_X">373523.02186799998</SimpleData>
+		<SimpleData name="POINT_Y">6489891.86608000007</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3354469004482,-31.7198929040676</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.32">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">43</SimpleData>
+		<SimpleData name="OBJECTID">44</SimpleData>
+		<SimpleData name="NOME">DONA MARIA ANTONIA</SimpleData>
+		<SimpleData name="CODIGO">31</SimpleData>
+		<SimpleData name="CODLOG">934</SimpleData>
+		<SimpleData name="NUM">2535</SimpleData>
+		<SimpleData name="ENDERECO1">1221 VINTE E CINCO DE JULHO</SimpleData>
+		<SimpleData name="id">18717.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Dona  Maria Antônia</SimpleData>
+		<SimpleData name="log">934.00000000000</SimpleData>
+		<SimpleData name="num_1">2535</SimpleData>
+		<SimpleData name="cod_prv_1">934.2535</SimpleData>
+		<SimpleData name="POINT_X">370680.29835400003</SimpleData>
+		<SimpleData name="POINT_Y">6490320.40431999974</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3653870032037,-31.7157098344901</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.33">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">44</SimpleData>
+		<SimpleData name="OBJECTID">45</SimpleData>
+		<SimpleData name="NOME">INDEPENDENCIA</SimpleData>
+		<SimpleData name="CODIGO">32</SimpleData>
+		<SimpleData name="CODLOG">6232</SimpleData>
+		<SimpleData name="NUM">1994</SimpleData>
+		<SimpleData name="ENDERECO1">1994 PAULO ACI TEIXEIRA</SimpleData>
+		<SimpleData name="id">18724.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Independência</SimpleData>
+		<SimpleData name="log">6232.00000000000</SimpleData>
+		<SimpleData name="num_1">1994</SimpleData>
+		<SimpleData name="cod_prv_1">6232.1994</SimpleData>
+		<SimpleData name="POINT_X">371425.90222500003</SimpleData>
+		<SimpleData name="POINT_Y">6493056.55781999975</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3571602235206,-31.6911145189226</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.34">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">45</SimpleData>
+		<SimpleData name="OBJECTID">46</SimpleData>
+		<SimpleData name="NOME">ANTONIO RONNA</SimpleData>
+		<SimpleData name="CODIGO">33</SimpleData>
+		<SimpleData name="CODLOG">41</SimpleData>
+		<SimpleData name="NUM">3155</SimpleData>
+		<SimpleData name="ENDERECO1">3155 QUATRO VL PRINCESA</SimpleData>
+		<SimpleData name="id">18702.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Antônio Ronna</SimpleData>
+		<SimpleData name="log">41.00000000000</SimpleData>
+		<SimpleData name="num_1">3155</SimpleData>
+		<SimpleData name="cod_prv_1">41.3455</SimpleData>
+		<SimpleData name="POINT_X">373562.41383799998</SimpleData>
+		<SimpleData name="POINT_Y">6497307.54303000029</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3340740171965,-31.6530091219307</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.35">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">46</SimpleData>
+		<SimpleData name="OBJECTID">47</SimpleData>
+		<SimpleData name="NOME">SANTA TEREZINHA</SimpleData>
+		<SimpleData name="CODIGO">34</SimpleData>
+		<SimpleData name="CODLOG">934</SimpleData>
+		<SimpleData name="NUM">554</SimpleData>
+		<SimpleData name="ENDERECO1">554 VINTE E CINCO DE JULHO</SimpleData>
+		<SimpleData name="id">18734.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Santa Terezinha</SimpleData>
+		<SimpleData name="log">934.00000000000</SimpleData>
+		<SimpleData name="num_1">554</SimpleData>
+		<SimpleData name="cod_prv_1">934.554</SimpleData>
+		<SimpleData name="POINT_X">372069.59662199998</SimpleData>
+		<SimpleData name="POINT_Y">6489112.23586999904</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3508856884096,-31.72676334627</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.36">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">47</SimpleData>
+		<SimpleData name="OBJECTID">48</SimpleData>
+		<SimpleData name="NOME">PROFA. DAURA FERREIRA PINTO</SimpleData>
+		<SimpleData name="CODIGO">39</SimpleData>
+		<SimpleData name="CODLOG">40</SimpleData>
+		<SimpleData name="NUM">428</SimpleData>
+		<SimpleData name="ENDERECO1">404 ALFREDO THEODORO BORN</SimpleData>
+		<SimpleData name="id">18718.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. Profª Daura Ferreira Pinto</SimpleData>
+		<SimpleData name="log">40.00000000000</SimpleData>
+		<SimpleData name="num_1">428</SimpleData>
+		<SimpleData name="cod_prv_1">40.428</SimpleData>
+		<SimpleData name="POINT_X">373754.82387199998</SimpleData>
+		<SimpleData name="POINT_Y">6498038.48594999965</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3319510859009,-31.646437290515</coordinates></Point>
+  </Placemark>
+  <Placemark id="ESCOLAS_MUNICIPAIS.37">
+	<ExtendedData><SchemaData schemaUrl="#ESCOLAS_MUNICIPAIS">
+		<SimpleData name="OBJECTID_1">48</SimpleData>
+		<SimpleData name="OBJECTID">49</SimpleData>
+		<SimpleData name="NOME">D. FRANCISCO DE CAMPOS BARRTO</SimpleData>
+		<SimpleData name="CODIGO">41</SimpleData>
+		<SimpleData name="CODLOG">9544</SimpleData>
+		<SimpleData name="NUM">2257</SimpleData>
+		<SimpleData name="ENDERECO1">2257 TRIUNFO</SimpleData>
+		<SimpleData name="id">18660.00000000000</SimpleData>
+		<SimpleData name="nome_1">E.M.E.F. D. Francisco de Campos Barreto</SimpleData>
+		<SimpleData name="log">9544.00000000000</SimpleData>
+		<SimpleData name="num_1">2257</SimpleData>
+		<SimpleData name="cod_prv_1">9544.2257</SimpleData>
+		<SimpleData name="POINT_X">383342.56812000001</SimpleData>
+		<SimpleData name="POINT_Y">6484312.35752000008</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.2324928081015,-31.7712641429399</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

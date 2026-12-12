@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="HOSPITAIS" id="HOSPITAIS">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="NOME" type="string"></SimpleField>
+	<SimpleField name="ATIVIDADE" type="string"></SimpleField>
+	<SimpleField name="COD_LOGRAD" type="float"></SimpleField>
+	<SimpleField name="TITULO" type="string"></SimpleField>
+	<SimpleField name="NOME_LOGRA" type="string"></SimpleField>
+	<SimpleField name="N§" type="int"></SimpleField>
+</Schema>
+<Folder><name>HOSPITAIS</name>
+  <Placemark id="HOSPITAIS.1">
+	<ExtendedData><SchemaData schemaUrl="#HOSPITAIS">
+		<SimpleData name="OBJECTID">1</SimpleData>
+		<SimpleData name="NOME">SANTA CASA DE MISERICÓRIDA</SimpleData>
+		<SimpleData name="ATIVIDADE">HOSPITAL</SimpleData>
+		<SimpleData name="COD_LOGRAD">853.00000000000</SimpleData>
+		<SimpleData name="TITULO">R</SimpleData>
+		<SimpleData name="NOME_LOGRA">SANTOS DUMONT</SimpleData>
+		<SimpleData name="N§">53</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3471035208186,-31.7659355037969</coordinates></Point>
+  </Placemark>
+  <Placemark id="HOSPITAIS.2">
+	<ExtendedData><SchemaData schemaUrl="#HOSPITAIS">
+		<SimpleData name="OBJECTID">2</SimpleData>
+		<SimpleData name="NOME">SÃO FRANCISCO DE PAULA</SimpleData>
+		<SimpleData name="ATIVIDADE">HOSPITAL</SimpleData>
+		<SimpleData name="COD_LOGRAD">602.00000000000</SimpleData>
+		<SimpleData name="TITULO">R</SimpleData>
+		<SimpleData name="NOME_LOGRA">DEODORO</SimpleData>
+		<SimpleData name="N§">1123</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3407559217569,-31.7578836610091</coordinates></Point>
+  </Placemark>
+  <Placemark id="HOSPITAIS.3">
+	<ExtendedData><SchemaData schemaUrl="#HOSPITAIS">
+		<SimpleData name="OBJECTID">3</SimpleData>
+		<SimpleData name="NOME">BENEFICIÊNCIA PORTUGUESA</SimpleData>
+		<SimpleData name="ATIVIDADE">HOSPITAL</SimpleData>
+		<SimpleData name="COD_LOGRAD">5.00000000000</SimpleData>
+		<SimpleData name="TITULO">R</SimpleData>
+		<SimpleData name="NOME_LOGRA">ANDRADE NEVES</SimpleData>
+		<SimpleData name="N§">915</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3455804299785,-31.7754998235868</coordinates></Point>
+  </Placemark>
+  <Placemark id="HOSPITAIS.4">
+	<ExtendedData><SchemaData schemaUrl="#HOSPITAIS">
+		<SimpleData name="OBJECTID">4</SimpleData>
+		<SimpleData name="NOME">ESPÍRITA DE PELOTAS</SimpleData>
+		<SimpleData name="ATIVIDADE">HOSPITAL</SimpleData>
+		<SimpleData name="COD_LOGRAD">810.00000000000</SimpleData>
+		<SimpleData name="TITULO">R</SimpleData>
+		<SimpleData name="NOME_LOGRA">DOMINGOS DE ALMEIDA</SimpleData>
+		<SimpleData name="N§">2969</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3049839778986,-31.7517468494744</coordinates></Point>
+  </Placemark>
+  <Placemark id="HOSPITAIS.5">
+	<ExtendedData><SchemaData schemaUrl="#HOSPITAIS">
+		<SimpleData name="OBJECTID">5</SimpleData>
+		<SimpleData name="NOME">HOSPITAL ESCOLA UFPEL FAU</SimpleData>
+		<SimpleData name="ATIVIDADE">ATENDIMENTO PUBLICO</SimpleData>
+		<SimpleData name="COD_LOGRAD">758.00000000000</SimpleData>
+		<SimpleData name="TITULO">R</SimpleData>
+		<SimpleData name="NOME_LOGRA">PROFESSOR ARAUJO</SimpleData>
+		<SimpleData name="N§">538</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3468107253611,-31.7650738250101</coordinates></Point>
+  </Placemark>
+  <Placemark id="HOSPITAIS.6">
+	<ExtendedData><SchemaData schemaUrl="#HOSPITAIS">
+		<SimpleData name="OBJECTID">6</SimpleData>
+		<SimpleData name="NOME">MIGUEL PILTCHER</SimpleData>
+		<SimpleData name="ATIVIDADE">HOSPITAL</SimpleData>
+		<SimpleData name="COD_LOGRAD">0.00000000000</SimpleData>
+		<SimpleData name="TITULO">R</SimpleData>
+		<SimpleData name="NOME_LOGRA">PADRE FELÍCIO</SimpleData>
+		<SimpleData name="N§">0</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3383522319518,-31.7582019900954</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

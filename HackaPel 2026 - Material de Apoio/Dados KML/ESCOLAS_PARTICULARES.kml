@@ -1,0 +1,554 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="escolas_particulares" id="escolas_particulares">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="Status" type="string"></SimpleField>
+	<SimpleField name="Score" type="int"></SimpleField>
+	<SimpleField name="Side" type="string"></SimpleField>
+	<SimpleField name="ARC_Street" type="string"></SimpleField>
+	<SimpleField name="ID" type="int"></SimpleField>
+	<SimpleField name="NOME" type="string"></SimpleField>
+	<SimpleField name="COD_LOGRAD" type="float"></SimpleField>
+	<SimpleField name="LOGRADOURO" type="string"></SimpleField>
+	<SimpleField name="N§" type="int"></SimpleField>
+	<SimpleField name="LOG_CORRIG" type="string"></SimpleField>
+	<SimpleField name="TELEFONE" type="float"></SimpleField>
+	<SimpleField name="ESFERA" type="string"></SimpleField>
+	<SimpleField name="INFANTIL" type="string"></SimpleField>
+	<SimpleField name="FUND" type="string"></SimpleField>
+	<SimpleField name="¦_A_4¦" type="string"></SimpleField>
+	<SimpleField name="¦_A_8¦" type="string"></SimpleField>
+	<SimpleField name="MEDIO" type="string"></SimpleField>
+	<SimpleField name="EJA" type="string"></SimpleField>
+	<SimpleField name="ESP" type="string"></SimpleField>
+	<SimpleField name="PROF" type="string"></SimpleField>
+	<SimpleField name="SUPERIOR" type="string"></SimpleField>
+	<SimpleField name="INFANTIL_1" type="float"></SimpleField>
+	<SimpleField name="¦_4¦" type="int"></SimpleField>
+	<SimpleField name="¦_8¦" type="int"></SimpleField>
+	<SimpleField name="MEDIO_1" type="int"></SimpleField>
+	<SimpleField name="EJA_1" type="string"></SimpleField>
+	<SimpleField name="ESP_1" type="string"></SimpleField>
+	<SimpleField name="PROF_1" type="string"></SimpleField>
+	<SimpleField name="SUP" type="string"></SimpleField>
+	<SimpleField name="TOTAL_VAGA" type="float"></SimpleField>
+	<SimpleField name="ENDERECO" type="string"></SimpleField>
+</Schema>
+<Folder><name>escolas_particulares</name>
+  <Placemark id="escolas_particulares.1">
+	<ExtendedData><SchemaData schemaUrl="#escolas_particulares">
+		<SimpleData name="OBJECTID">1</SimpleData>
+		<SimpleData name="Status">M</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">166 JOSE BONIFACIO</SimpleData>
+		<SimpleData name="ID">151</SimpleData>
+		<SimpleData name="NOME">COL. LA SALLE GONZAGA</SimpleData>
+		<SimpleData name="COD_LOGRAD">452.00000000000</SimpleData>
+		<SimpleData name="LOGRADOURO">JOSE BONIFACIO</SimpleData>
+		<SimpleData name="N§">166</SimpleData>
+		<SimpleData name="TELEFONE">2273944.00000000000</SimpleData>
+		<SimpleData name="ESFERA">PR</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="FUND">S</SimpleData>
+		<SimpleData name="¦_A_4¦">S</SimpleData>
+		<SimpleData name="¦_A_8¦">S</SimpleData>
+		<SimpleData name="MEDIO">S</SimpleData>
+		<SimpleData name="EJA">N</SimpleData>
+		<SimpleData name="ESP">N</SimpleData>
+		<SimpleData name="PROF">N</SimpleData>
+		<SimpleData name="SUPERIOR">N</SimpleData>
+		<SimpleData name="INFANTIL_1">56.00000000000</SimpleData>
+		<SimpleData name="¦_4¦">184</SimpleData>
+		<SimpleData name="¦_8¦">273</SimpleData>
+		<SimpleData name="MEDIO_1">270</SimpleData>
+		<SimpleData name="TOTAL_VAGA">783.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">166 JOSE BONIFACIO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3388196449321,-31.7634106379364</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_particulares.2">
+	<ExtendedData><SchemaData schemaUrl="#escolas_particulares">
+		<SimpleData name="OBJECTID">2</SimpleData>
+		<SimpleData name="Status">M</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">520 FELIX XAVIER DA CUNHA</SimpleData>
+		<SimpleData name="ID">152</SimpleData>
+		<SimpleData name="NOME">COL.SALIS GOULART - ESCOLA DE 1ø GRAU</SimpleData>
+		<SimpleData name="COD_LOGRAD">250.00000000000</SimpleData>
+		<SimpleData name="LOGRADOURO">FELIX XAVIER DA CUNHA</SimpleData>
+		<SimpleData name="N§">520</SimpleData>
+		<SimpleData name="TELEFONE">2259059.00000000000</SimpleData>
+		<SimpleData name="ESFERA">PR</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="FUND">S</SimpleData>
+		<SimpleData name="¦_A_4¦">S</SimpleData>
+		<SimpleData name="¦_A_8¦">S</SimpleData>
+		<SimpleData name="MEDIO">N</SimpleData>
+		<SimpleData name="EJA">N</SimpleData>
+		<SimpleData name="ESP">N</SimpleData>
+		<SimpleData name="PROF">N</SimpleData>
+		<SimpleData name="SUPERIOR">N</SimpleData>
+		<SimpleData name="INFANTIL_1">5.00000000000</SimpleData>
+		<SimpleData name="¦_4¦">46</SimpleData>
+		<SimpleData name="¦_8¦">65</SimpleData>
+		<SimpleData name="MEDIO_1">0</SimpleData>
+		<SimpleData name="TOTAL_VAGA">116.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">520 FELIX XAVIER DA CUNHA</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3406540893975,-31.7720558398593</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_particulares.3">
+	<ExtendedData><SchemaData schemaUrl="#escolas_particulares">
+		<SimpleData name="OBJECTID">3</SimpleData>
+		<SimpleData name="Status">M</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">400 FELIX XAVIER DA CUNHA</SimpleData>
+		<SimpleData name="ID">153</SimpleData>
+		<SimpleData name="NOME">COL. SAO JOSE</SimpleData>
+		<SimpleData name="COD_LOGRAD">250.00000000000</SimpleData>
+		<SimpleData name="LOGRADOURO">FELIX XAVIER DA CUNHA</SimpleData>
+		<SimpleData name="N§">400</SimpleData>
+		<SimpleData name="TELEFONE">2258187.00000000000</SimpleData>
+		<SimpleData name="ESFERA">PR</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="FUND">S</SimpleData>
+		<SimpleData name="¦_A_4¦">S</SimpleData>
+		<SimpleData name="¦_A_8¦">S</SimpleData>
+		<SimpleData name="MEDIO">S</SimpleData>
+		<SimpleData name="EJA">N</SimpleData>
+		<SimpleData name="ESP">N</SimpleData>
+		<SimpleData name="PROF">N</SimpleData>
+		<SimpleData name="SUPERIOR">N</SimpleData>
+		<SimpleData name="INFANTIL_1">137.00000000000</SimpleData>
+		<SimpleData name="¦_4¦">382</SimpleData>
+		<SimpleData name="¦_8¦">559</SimpleData>
+		<SimpleData name="MEDIO_1">589</SimpleData>
+		<SimpleData name="TOTAL_VAGA">1667.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">400 FELIX XAVIER DA CUNHA</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3418993476804,-31.775142509643</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_particulares.4">
+	<ExtendedData><SchemaData schemaUrl="#escolas_particulares">
+		<SimpleData name="OBJECTID">4</SimpleData>
+		<SimpleData name="Status">M</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">541 RIO GRANDE</SimpleData>
+		<SimpleData name="ID">154</SimpleData>
+		<SimpleData name="NOME">ESC. ASSIST. DE ENS. FUND. PROFESSORA ULINA B. LOPES</SimpleData>
+		<SimpleData name="COD_LOGRAD">9551.00000000000</SimpleData>
+		<SimpleData name="LOGRADOURO">RIO GRANDE</SimpleData>
+		<SimpleData name="N§">541</SimpleData>
+		<SimpleData name="TELEFONE">2225398.00000000000</SimpleData>
+		<SimpleData name="ESFERA">PR</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="FUND">S</SimpleData>
+		<SimpleData name="¦_A_4¦">S</SimpleData>
+		<SimpleData name="¦_A_8¦">N</SimpleData>
+		<SimpleData name="MEDIO">N</SimpleData>
+		<SimpleData name="EJA">N</SimpleData>
+		<SimpleData name="ESP">N</SimpleData>
+		<SimpleData name="PROF">N</SimpleData>
+		<SimpleData name="SUPERIOR">N</SimpleData>
+		<SimpleData name="INFANTIL_1">30.00000000000</SimpleData>
+		<SimpleData name="¦_4¦">90</SimpleData>
+		<SimpleData name="¦_8¦">19</SimpleData>
+		<SimpleData name="MEDIO_1">0</SimpleData>
+		<SimpleData name="TOTAL_VAGA">139.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">541 RIO GRANDE</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.2336758930228,-31.7559963148609</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_particulares.5">
+	<ExtendedData><SchemaData schemaUrl="#escolas_particulares">
+		<SimpleData name="OBJECTID">5</SimpleData>
+		<SimpleData name="Status">M</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">3553 ANCHIETA</SimpleData>
+		<SimpleData name="ID">156</SimpleData>
+		<SimpleData name="NOME">IESC. ENS. NOSSA SENHORA DA LUZ</SimpleData>
+		<SimpleData name="COD_LOGRAD">4.00000000000</SimpleData>
+		<SimpleData name="LOGRADOURO">ANCHIETA</SimpleData>
+		<SimpleData name="N§">3553</SimpleData>
+		<SimpleData name="TELEFONE">2225721.00000000000</SimpleData>
+		<SimpleData name="ESFERA">PR</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="FUND">S</SimpleData>
+		<SimpleData name="¦_A_4¦">S</SimpleData>
+		<SimpleData name="¦_A_8¦">S</SimpleData>
+		<SimpleData name="MEDIO">N</SimpleData>
+		<SimpleData name="EJA">N</SimpleData>
+		<SimpleData name="ESP">N</SimpleData>
+		<SimpleData name="PROF">N</SimpleData>
+		<SimpleData name="SUPERIOR">N</SimpleData>
+		<SimpleData name="INFANTIL_1">14.00000000000</SimpleData>
+		<SimpleData name="¦_4¦">71</SimpleData>
+		<SimpleData name="¦_8¦">53</SimpleData>
+		<SimpleData name="MEDIO_1">0</SimpleData>
+		<SimpleData name="TOTAL_VAGA">138.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">3553 ANCHIETA</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3343336348248,-31.7546734587082</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_particulares.6">
+	<ExtendedData><SchemaData schemaUrl="#escolas_particulares">
+		<SimpleData name="OBJECTID">6</SimpleData>
+		<SimpleData name="Status">M</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">909 FELIX XAVIER DA CUNHA</SimpleData>
+		<SimpleData name="ID">157</SimpleData>
+		<SimpleData name="NOME">INSTITUTO SAO BENEDITO - ESC 1ø G INC</SimpleData>
+		<SimpleData name="COD_LOGRAD">250.00000000000</SimpleData>
+		<SimpleData name="LOGRADOURO">FELIX XAVIER DA CUNHA</SimpleData>
+		<SimpleData name="N§">909</SimpleData>
+		<SimpleData name="TELEFONE">2223831.00000000000</SimpleData>
+		<SimpleData name="ESFERA">PR</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="FUND">S</SimpleData>
+		<SimpleData name="¦_A_4¦">S</SimpleData>
+		<SimpleData name="¦_A_8¦">N</SimpleData>
+		<SimpleData name="MEDIO">N</SimpleData>
+		<SimpleData name="EJA">N</SimpleData>
+		<SimpleData name="ESP">N</SimpleData>
+		<SimpleData name="PROF">N</SimpleData>
+		<SimpleData name="SUPERIOR">N</SimpleData>
+		<SimpleData name="INFANTIL_1">0.00000000000</SimpleData>
+		<SimpleData name="¦_4¦">94</SimpleData>
+		<SimpleData name="¦_8¦">0</SimpleData>
+		<SimpleData name="MEDIO_1">0</SimpleData>
+		<SimpleData name="TOTAL_VAGA">94.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">909 FELIX XAVIER DA CUNHA</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3373915201119,-31.7634563722267</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_particulares.7">
+	<ExtendedData><SchemaData schemaUrl="#escolas_particulares">
+		<SimpleData name="OBJECTID">7</SimpleData>
+		<SimpleData name="Status">M</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">6197 FERNANDO OSORIO</SimpleData>
+		<SimpleData name="ID">158</SimpleData>
+		<SimpleData name="NOME">ESC. DE EDUCA. INF. DA SOC. RECREAT. 15 DE JULHO</SimpleData>
+		<SimpleData name="COD_LOGRAD">252.00000000000</SimpleData>
+		<SimpleData name="LOGRADOURO">FERNANDO OSORIO</SimpleData>
+		<SimpleData name="N§">6197</SimpleData>
+		<SimpleData name="TELEFONE">2736766.00000000000</SimpleData>
+		<SimpleData name="ESFERA">PR</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="FUND">N</SimpleData>
+		<SimpleData name="¦_A_4¦">N</SimpleData>
+		<SimpleData name="¦_A_8¦">N</SimpleData>
+		<SimpleData name="MEDIO">N</SimpleData>
+		<SimpleData name="EJA">N</SimpleData>
+		<SimpleData name="ESP">N</SimpleData>
+		<SimpleData name="PROF">N</SimpleData>
+		<SimpleData name="SUPERIOR">N</SimpleData>
+		<SimpleData name="INFANTIL_1">11.00000000000</SimpleData>
+		<SimpleData name="¦_4¦">0</SimpleData>
+		<SimpleData name="¦_8¦">0</SimpleData>
+		<SimpleData name="MEDIO_1">0</SimpleData>
+		<SimpleData name="TOTAL_VAGA">11.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">6197 FERNANDO OSORIO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3407561408173,-31.6887616793434</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_particulares.8">
+	<ExtendedData><SchemaData schemaUrl="#escolas_particulares">
+		<SimpleData name="OBJECTID">8</SimpleData>
+		<SimpleData name="Status">T</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">651 CRISTOVAO JOSE DOS SANTOS</SimpleData>
+		<SimpleData name="ID">159</SimpleData>
+		<SimpleData name="NOME">INST. ASSIST. ESPIR. LAR DE JESUS. ESC. DE 1ø GRAU INCOMPLETO</SimpleData>
+		<SimpleData name="COD_LOGRAD">123.00000000000</SimpleData>
+		<SimpleData name="LOGRADOURO">CRISTOVAO JOSE DOS SANTOS</SimpleData>
+		<SimpleData name="N§">651</SimpleData>
+		<SimpleData name="TELEFONE">2230276.00000000000</SimpleData>
+		<SimpleData name="ESFERA">PR</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="FUND">S</SimpleData>
+		<SimpleData name="¦_A_4¦">S</SimpleData>
+		<SimpleData name="¦_A_8¦">N</SimpleData>
+		<SimpleData name="MEDIO">N</SimpleData>
+		<SimpleData name="EJA">N</SimpleData>
+		<SimpleData name="ESP">N</SimpleData>
+		<SimpleData name="PROF">N</SimpleData>
+		<SimpleData name="SUPERIOR">N</SimpleData>
+		<SimpleData name="INFANTIL_1">26.00000000000</SimpleData>
+		<SimpleData name="¦_4¦">97</SimpleData>
+		<SimpleData name="¦_8¦">0</SimpleData>
+		<SimpleData name="MEDIO_1">0</SimpleData>
+		<SimpleData name="TOTAL_VAGA">123.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">651 CRISTOVAO JOSE DOS SANTOS</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3293234603578,-31.7297172486016</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_particulares.9">
+	<ExtendedData><SchemaData schemaUrl="#escolas_particulares">
+		<SimpleData name="OBJECTID">9</SimpleData>
+		<SimpleData name="Status">M</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">251 JOAO MANOEL</SimpleData>
+		<SimpleData name="ID">160</SimpleData>
+		<SimpleData name="NOME">SOC. ESPIRITA. ASSIST. DONA CONCEICAO</SimpleData>
+		<SimpleData name="COD_LOGRAD">450.00000000000</SimpleData>
+		<SimpleData name="LOGRADOURO">JOAO MANOEL</SimpleData>
+		<SimpleData name="N§">251</SimpleData>
+		<SimpleData name="TELEFONE">2222636.00000000000</SimpleData>
+		<SimpleData name="ESFERA">PR</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="FUND">N</SimpleData>
+		<SimpleData name="¦_A_4¦">N</SimpleData>
+		<SimpleData name="¦_A_8¦">N</SimpleData>
+		<SimpleData name="MEDIO">N</SimpleData>
+		<SimpleData name="EJA">N</SimpleData>
+		<SimpleData name="ESP">N</SimpleData>
+		<SimpleData name="PROF">N</SimpleData>
+		<SimpleData name="SUPERIOR">N</SimpleData>
+		<SimpleData name="INFANTIL_1">49.00000000000</SimpleData>
+		<SimpleData name="¦_4¦">0</SimpleData>
+		<SimpleData name="¦_8¦">0</SimpleData>
+		<SimpleData name="MEDIO_1">0</SimpleData>
+		<SimpleData name="TOTAL_VAGA">49.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">251 JOAO MANOEL</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3453999950171,-31.7806600045805</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_particulares.10">
+	<ExtendedData><SchemaData schemaUrl="#escolas_particulares">
+		<SimpleData name="OBJECTID">10</SimpleData>
+		<SimpleData name="Status">M</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">366 OSORIO</SimpleData>
+		<SimpleData name="ID">161</SimpleData>
+		<SimpleData name="NOME">ESC. DE ENS. FUND. CASTRO ALVES</SimpleData>
+		<SimpleData name="COD_LOGRAD">302.00000000000</SimpleData>
+		<SimpleData name="LOGRADOURO">OSORIO</SimpleData>
+		<SimpleData name="N§">366</SimpleData>
+		<SimpleData name="TELEFONE">2782726.00000000000</SimpleData>
+		<SimpleData name="ESFERA">PR</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="FUND">S</SimpleData>
+		<SimpleData name="¦_A_4¦">S</SimpleData>
+		<SimpleData name="¦_A_8¦">S</SimpleData>
+		<SimpleData name="MEDIO">N</SimpleData>
+		<SimpleData name="EJA">N</SimpleData>
+		<SimpleData name="ESP">N</SimpleData>
+		<SimpleData name="PROF">N</SimpleData>
+		<SimpleData name="SUPERIOR">N</SimpleData>
+		<SimpleData name="INFANTIL_1">103.00000000000</SimpleData>
+		<SimpleData name="¦_4¦">148</SimpleData>
+		<SimpleData name="¦_8¦">97</SimpleData>
+		<SimpleData name="MEDIO_1">0</SimpleData>
+		<SimpleData name="TOTAL_VAGA">348.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">366 OSORIO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.345776112041,-31.7741365481177</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_particulares.11">
+	<ExtendedData><SchemaData schemaUrl="#escolas_particulares">
+		<SimpleData name="OBJECTID">11</SimpleData>
+		<SimpleData name="Status">M</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">602 GONCALVES CHAVES</SimpleData>
+		<SimpleData name="ID">162</SimpleData>
+		<SimpleData name="NOME">ESC. DE ENS. FUND. SAO FRANCISCO DE ASSIS</SimpleData>
+		<SimpleData name="COD_LOGRAD">309.00000000000</SimpleData>
+		<SimpleData name="LOGRADOURO">GONCALVES CHAVES</SimpleData>
+		<SimpleData name="N§">602</SimpleData>
+		<SimpleData name="TELEFONE">2227651.00000000000</SimpleData>
+		<SimpleData name="ESFERA">PR</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="FUND">S</SimpleData>
+		<SimpleData name="¦_A_4¦">S</SimpleData>
+		<SimpleData name="¦_A_8¦">N</SimpleData>
+		<SimpleData name="MEDIO">N</SimpleData>
+		<SimpleData name="EJA">N</SimpleData>
+		<SimpleData name="ESP">N</SimpleData>
+		<SimpleData name="PROF">N</SimpleData>
+		<SimpleData name="SUPERIOR">N</SimpleData>
+		<SimpleData name="INFANTIL_1">26.00000000000</SimpleData>
+		<SimpleData name="¦_4¦">266</SimpleData>
+		<SimpleData name="¦_8¦">0</SimpleData>
+		<SimpleData name="MEDIO_1">0</SimpleData>
+		<SimpleData name="TOTAL_VAGA">292.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">602 GONCALVES CHAVES</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3389078097562,-31.7704315401858</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_particulares.12">
+	<ExtendedData><SchemaData schemaUrl="#escolas_particulares">
+		<SimpleData name="OBJECTID">12</SimpleData>
+		<SimpleData name="Status">M</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">1125 OSORIO</SimpleData>
+		<SimpleData name="ID">164</SimpleData>
+		<SimpleData name="NOME">ESC. DE ENS. FUND. UNIAO</SimpleData>
+		<SimpleData name="COD_LOGRAD">302.00000000000</SimpleData>
+		<SimpleData name="LOGRADOURO">OSORIO</SimpleData>
+		<SimpleData name="N§">1125</SimpleData>
+		<SimpleData name="TELEFONE">2251566.00000000000</SimpleData>
+		<SimpleData name="ESFERA">PR</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="FUND">S</SimpleData>
+		<SimpleData name="¦_A_4¦">S</SimpleData>
+		<SimpleData name="¦_A_8¦">S</SimpleData>
+		<SimpleData name="MEDIO">N</SimpleData>
+		<SimpleData name="EJA">N</SimpleData>
+		<SimpleData name="ESP">N</SimpleData>
+		<SimpleData name="PROF">N</SimpleData>
+		<SimpleData name="SUPERIOR">N</SimpleData>
+		<SimpleData name="INFANTIL_1">7.00000000000</SimpleData>
+		<SimpleData name="¦_4¦">108</SimpleData>
+		<SimpleData name="¦_8¦">76</SimpleData>
+		<SimpleData name="MEDIO_1">0</SimpleData>
+		<SimpleData name="TOTAL_VAGA">191.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">1125 OSORIO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3393013360474,-31.7580970596926</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_particulares.13">
+	<ExtendedData><SchemaData schemaUrl="#escolas_particulares">
+		<SimpleData name="OBJECTID">13</SimpleData>
+		<SimpleData name="Status">M</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">1641 VOLUNTARIOS DA PATRIA</SimpleData>
+		<SimpleData name="ID">165</SimpleData>
+		<SimpleData name="NOME">ESC. LUTERANA DE ENS. FUND. DA REDENCAO</SimpleData>
+		<SimpleData name="COD_LOGRAD">938.00000000000</SimpleData>
+		<SimpleData name="LOGRADOURO">VOLUNTARIOS DA PATRIA</SimpleData>
+		<SimpleData name="N§">1641</SimpleData>
+		<SimpleData name="TELEFONE">2279809.00000000000</SimpleData>
+		<SimpleData name="ESFERA">PR</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="FUND">S</SimpleData>
+		<SimpleData name="¦_A_4¦">S</SimpleData>
+		<SimpleData name="¦_A_8¦">N</SimpleData>
+		<SimpleData name="MEDIO">N</SimpleData>
+		<SimpleData name="EJA">N</SimpleData>
+		<SimpleData name="ESP">N</SimpleData>
+		<SimpleData name="PROF">N</SimpleData>
+		<SimpleData name="SUPERIOR">N</SimpleData>
+		<SimpleData name="INFANTIL_1">29.00000000000</SimpleData>
+		<SimpleData name="¦_4¦">49</SimpleData>
+		<SimpleData name="¦_8¦">0</SimpleData>
+		<SimpleData name="MEDIO_1">0</SimpleData>
+		<SimpleData name="TOTAL_VAGA">78.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">1641 VOLUNTARIOS DA PATRIA</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3477458291806,-31.7642444334551</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_particulares.14">
+	<ExtendedData><SchemaData schemaUrl="#escolas_particulares">
+		<SimpleData name="OBJECTID">14</SimpleData>
+		<SimpleData name="Status">M</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">1274 ANCHIETA</SimpleData>
+		<SimpleData name="ID">166</SimpleData>
+		<SimpleData name="NOME">COLEGIO ANGLICANO SANTA MARGARIDA</SimpleData>
+		<SimpleData name="COD_LOGRAD">4.00000000000</SimpleData>
+		<SimpleData name="LOGRADOURO">ANCHIETA</SimpleData>
+		<SimpleData name="N§">1274</SimpleData>
+		<SimpleData name="TELEFONE">2276277.00000000000</SimpleData>
+		<SimpleData name="ESFERA">PR</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="FUND">S</SimpleData>
+		<SimpleData name="¦_A_4¦">S</SimpleData>
+		<SimpleData name="¦_A_8¦">S</SimpleData>
+		<SimpleData name="MEDIO">S</SimpleData>
+		<SimpleData name="EJA">N</SimpleData>
+		<SimpleData name="ESP">N</SimpleData>
+		<SimpleData name="PROF">N</SimpleData>
+		<SimpleData name="SUPERIOR">S</SimpleData>
+		<SimpleData name="INFANTIL_1">10.00000000000</SimpleData>
+		<SimpleData name="¦_4¦">89</SimpleData>
+		<SimpleData name="¦_8¦">106</SimpleData>
+		<SimpleData name="MEDIO_1">169</SimpleData>
+		<SimpleData name="PROF_1">100</SimpleData>
+		<SimpleData name="TOTAL_VAGA">474.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">1274 ANCHIETA</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3421637759172,-31.7739731348679</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_particulares.15">
+	<ExtendedData><SchemaData schemaUrl="#escolas_particulares">
+		<SimpleData name="OBJECTID">15</SimpleData>
+		<SimpleData name="Status">M</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">902 QUINZE DE NOVEMBRO</SimpleData>
+		<SimpleData name="ID">167</SimpleData>
+		<SimpleData name="NOME">ESCOLA DE ENSINO MEDIO ERICO VERISSIMO</SimpleData>
+		<SimpleData name="COD_LOGRAD">800.00000000000</SimpleData>
+		<SimpleData name="LOGRADOURO">QUINZE DE NOVEMBRO</SimpleData>
+		<SimpleData name="N§">902</SimpleData>
+		<SimpleData name="TELEFONE">2256681.00000000000</SimpleData>
+		<SimpleData name="ESFERA">PR</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="FUND">S</SimpleData>
+		<SimpleData name="¦_A_4¦">S</SimpleData>
+		<SimpleData name="¦_A_8¦">S</SimpleData>
+		<SimpleData name="MEDIO">S</SimpleData>
+		<SimpleData name="EJA">N</SimpleData>
+		<SimpleData name="ESP">N</SimpleData>
+		<SimpleData name="PROF">N</SimpleData>
+		<SimpleData name="SUPERIOR">S</SimpleData>
+		<SimpleData name="INFANTIL_1">47.00000000000</SimpleData>
+		<SimpleData name="¦_4¦">70</SimpleData>
+		<SimpleData name="¦_8¦">91</SimpleData>
+		<SimpleData name="MEDIO_1">83</SimpleData>
+		<SimpleData name="TOTAL_VAGA">291.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">902 QUINZE DE NOVEMBRO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3385145727159,-31.7625864270569</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_particulares.16">
+	<ExtendedData><SchemaData schemaUrl="#escolas_particulares">
+		<SimpleData name="OBJECTID">16</SimpleData>
+		<SimpleData name="Status">M</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">318 ZOLA AMARO</SimpleData>
+		<SimpleData name="ID">169</SimpleData>
+		<SimpleData name="NOME">CENTRO DE REABILIT. DE PELOTAS - CERENEPE</SimpleData>
+		<SimpleData name="COD_LOGRAD">992.00000000000</SimpleData>
+		<SimpleData name="LOGRADOURO">ZOLA AMARO</SimpleData>
+		<SimpleData name="N§">318</SimpleData>
+		<SimpleData name="TELEFONE">2231953.00000000000</SimpleData>
+		<SimpleData name="ESFERA">PR</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="FUND">N</SimpleData>
+		<SimpleData name="¦_A_4¦">N</SimpleData>
+		<SimpleData name="¦_A_8¦">N</SimpleData>
+		<SimpleData name="MEDIO">N</SimpleData>
+		<SimpleData name="EJA">N</SimpleData>
+		<SimpleData name="ESP">S</SimpleData>
+		<SimpleData name="PROF">S</SimpleData>
+		<SimpleData name="SUPERIOR">N</SimpleData>
+		<SimpleData name="INFANTIL_1">0.00000000000</SimpleData>
+		<SimpleData name="¦_4¦">0</SimpleData>
+		<SimpleData name="¦_8¦">0</SimpleData>
+		<SimpleData name="MEDIO_1">0</SimpleData>
+		<SimpleData name="ESP_1">289</SimpleData>
+		<SimpleData name="TOTAL_VAGA">289.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">318 ZOLA AMARO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3385909896732,-31.7409404950284</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

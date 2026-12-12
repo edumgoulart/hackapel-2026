@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="UBS" id="UBS">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="CODLOGRA" type="float"></SimpleField>
+	<SimpleField name="LOGRA" type="string"></SimpleField>
+	<SimpleField name="NUMERO" type="int"></SimpleField>
+	<SimpleField name="NOME" type="string"></SimpleField>
+</Schema>
+<Folder><name>UBS</name>
+  <Placemark id="UBS.1">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">1</SimpleData>
+		<SimpleData name="CODLOGRA">150.00000000000</SimpleData>
+		<SimpleData name="LOGRA">DOMINGOS JOSE DE ALMEIDA</SimpleData>
+		<SimpleData name="NUMERO">4265</SimpleData>
+		<SimpleData name="NOME">UBS AREAL FUNDOS</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.2940938304162,-31.7483456452783</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.2">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">2</SimpleData>
+		<SimpleData name="CODLOGRA">188.00000000000</SimpleData>
+		<SimpleData name="LOGRA">ARNALDO DA SILVA FERREIRA</SimpleData>
+		<SimpleData name="NUMERO">352</SimpleData>
+		<SimpleData name="NOME">UBS GUABIROBA</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3692881150582,-31.7466435919355</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.3">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">3</SimpleData>
+		<SimpleData name="CODLOGRA">913.00000000000</SimpleData>
+		<SimpleData name="LOGRA">LEOPOLDO BROD</SimpleData>
+		<SimpleData name="NUMERO">2297</SimpleData>
+		<SimpleData name="NOME">UBS COHAB PEESTANO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3349650383895,-31.704059959235</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.4">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">4</SimpleData>
+		<SimpleData name="CODLOGRA">851.00000000000</SimpleData>
+		<SimpleData name="LOGRA">SALGADO FILHO</SimpleData>
+		<SimpleData name="NUMERO">67</SimpleData>
+		<SimpleData name="NOME">UBS COHAB TABLADA I</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3284664453307,-31.7374262675131</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.5">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">5</SimpleData>
+		<SimpleData name="CODLOGRA">6015.00000000000</SimpleData>
+		<SimpleData name="LOGRA">AUGUSTO CARVALHO</SimpleData>
+		<SimpleData name="NUMERO">798</SimpleData>
+		<SimpleData name="NOME">UBS COHAB TABLADA ii</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3319709076965,-31.7307069478799</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.6">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">6</SimpleData>
+		<SimpleData name="CODLOGRA">9307.00000000000</SimpleData>
+		<SimpleData name="LOGRA">SETE LMT GETULIO VARGAS</SimpleData>
+		<SimpleData name="NUMERO">184</SimpleData>
+		<SimpleData name="NOME">UBS ESF GETÚLIO VARGAS</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3140160515405,-31.7025029972056</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.7">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">7</SimpleData>
+		<SimpleData name="CODLOGRA">752.00000000000</SimpleData>
+		<SimpleData name="LOGRA">PINHEIRO MACHADO</SimpleData>
+		<SimpleData name="NUMERO">168</SimpleData>
+		<SimpleData name="NOME">UBS PAM FRAGATA</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3844926014099,-31.7550421380313</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.8">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">8</SimpleData>
+		<SimpleData name="CODLOGRA">164.00000000000</SimpleData>
+		<SimpleData name="LOGRA">JOAO PESSOA</SimpleData>
+		<SimpleData name="NUMERO">240</SimpleData>
+		<SimpleData name="NOME">UBS PUERICULTURA</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3368530552896,-31.7793132160489</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.9">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">9</SimpleData>
+		<SimpleData name="CODLOGRA">155.00000000000</SimpleData>
+		<SimpleData name="LOGRA">AMARANTE</SimpleData>
+		<SimpleData name="NUMERO">939</SimpleData>
+		<SimpleData name="NOME">UBS SANSCA</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3477177138525,-31.7572238701902</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.10">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">10</SimpleData>
+		<SimpleData name="CODLOGRA">252.00000000000</SimpleData>
+		<SimpleData name="LOGRA">FERNANDO OSORIO</SimpleData>
+		<SimpleData name="NUMERO">4434</SimpleData>
+		<SimpleData name="NOME">UBS UNIÃO DE BAIRROS</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.342364961998,-31.7128584752569</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.11">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">11</SimpleData>
+		<SimpleData name="CODLOGRA">2431.00000000000</SimpleData>
+		<SimpleData name="LOGRA">LUCIANO GALLET</SimpleData>
+		<SimpleData name="NUMERO">600</SimpleData>
+		<SimpleData name="NOME">UBS ESF VILA MUNICIPAL</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3274972087303,-31.731014828733</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.12">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">12</SimpleData>
+		<SimpleData name="CODLOGRA">2006.00000000000</SimpleData>
+		<SimpleData name="LOGRA">EPITACIO DA SILVA PESSOA</SimpleData>
+		<SimpleData name="NUMERO">1291</SimpleData>
+		<SimpleData name="NOME">UBS VIRGILIO COSTA</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.396371616761,-31.743971384038</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.13">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">13</SimpleData>
+		<SimpleData name="CODLOGRA">119.00000000000</SimpleData>
+		<SimpleData name="LOGRA">PERY RIBAS</SimpleData>
+		<SimpleData name="NUMERO">523</SimpleData>
+		<SimpleData name="NOME">UBS ARCO IRIS</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.30581019627,-31.7205865113887</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.14">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">14</SimpleData>
+		<SimpleData name="CODLOGRA">1751.00000000000</SimpleData>
+		<SimpleData name="LOGRA">APOLINÁRIO PORTO ALEGRE</SimpleData>
+		<SimpleData name="NUMERO">290</SimpleData>
+		<SimpleData name="NOME">UBS AREAL I</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3292127145604,-31.7553576017438</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.15">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">15</SimpleData>
+		<SimpleData name="CODLOGRA">9509.00000000000</SimpleData>
+		<SimpleData name="LOGRA">ARATIBA</SimpleData>
+		<SimpleData name="NUMERO">12</SimpleData>
+		<SimpleData name="NOME">UBS ESF BARRO DURO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.212270015026,-31.7356282714914</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.16">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">16</SimpleData>
+		<SimpleData name="CODLOGRA">2234.00000000000</SimpleData>
+		<SimpleData name="LOGRA">ITALIA</SimpleData>
+		<SimpleData name="NUMERO">340</SimpleData>
+		<SimpleData name="NOME">UBS ESF BOM JESUS</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3200554260241,-31.7464935988846</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.17">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">17</SimpleData>
+		<SimpleData name="CODLOGRA">3197.00000000000</SimpleData>
+		<SimpleData name="LOGRA">PAULO SIMOES LOPES</SimpleData>
+		<SimpleData name="NUMERO">230</SimpleData>
+		<SimpleData name="NOME">UBS COHAB FRAGATA</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3866649328759,-31.7431255484151</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.18">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">18</SimpleData>
+		<SimpleData name="CODLOGRA">138.00000000000</SimpleData>
+		<SimpleData name="LOGRA">ERNANI OSMAR BLAAS</SimpleData>
+		<SimpleData name="NUMERO">344</SimpleData>
+		<SimpleData name="NOME">UBS COHAB LINDÓIA</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.34849898278,-31.7103434647089</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.19">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">19</SimpleData>
+		<SimpleData name="CODLOGRA">5155.00000000000</SimpleData>
+		<SimpleData name="LOGRA">BARÃO DE ITAMARACA</SimpleData>
+		<SimpleData name="NUMERO">690</SimpleData>
+		<SimpleData name="NOME">UBS CRUZEIRO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3240559396148,-31.7638167154109</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.20">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">20</SimpleData>
+		<SimpleData name="CODLOGRA">2057.00000000000</SimpleData>
+		<SimpleData name="LOGRA">ULYSSES BATINGA</SimpleData>
+		<SimpleData name="NUMERO">749</SimpleData>
+		<SimpleData name="NOME">UBS DOM PEDRO I</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3745957621437,-31.7632731587813</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.21">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">21</SimpleData>
+		<SimpleData name="CODLOGRA">351.00000000000</SimpleData>
+		<SimpleData name="LOGRA">ULYSSES SILEVIRA GUIMARAES</SimpleData>
+		<SimpleData name="NUMERO">2067</SimpleData>
+		<SimpleData name="NOME">UBS DUNAS</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3186445426432,-31.7391774496335</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.22">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">22</SimpleData>
+		<SimpleData name="CODLOGRA">2737.00000000000</SimpleData>
+		<SimpleData name="LOGRA">CARLOS ANDRADE</SimpleData>
+		<SimpleData name="NUMERO">0</SimpleData>
+		<SimpleData name="NOME">UBS FRAGET</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3692331128096,-31.7530495746163</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.23">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">23</SimpleData>
+		<SimpleData name="CODLOGRA">252.00000000000</SimpleData>
+		<SimpleData name="LOGRA">FERNANDO OSORIO</SimpleData>
+		<SimpleData name="NUMERO">7430</SimpleData>
+		<SimpleData name="NOME">UBS JARDIM DE ALAH</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.341403116277,-31.684258921305</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.24">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">24</SimpleData>
+		<SimpleData name="CODLOGRA">9545.00000000000</SimpleData>
+		<SimpleData name="LOGRA">SÃO BORJA</SimpleData>
+		<SimpleData name="NUMERO">0</SimpleData>
+		<SimpleData name="NOME">UBS DR BRENO A NUNES</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.230451588994,-31.7609397407113</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.25">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">25</SimpleData>
+		<SimpleData name="CODLOGRA">6113.00000000000</SimpleData>
+		<SimpleData name="LOGRA">DARCY VARGAS</SimpleData>
+		<SimpleData name="NUMERO">212</SimpleData>
+		<SimpleData name="NOME">UBS NAVEGANTES</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3212580641771,-31.7719402333224</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.26">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">26</SimpleData>
+		<SimpleData name="CODLOGRA">267.00000000000</SimpleData>
+		<SimpleData name="LOGRA">FRANCISCO RIBEIRO DA SILVA</SimpleData>
+		<SimpleData name="NUMERO">507</SimpleData>
+		<SimpleData name="NOME">UBS OBELISCO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3050694618172,-31.7396555430995</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.27">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">27</SimpleData>
+		<SimpleData name="CODLOGRA">6219.00000000000</SimpleData>
+		<SimpleData name="LOGRA">QUATORZE NCL RES  PESTANO</SimpleData>
+		<SimpleData name="NUMERO">250</SimpleData>
+		<SimpleData name="NOME">UBS PESTANO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3224989282162,-31.7031271127359</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.28">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">28</SimpleData>
+		<SimpleData name="CODLOGRA">5802.00000000000</SimpleData>
+		<SimpleData name="LOGRA">MARQUES DE OLINDA</SimpleData>
+		<SimpleData name="NUMERO">1291</SimpleData>
+		<SimpleData name="NOME">UBS PY CRESPO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3543481923798,-31.715785114604</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.29">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">29</SimpleData>
+		<SimpleData name="CODLOGRA">14.00000000000</SimpleData>
+		<SimpleData name="LOGRA">ILDEFONSO SIMOES LOPES</SimpleData>
+		<SimpleData name="NUMERO">5225</SimpleData>
+		<SimpleData name="NOME">UBS SANGA FUNDA</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.2934850717034,-31.6928932478556</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.30">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">30</SimpleData>
+		<SimpleData name="CODLOGRA">175.00000000000</SimpleData>
+		<SimpleData name="LOGRA">VICONDESSA DA GRAÇA</SimpleData>
+		<SimpleData name="NUMERO">107</SimpleData>
+		<SimpleData name="NOME">UBS SIMÕES LOPES</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3570806027618,-31.7743481537854</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.31">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">31</SimpleData>
+		<SimpleData name="CODLOGRA">6240.00000000000</SimpleData>
+		<SimpleData name="LOGRA">ARTHUR RAUBACH</SimpleData>
+		<SimpleData name="NUMERO">121</SimpleData>
+		<SimpleData name="NOME">UBS SITIO FLORESTA</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3576172246294,-31.6940032009819</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.32">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">32</SimpleData>
+		<SimpleData name="CODLOGRA">41.00000000000</SimpleData>
+		<SimpleData name="LOGRA">QUATRO VL PRINCESA</SimpleData>
+		<SimpleData name="NUMERO">3205</SimpleData>
+		<SimpleData name="NOME">UBS VILA PRINCESA</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3336986047658,-31.6525368514262</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.33">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">33</SimpleData>
+		<SimpleData name="CODLOGRA">600.00000000000</SimpleData>
+		<SimpleData name="LOGRA">JOAO THOMAS MUNHOZ</SimpleData>
+		<SimpleData name="NUMERO">270</SimpleData>
+		<SimpleData name="NOME">UBS BALSA</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3204551805107,-31.7778890876818</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.34">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">34</SimpleData>
+		<SimpleData name="CODLOGRA">1753.00000000000</SimpleData>
+		<SimpleData name="LOGRA">GOMES JARDIM</SimpleData>
+		<SimpleData name="NUMERO">77</SimpleData>
+		<SimpleData name="NOME">UBS LEOCÁDIA</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3303685290411,-31.7547511484957</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.35">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">35</SimpleData>
+		<SimpleData name="CODLOGRA">1954.00000000000</SimpleData>
+		<SimpleData name="LOGRA">GUARARAPES</SimpleData>
+		<SimpleData name="NUMERO">50</SimpleData>
+		<SimpleData name="NOME">UBS  CSU AREAL UFPEL</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3176672616032,-31.7557584674111</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.36">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">36</SimpleData>
+		<SimpleData name="CODLOGRA">1752.00000000000</SimpleData>
+		<SimpleData name="LOGRA">DAVID CANABARRO</SimpleData>
+		<SimpleData name="NUMERO">890</SimpleData>
+		<SimpleData name="NOME">UBS  CSU AREAL UFPEL</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3242058754304,-31.7513397651676</coordinates></Point>
+  </Placemark>
+  <Placemark id="UBS.37">
+	<ExtendedData><SchemaData schemaUrl="#UBS">
+		<SimpleData name="OBJECTID">37</SimpleData>
+		<SimpleData name="CODLOGRA">3103.00000000000</SimpleData>
+		<SimpleData name="LOGRA">SANTA CECÍLA</SimpleData>
+		<SimpleData name="NUMERO">308</SimpleData>
+		<SimpleData name="NOME">UBS ESF SANTA TEREZINHA - UCPEL</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.349916164866,-31.7256026004944</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

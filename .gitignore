@@ -1,0 +1,30 @@
+# Ambiente Python
+.venv/
+__pycache__/
+*.pyc
+
+# Modelo Digital de Terreno: 1,4 GB, passa do limite do GitHub (100 MB por arquivo).
+# Pegar com quem tem o kit original e colocar nesta mesma pasta.
+HackaPel 2026 - Material de Apoio/MDT - Modelo Digital de Terreno/*.tif
+HackaPel 2026 - Material de Apoio/MDT - Modelo Digital de Terreno/*.ovr
+HackaPel 2026 - Material de Apoio/MDT - Modelo Digital de Terreno/*.aux.xml
+
+# Vídeos e áudios brutos (grandes demais; a transcrição .md vai para o repo)
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.m4a
+*.wav
+*.mp3
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Segredos
+.env
+.env.*

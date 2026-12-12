@@ -1,0 +1,1103 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="escolas_estaduais" id="escolas_estaduais">
+	<SimpleField name="OBJECTID_1" type="int"></SimpleField>
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="Score" type="int"></SimpleField>
+	<SimpleField name="Side" type="string"></SimpleField>
+	<SimpleField name="ARC_Street" type="string"></SimpleField>
+	<SimpleField name="ID" type="int"></SimpleField>
+	<SimpleField name="NOME" type="string"></SimpleField>
+	<SimpleField name="COD_LOGRAD" type="float"></SimpleField>
+	<SimpleField name="N§" type="int"></SimpleField>
+	<SimpleField name="TELEFONE" type="float"></SimpleField>
+	<SimpleField name="ESFE_ADM" type="string"></SimpleField>
+	<SimpleField name="INFANTIL" type="string"></SimpleField>
+	<SimpleField name="TOTAL_VAGA" type="float"></SimpleField>
+	<SimpleField name="ENDERECO" type="string"></SimpleField>
+	<SimpleField name="ID_2" type="int"></SimpleField>
+	<SimpleField name="POINT_X" type="float"></SimpleField>
+	<SimpleField name="POINT_Y" type="float"></SimpleField>
+</Schema>
+<Folder><name>escolas_estaduais</name>
+  <Placemark id="escolas_estaduais.1">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">1</SimpleData>
+		<SimpleData name="OBJECTID">1</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">32 DOMINGOS RODRIGUES</SimpleData>
+		<SimpleData name="ID">101</SimpleData>
+		<SimpleData name="NOME">CENT RECREACAO MAL IGNACIO DE FREITAS ROLIM</SimpleData>
+		<SimpleData name="COD_LOGRAD">151.00000000000</SimpleData>
+		<SimpleData name="N§">32</SimpleData>
+		<SimpleData name="TELEFONE">2273603.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="TOTAL_VAGA">182.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">32 DOMINGOS RODRIGUES</SimpleData>
+		<SimpleData name="ID_2">1</SimpleData>
+		<SimpleData name="POINT_X">373660.46913200000</SimpleData>
+		<SimpleData name="POINT_Y">6483149.82615000103</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3354406608684,-31.7810209331198</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.2">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">2</SimpleData>
+		<SimpleData name="OBJECTID">2</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">671 JOAQUIM FERREIRA DE MELLO</SimpleData>
+		<SimpleData name="ID">102</SimpleData>
+		<SimpleData name="NOME">COLEGIO ESTADUAL CASSIANO DO NASCIMENTO</SimpleData>
+		<SimpleData name="COD_LOGRAD">152.00000000000</SimpleData>
+		<SimpleData name="N§">671</SimpleData>
+		<SimpleData name="TELEFONE">2735773.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="TOTAL_VAGA">1994.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">671 JOAQUIM FERREIRA DE MELLO</SimpleData>
+		<SimpleData name="ID_2">2</SimpleData>
+		<SimpleData name="POINT_X">373488.60781399999</SimpleData>
+		<SimpleData name="POINT_Y">6486972.74478999898</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.336759479756,-31.7465203786344</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.3">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">3</SimpleData>
+		<SimpleData name="OBJECTID">3</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">1656 BENTO MARTINS</SimpleData>
+		<SimpleData name="ID">103</SimpleData>
+		<SimpleData name="NOME">COLEGIO ESTADUAL D. JOAO BRAGA</SimpleData>
+		<SimpleData name="COD_LOGRAD">58.00000000000</SimpleData>
+		<SimpleData name="N§">1656</SimpleData>
+		<SimpleData name="TELEFONE">2254269.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">1435.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">1656 BENTO MARTINS</SimpleData>
+		<SimpleData name="ID_2">3</SimpleData>
+		<SimpleData name="POINT_X">373841.13671300001</SimpleData>
+		<SimpleData name="POINT_Y">6484487.05944999959</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3333599040261,-31.7689795308999</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.4">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">4</SimpleData>
+		<SimpleData name="OBJECTID">4</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">1459 BENJAMIN CONSTANT BOTELHO DE MAGALHAES</SimpleData>
+		<SimpleData name="ID">104</SimpleData>
+		<SimpleData name="NOME">COLEGIO ESTADUAL FELIX DA CUNHA</SimpleData>
+		<SimpleData name="COD_LOGRAD">56.00000000000</SimpleData>
+		<SimpleData name="N§">1459</SimpleData>
+		<SimpleData name="TELEFONE">2786677.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="TOTAL_VAGA">1229.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">1459 BENJAMIN CONSTANT BOTELHO DE MAGALHAES</SimpleData>
+		<SimpleData name="ID_2">4</SimpleData>
+		<SimpleData name="POINT_X">373120.47930399998</SimpleData>
+		<SimpleData name="POINT_Y">6483244.11503999960</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.34113017298,-31.7801105159798</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.5">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">5</SimpleData>
+		<SimpleData name="OBJECTID">5</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">818 OSORIO</SimpleData>
+		<SimpleData name="ID">105</SimpleData>
+		<SimpleData name="NOME">ESCOLA TECNICA ESTADUAL JOAO XXIII</SimpleData>
+		<SimpleData name="COD_LOGRAD">302.00000000000</SimpleData>
+		<SimpleData name="N§">818</SimpleData>
+		<SimpleData name="TELEFONE">2224103.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">251.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">818 OSORIO</SimpleData>
+		<SimpleData name="ID_2">5</SimpleData>
+		<SimpleData name="POINT_X">372962.40166999999</SimpleData>
+		<SimpleData name="POINT_Y">6484852.68144000042</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3425896959054,-31.7655842156781</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.6">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">6</SimpleData>
+		<SimpleData name="OBJECTID">6</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">75 EVARISTO DA VEIGA</SimpleData>
+		<SimpleData name="ID">106</SimpleData>
+		<SimpleData name="NOME">ESCOLA TECNICA ESTADUAL PROFESSORA SYLVIA MELLO</SimpleData>
+		<SimpleData name="COD_LOGRAD">2655.00000000000</SimpleData>
+		<SimpleData name="N§">75</SimpleData>
+		<SimpleData name="TELEFONE">2811655.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="TOTAL_VAGA">2775.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">75 EVARISTO DA VEIGA</SimpleData>
+		<SimpleData name="ID_2">6</SimpleData>
+		<SimpleData name="POINT_X">370016.94299200003</SimpleData>
+		<SimpleData name="POINT_Y">6485891.18623999972</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3735471547964,-31.7558855736451</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.7">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">7</SimpleData>
+		<SimpleData name="OBJECTID">7</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">4078 FERNANDO OSORIO</SimpleData>
+		<SimpleData name="ID">108</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN ADOLFO FETTER</SimpleData>
+		<SimpleData name="COD_LOGRAD">252.00000000000</SimpleData>
+		<SimpleData name="N§">4078</SimpleData>
+		<SimpleData name="TELEFONE">2735705.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="TOTAL_VAGA">256.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">4078 FERNANDO OSORIO</SimpleData>
+		<SimpleData name="ID_2">7</SimpleData>
+		<SimpleData name="POINT_X">372861.40200000000</SimpleData>
+		<SimpleData name="POINT_Y">6490365.40942000039</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3429381967894,-31.7158498748101</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.8">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">8</SimpleData>
+		<SimpleData name="OBJECTID">8</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">818 OSORIO</SimpleData>
+		<SimpleData name="ID">110</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN CORONEL PEDRO OSORIO</SimpleData>
+		<SimpleData name="COD_LOGRAD">302.00000000000</SimpleData>
+		<SimpleData name="N§">818</SimpleData>
+		<SimpleData name="TELEFONE">2224103.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">857.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">818 OSORIO</SimpleData>
+		<SimpleData name="ID_2">8</SimpleData>
+		<SimpleData name="POINT_X">372965.37553000002</SimpleData>
+		<SimpleData name="POINT_Y">6484860.94213999994</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3425572239432,-31.7655100381788</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.9">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">9</SimpleData>
+		<SimpleData name="OBJECTID">9</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">50 CRISTOVAO JOSE DOS SANTOS</SimpleData>
+		<SimpleData name="ID">111</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL FUN DOM ANTONIO ZATTERA</SimpleData>
+		<SimpleData name="COD_LOGRAD">123.00000000000</SimpleData>
+		<SimpleData name="N§">50</SimpleData>
+		<SimpleData name="TELEFONE">2735900.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">45.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">50 CRISTOVAO JOSE DOS SANTOS</SimpleData>
+		<SimpleData name="ID_2">9</SimpleData>
+		<SimpleData name="POINT_X">373926.49574599997</SimpleData>
+		<SimpleData name="POINT_Y">6488282.94039000105</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3319683248747,-31.7347512145662</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.10">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">10</SimpleData>
+		<SimpleData name="OBJECTID">10</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">1511 ARAUJO</SimpleData>
+		<SimpleData name="ID">112</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN DOM JOAQUIM FERREIRA DE MELLO</SimpleData>
+		<SimpleData name="COD_LOGRAD">758.00000000000</SimpleData>
+		<SimpleData name="N§">1511</SimpleData>
+		<SimpleData name="TELEFONE">2225597.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="TOTAL_VAGA">396.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">1511 ARAUJO</SimpleData>
+		<SimpleData name="ID_2">10</SimpleData>
+		<SimpleData name="POINT_X">372774.07206199999</SimpleData>
+		<SimpleData name="POINT_Y">6485779.38824999891</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3444570787061,-31.7572046525356</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.11">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">11</SimpleData>
+		<SimpleData name="OBJECTID">11</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">239 CRUZ SECCO</SimpleData>
+		<SimpleData name="ID">113</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN DR ARMANDO FAGUNDES</SimpleData>
+		<SimpleData name="COD_LOGRAD">2004.00000000000</SimpleData>
+		<SimpleData name="N§">239</SimpleData>
+		<SimpleData name="TELEFONE">2716110.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="TOTAL_VAGA">606.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">239 CRUZ SECCO</SimpleData>
+		<SimpleData name="ID_2">11</SimpleData>
+		<SimpleData name="POINT_X">367944.09773199999</SimpleData>
+		<SimpleData name="POINT_Y">6487078.18651999999</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3952675166194,-31.7449414812451</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.12">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">12</SimpleData>
+		<SimpleData name="OBJECTID">12</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">263 QUINZE DE NOVEMBRO</SimpleData>
+		<SimpleData name="ID">114</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN DR FRANCISCO SIMOES</SimpleData>
+		<SimpleData name="COD_LOGRAD">800.00000000000</SimpleData>
+		<SimpleData name="N§">263</SimpleData>
+		<SimpleData name="TELEFONE">2786044.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">602.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">263 QUINZE DE NOVEMBRO</SimpleData>
+		<SimpleData name="ID_2">12</SimpleData>
+		<SimpleData name="POINT_X">372713.57169600000</SimpleData>
+		<SimpleData name="POINT_Y">6483578.22329000104</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3453830519971,-31.777051630299</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.13">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">13</SimpleData>
+		<SimpleData name="OBJECTID">13</SimpleData>
+		<SimpleData name="Score">87</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">150 JAGUARI DE</SimpleData>
+		<SimpleData name="ID">116</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN DR JOSE BRUSQUE FILHO</SimpleData>
+		<SimpleData name="COD_LOGRAD">937.00000000000</SimpleData>
+		<SimpleData name="N§">150</SimpleData>
+		<SimpleData name="TELEFONE">2787277.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">339.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">150 JAGUARI DE</SimpleData>
+		<SimpleData name="ID_2">13</SimpleData>
+		<SimpleData name="POINT_X">374082.78725699999</SimpleData>
+		<SimpleData name="POINT_Y">6483353.59430000000</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3309550253401,-31.7792297378293</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.14">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">14</SimpleData>
+		<SimpleData name="OBJECTID">14</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">490 FRONTINO VIEIRA</SimpleData>
+		<SimpleData name="ID">117</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN DR OTTONI XAVIER</SimpleData>
+		<SimpleData name="COD_LOGRAD">2702.00000000000</SimpleData>
+		<SimpleData name="N§">490</SimpleData>
+		<SimpleData name="TELEFONE">2713337.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">209.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">490 FRONTINO VIEIRA</SimpleData>
+		<SimpleData name="ID_2">14</SimpleData>
+		<SimpleData name="POINT_X">369544.96210100001</SimpleData>
+		<SimpleData name="POINT_Y">6486290.29490999971</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3784760544064,-31.7522319434423</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.15">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">15</SimpleData>
+		<SimpleData name="OBJECTID">15</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">634 PLACIDO DE CASTRO</SimpleData>
+		<SimpleData name="ID">118</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN DR PROCOPIO DUVAL GOMES DE FREITAS</SimpleData>
+		<SimpleData name="COD_LOGRAD">5560.00000000000</SimpleData>
+		<SimpleData name="N§">634</SimpleData>
+		<SimpleData name="TELEFONE">2738111.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="TOTAL_VAGA">384.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">634 PLACIDO DE CASTRO</SimpleData>
+		<SimpleData name="ID_2">15</SimpleData>
+		<SimpleData name="POINT_X">371704.69791799999</SimpleData>
+		<SimpleData name="POINT_Y">6490643.39123999979</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3551068329091,-31.713213314124</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.16">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">16</SimpleData>
+		<SimpleData name="OBJECTID">16</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">221 ERNANI FORNARI</SimpleData>
+		<SimpleData name="ID">119</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN FERNANDO TREPTOW</SimpleData>
+		<SimpleData name="COD_LOGRAD">2801.00000000000</SimpleData>
+		<SimpleData name="N§">221</SimpleData>
+		<SimpleData name="TELEFONE">2211890.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">1296.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">221 ERNANI FORNARI</SimpleData>
+		<SimpleData name="ID_2">16</SimpleData>
+		<SimpleData name="POINT_X">370615.38289000001</SimpleData>
+		<SimpleData name="POINT_Y">6485689.32734999899</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3672567425401,-31.7577742580766</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.17">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">17</SimpleData>
+		<SimpleData name="OBJECTID">17</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">588 FREDERICO BASTOS</SimpleData>
+		<SimpleData name="ID">122</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN NOSSA SENHORA APARECIDA</SimpleData>
+		<SimpleData name="COD_LOGRAD">163.00000000000</SimpleData>
+		<SimpleData name="N§">588</SimpleData>
+		<SimpleData name="TELEFONE">2785844.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">329.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">588 FREDERICO BASTOS</SimpleData>
+		<SimpleData name="ID_2">17</SimpleData>
+		<SimpleData name="POINT_X">371109.93001299998</SimpleData>
+		<SimpleData name="POINT_Y">6484421.28526999895</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3622037096962,-31.769267439094</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.18">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">18</SimpleData>
+		<SimpleData name="OBJECTID">18</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">714 CASSIANO</SimpleData>
+		<SimpleData name="ID">123</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN NOSSA SENHORA DAS GRACAS</SimpleData>
+		<SimpleData name="COD_LOGRAD">159.00000000000</SimpleData>
+		<SimpleData name="N§">714</SimpleData>
+		<SimpleData name="TELEFONE">2852179.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">98.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">714 CASSIANO</SimpleData>
+		<SimpleData name="ID_2">18</SimpleData>
+		<SimpleData name="POINT_X">372145.53057100001</SimpleData>
+		<SimpleData name="POINT_Y">6485151.44828000013</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3511744638328,-31.7627981926981</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.19">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">19</SimpleData>
+		<SimpleData name="OBJECTID">19</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">3150 DOMINGOS JOSE DE ALMEIDA</SimpleData>
+		<SimpleData name="ID">127</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN PADRE ANCHIETA</SimpleData>
+		<SimpleData name="COD_LOGRAD">150.00000000000</SimpleData>
+		<SimpleData name="N§">3150</SimpleData>
+		<SimpleData name="TELEFONE">2281200.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">530.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">3150 DOMINGOS JOSE DE ALMEIDA</SimpleData>
+		<SimpleData name="ID_2">19</SimpleData>
+		<SimpleData name="POINT_X">376651.71982000000</SimpleData>
+		<SimpleData name="POINT_Y">6486346.38729999959</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.303451124741,-31.7525162179006</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.20">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">20</SimpleData>
+		<SimpleData name="OBJECTID">20</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">47 FREDERICO TREBI</SimpleData>
+		<SimpleData name="ID">128</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN PADRE RAMBO</SimpleData>
+		<SimpleData name="COD_LOGRAD">255.00000000000</SimpleData>
+		<SimpleData name="N§">47</SimpleData>
+		<SimpleData name="TELEFONE">2857129.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">837.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">47 FREDERICO TREBI</SimpleData>
+		<SimpleData name="ID_2">20</SimpleData>
+		<SimpleData name="POINT_X">374037.39055700001</SimpleData>
+		<SimpleData name="POINT_Y">6484033.74803000037</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3313464697994,-31.7730899525</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.21">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">21</SimpleData>
+		<SimpleData name="OBJECTID">21</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">206 JOAQUIM ALVES DA FONSECA</SimpleData>
+		<SimpleData name="ID">129</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN PARQUE DO OBELISCO</SimpleData>
+		<SimpleData name="COD_LOGRAD">270.00000000000</SimpleData>
+		<SimpleData name="N§">206</SimpleData>
+		<SimpleData name="TELEFONE">32282488.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="TOTAL_VAGA">782.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">206 JOAQUIM ALVES DA FONSECA</SimpleData>
+		<SimpleData name="ID_2">21</SimpleData>
+		<SimpleData name="POINT_X">376565.87679600000</SimpleData>
+		<SimpleData name="POINT_Y">6487439.99696000014</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3042189922635,-31.742642770071</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.22">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">22</SimpleData>
+		<SimpleData name="OBJECTID">22</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">271 JOAO GOMES NOGUEIRA</SimpleData>
+		<SimpleData name="ID">131</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN PROFESSORA LELIA ROMANELLI OLMOS</SimpleData>
+		<SimpleData name="COD_LOGRAD">65.00000000000</SimpleData>
+		<SimpleData name="N§">271</SimpleData>
+		<SimpleData name="TELEFONE">2281377.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="TOTAL_VAGA">449.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">271 JOAO GOMES NOGUEIRA</SimpleData>
+		<SimpleData name="ID_2">22</SimpleData>
+		<SimpleData name="POINT_X">377189.34888700000</SimpleData>
+		<SimpleData name="POINT_Y">6486859.84599999990</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.2977112904312,-31.7479428891164</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.23">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">23</SimpleData>
+		<SimpleData name="OBJECTID">23</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">712 GONCALVES CHAVES</SimpleData>
+		<SimpleData name="ID">132</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN PROFESSORA ONDINA CUNHA</SimpleData>
+		<SimpleData name="COD_LOGRAD">309.00000000000</SimpleData>
+		<SimpleData name="N§">712</SimpleData>
+		<SimpleData name="TELEFONE">2222797.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">292.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">712 GONCALVES CHAVES</SimpleData>
+		<SimpleData name="ID_2">23</SimpleData>
+		<SimpleData name="POINT_X">373341.50421099999</SimpleData>
+		<SimpleData name="POINT_Y">6484508.35893000104</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3386321150058,-31.768732043971</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.24">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">24</SimpleData>
+		<SimpleData name="OBJECTID">24</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">4670 ILDEFONSO SIMOES LOPES</SimpleData>
+		<SimpleData name="ID">134</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN RACHEL MELLO</SimpleData>
+		<SimpleData name="COD_LOGRAD">14.00000000000</SimpleData>
+		<SimpleData name="N§">4670</SimpleData>
+		<SimpleData name="TELEFONE">2859185.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">556.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">4670 ILDEFONSO SIMOES LOPES</SimpleData>
+		<SimpleData name="ID_2">24</SimpleData>
+		<SimpleData name="POINT_X">377430.33842500002</SimpleData>
+		<SimpleData name="POINT_Y">6492704.16949999984</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.2944346041216,-31.6952536131868</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.25">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">25</SimpleData>
+		<SimpleData name="OBJECTID">25</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">812 ANCHIETA</SimpleData>
+		<SimpleData name="ID">135</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN SAGRADO CORACAO DE JESUS</SimpleData>
+		<SimpleData name="COD_LOGRAD">4.00000000000</SimpleData>
+		<SimpleData name="N§">812</SimpleData>
+		<SimpleData name="TELEFONE">2279903.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="TOTAL_VAGA">282.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">812 ANCHIETA</SimpleData>
+		<SimpleData name="ID_2">25</SimpleData>
+		<SimpleData name="POINT_X">372803.63097599999</SimpleData>
+		<SimpleData name="POINT_Y">6483427.84437000100</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3444517778632,-31.7784180421444</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.26">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">26</SimpleData>
+		<SimpleData name="OBJECTID">26</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">168 ZOLA AMARO</SimpleData>
+		<SimpleData name="ID">136</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN SANTA RITA</SimpleData>
+		<SimpleData name="COD_LOGRAD">992.00000000000</SimpleData>
+		<SimpleData name="N§">168</SimpleData>
+		<SimpleData name="TELEFONE">2230271.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">665.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">168 ZOLA AMARO</SimpleData>
+		<SimpleData name="ID_2">26</SimpleData>
+		<SimpleData name="POINT_X">373361.46855699999</SimpleData>
+		<SimpleData name="POINT_Y">6487444.56952000037</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.338040251088,-31.7422505635531</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.27">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">27</SimpleData>
+		<SimpleData name="OBJECTID">27</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">2835 FERNANDO OSORIO</SimpleData>
+		<SimpleData name="ID">137</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN SANTO ANTONIO</SimpleData>
+		<SimpleData name="COD_LOGRAD">252.00000000000</SimpleData>
+		<SimpleData name="N§">2835</SimpleData>
+		<SimpleData name="TELEFONE">2734860.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">513.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">2835 FERNANDO OSORIO</SimpleData>
+		<SimpleData name="ID_2">27</SimpleData>
+		<SimpleData name="POINT_X">372799.63942000002</SimpleData>
+		<SimpleData name="POINT_Y">6489088.92903000023</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3437560209554,-31.7273564912123</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.28">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">28</SimpleData>
+		<SimpleData name="OBJECTID">28</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">3420 ANCHIETA</SimpleData>
+		<SimpleData name="ID">138</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN SAO VICENTE DE PAULO</SimpleData>
+		<SimpleData name="COD_LOGRAD">4.00000000000</SimpleData>
+		<SimpleData name="N§">3420</SimpleData>
+		<SimpleData name="TELEFONE">2223348.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">366.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">3420 ANCHIETA</SimpleData>
+		<SimpleData name="ID_2">28</SimpleData>
+		<SimpleData name="POINT_X">373654.21982699999</SimpleData>
+		<SimpleData name="POINT_Y">6485873.03990999982</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3351537889581,-31.7564577306816</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.29">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">29</SimpleData>
+		<SimpleData name="OBJECTID">29</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">191 WALDEMAR COUFAL</SimpleData>
+		<SimpleData name="ID">139</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN VISCONDE DE SOUZA SOARES</SimpleData>
+		<SimpleData name="COD_LOGRAD">5476.00000000000</SimpleData>
+		<SimpleData name="N§">191</SimpleData>
+		<SimpleData name="TELEFONE">2210090.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">557.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">191 WALDEMAR COUFAL</SimpleData>
+		<SimpleData name="ID_2">29</SimpleData>
+		<SimpleData name="POINT_X">368381.18943199998</SimpleData>
+		<SimpleData name="POINT_Y">6485702.35221999977</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3908396646435,-31.7574012876341</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.30">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">30</SimpleData>
+		<SimpleData name="OBJECTID">30</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">823 PINHEIRO MACHADO</SimpleData>
+		<SimpleData name="ID">140</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS MED ADOLFO FETTER</SimpleData>
+		<SimpleData name="COD_LOGRAD">752.00000000000</SimpleData>
+		<SimpleData name="N§">823</SimpleData>
+		<SimpleData name="TELEFONE">2211881.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">1443.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">823 PINHEIRO MACHADO</SimpleData>
+		<SimpleData name="ID_2">30</SimpleData>
+		<SimpleData name="POINT_X">369065.18738100003</SimpleData>
+		<SimpleData name="POINT_Y">6486636.35190000013</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3834939468019,-31.7490557384184</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.31">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">31</SimpleData>
+		<SimpleData name="OBJECTID">31</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">2684 DOMINGOS JOSE DE ALMEIDA</SimpleData>
+		<SimpleData name="ID">141</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS MED AREAL</SimpleData>
+		<SimpleData name="COD_LOGRAD">150.00000000000</SimpleData>
+		<SimpleData name="N§">2684</SimpleData>
+		<SimpleData name="TELEFONE">2282594.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">2086.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">2684 DOMINGOS JOSE DE ALMEIDA</SimpleData>
+		<SimpleData name="ID_2">31</SimpleData>
+		<SimpleData name="POINT_X">376115.65290500002</SimpleData>
+		<SimpleData name="POINT_Y">6486250.91927000042</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3091219626607,-31.7533192489289</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.32">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">32</SimpleData>
+		<SimpleData name="OBJECTID">32</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">333 LEOPOLDO DE SOUZA SOARES</SimpleData>
+		<SimpleData name="ID">142</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS MED DR ANTONIO LEIVAS LEITE</SimpleData>
+		<SimpleData name="COD_LOGRAD">6069.00000000000</SimpleData>
+		<SimpleData name="N§">333</SimpleData>
+		<SimpleData name="TELEFONE">2231601.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="TOTAL_VAGA">1472.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">333 LEOPOLDO DE SOUZA SOARES</SimpleData>
+		<SimpleData name="ID_2">32</SimpleData>
+		<SimpleData name="POINT_X">373950.63123100001</SimpleData>
+		<SimpleData name="POINT_Y">6489124.72716999892</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3316049878085,-31.727161177197</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.33">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">33</SimpleData>
+		<SimpleData name="OBJECTID">33</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">91 AFONSO ARINOS</SimpleData>
+		<SimpleData name="ID">143</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS MED DR AUGUSTO SIMOES LOPES</SimpleData>
+		<SimpleData name="COD_LOGRAD">5273.00000000000</SimpleData>
+		<SimpleData name="N§">91</SimpleData>
+		<SimpleData name="TELEFONE">2254610.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">1185.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">91 AFONSO ARINOS</SimpleData>
+		<SimpleData name="ID_2">33</SimpleData>
+		<SimpleData name="POINT_X">371650.14162399998</SimpleData>
+		<SimpleData name="POINT_Y">6484035.04968999978</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3565511905511,-31.7728120424875</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.34">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">34</SimpleData>
+		<SimpleData name="OBJECTID">34</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">563 MIGUEL BARCELLOS</SimpleData>
+		<SimpleData name="ID">146</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS MED MONSENHOR QUEIROZ</SimpleData>
+		<SimpleData name="COD_LOGRAD">167.00000000000</SimpleData>
+		<SimpleData name="N§">563</SimpleData>
+		<SimpleData name="TELEFONE">2226655.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">994.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">563 MIGUEL BARCELLOS</SimpleData>
+		<SimpleData name="ID_2">34</SimpleData>
+		<SimpleData name="POINT_X">373430.31738399999</SimpleData>
+		<SimpleData name="POINT_Y">6484943.11739000026</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3376380266238,-31.7648205237075</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.35">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">35</SimpleData>
+		<SimpleData name="OBJECTID">35</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">559 OSORIO</SimpleData>
+		<SimpleData name="ID">147</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS MED NOSSA SENHORA DE LOURDES</SimpleData>
+		<SimpleData name="COD_LOGRAD">302.00000000000</SimpleData>
+		<SimpleData name="N§">559</SimpleData>
+		<SimpleData name="TELEFONE">2254870.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">608.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">559 OSORIO</SimpleData>
+		<SimpleData name="ID_2">35</SimpleData>
+		<SimpleData name="POINT_X">372732.79114300001</SimpleData>
+		<SimpleData name="POINT_Y">6484288.74437000044</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3450873627272,-31.7706451347575</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.36">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">36</SimpleData>
+		<SimpleData name="OBJECTID">36</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">296 ANTONIO FRANCISCO DOS ANJOS</SimpleData>
+		<SimpleData name="ID">148</SimpleData>
+		<SimpleData name="NOME">INSTITUTO ESTADUAL EDUC ASSIS BRASIL</SimpleData>
+		<SimpleData name="COD_LOGRAD">6.00000000000</SimpleData>
+		<SimpleData name="N§">296</SimpleData>
+		<SimpleData name="TELEFONE">2279099.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="TOTAL_VAGA">3290.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">296 ANTONIO FRANCISCO DOS ANJOS</SimpleData>
+		<SimpleData name="ID_2">36</SimpleData>
+		<SimpleData name="POINT_X">373696.35547499999</SimpleData>
+		<SimpleData name="POINT_Y">6485795.05542999972</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3347190879966,-31.7571657913518</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.37">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">37</SimpleData>
+		<SimpleData name="OBJECTID">37</SimpleData>
+		<SimpleData name="Score">100</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">2660 ZEFERINO COSTA</SimpleData>
+		<SimpleData name="ID">148</SimpleData>
+		<SimpleData name="NOME">ESC.EST. DE ENSINO MED. DR. AMILCAR GIGANTE</SimpleData>
+		<SimpleData name="COD_LOGRAD">990.00000000000</SimpleData>
+		<SimpleData name="N§">2660</SimpleData>
+		<SimpleData name="TELEFONE">2836053.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">314.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">2660 ZEFERINO COSTA</SimpleData>
+		<SimpleData name="ID_2">37</SimpleData>
+		<SimpleData name="POINT_X">374456.16240299999</SimpleData>
+		<SimpleData name="POINT_Y">6491348.98828999978</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3259844602829,-31.7071544917015</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.38">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">38</SimpleData>
+		<SimpleData name="OBJECTID">38</SimpleData>
+		<SimpleData name="Score">50</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">880 CAXIAS DE</SimpleData>
+		<SimpleData name="ID">107</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ED BAS OSMAR DA ROCHA GRAFULHA</SimpleData>
+		<SimpleData name="COD_LOGRAD">170.00000000000</SimpleData>
+		<SimpleData name="N§">880</SimpleData>
+		<SimpleData name="TELEFONE">32212601.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="TOTAL_VAGA">1935.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">880 CAXIAS DE</SimpleData>
+		<SimpleData name="ID_2">38</SimpleData>
+		<SimpleData name="POINT_X">368979.08785600000</SimpleData>
+		<SimpleData name="POINT_Y">6485819.08126999903</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3845124691319,-31.7564172487315</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.39">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">39</SimpleData>
+		<SimpleData name="OBJECTID">39</SimpleData>
+		<SimpleData name="Score">50</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">604 PERY RIBAS</SimpleData>
+		<SimpleData name="ID">109</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN ARCO IRIS</SimpleData>
+		<SimpleData name="COD_LOGRAD">119.00000000000</SimpleData>
+		<SimpleData name="N§">604</SimpleData>
+		<SimpleData name="TELEFONE">32776111.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">2546.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">604 PERY RIBAS</SimpleData>
+		<SimpleData name="ID_2">39</SimpleData>
+		<SimpleData name="POINT_X">376428.58256800001</SimpleData>
+		<SimpleData name="POINT_Y">6489807.09564999957</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3053686853536,-31.7212770638525</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.40">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">40</SimpleData>
+		<SimpleData name="OBJECTID">40</SimpleData>
+		<SimpleData name="Score">50</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">S/N ERNANI OSMAR BLAAS</SimpleData>
+		<SimpleData name="ID">115</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN DR FRANKLIN OLIVE LEITE</SimpleData>
+		<SimpleData name="COD_LOGRAD">138.00000000000</SimpleData>
+		<SimpleData name="N§">0</SimpleData>
+		<SimpleData name="TELEFONE">2737990.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">1297.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">S/N ERNANI OSMAR BLAAS</SimpleData>
+		<SimpleData name="ID_2">40</SimpleData>
+		<SimpleData name="POINT_X">372417.89834199997</SimpleData>
+		<SimpleData name="POINT_Y">6491133.82395000104</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3475176338454,-31.708869576052</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.41">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">41</SimpleData>
+		<SimpleData name="OBJECTID">41</SimpleData>
+		<SimpleData name="Score">50</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">1120 CARLOS GOTUZZO GIACOBONI</SimpleData>
+		<SimpleData name="ID">120</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN MAL LUIZ ALVES DE LIMA E SILVA</SimpleData>
+		<SimpleData name="COD_LOGRAD">2736.00000000000</SimpleData>
+		<SimpleData name="N§">1120</SimpleData>
+		<SimpleData name="TELEFONE">2210273.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">611.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">1120 CARLOS GOTUZZO GIACOBONI</SimpleData>
+		<SimpleData name="ID_2">41</SimpleData>
+		<SimpleData name="POINT_X">370196.91196499998</SimpleData>
+		<SimpleData name="POINT_Y">6486495.63869000040</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3715669916077,-31.750454157355</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.42">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">42</SimpleData>
+		<SimpleData name="OBJECTID">42</SimpleData>
+		<SimpleData name="Score">50</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">252 RAMON JORGE HALLAL</SimpleData>
+		<SimpleData name="ID">124</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN NOSSA SENHORA DE FATIMA</SimpleData>
+		<SimpleData name="COD_LOGRAD">6189.00000000000</SimpleData>
+		<SimpleData name="N§">252</SimpleData>
+		<SimpleData name="TELEFONE">32710188.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="TOTAL_VAGA">706.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">252 RAMON JORGE HALLAL</SimpleData>
+		<SimpleData name="ID_2">42</SimpleData>
+		<SimpleData name="POINT_X">368404.25611000002</SimpleData>
+		<SimpleData name="POINT_Y">6487334.23127999995</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3903761546675,-31.7426852120435</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.43">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">43</SimpleData>
+		<SimpleData name="OBJECTID">43</SimpleData>
+		<SimpleData name="Score">50</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">357 ZUMBI DOS PALMARES</SimpleData>
+		<SimpleData name="ID">125</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL NOSSA SENHORA DOS NAVEGANTES</SimpleData>
+		<SimpleData name="COD_LOGRAD">6291.00000000000</SimpleData>
+		<SimpleData name="N§">357</SimpleData>
+		<SimpleData name="TELEFONE">32794120.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">844.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">357 ZUMBI DOS PALMARES</SimpleData>
+		<SimpleData name="ID_2">43</SimpleData>
+		<SimpleData name="POINT_X">375055.51473499998</SimpleData>
+		<SimpleData name="POINT_Y">6484257.31531000044</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3205682003739,-31.771185456161</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.44">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">44</SimpleData>
+		<SimpleData name="OBJECTID">44</SimpleData>
+		<SimpleData name="Score">50</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">7580 FERNANDO OSORIO</SimpleData>
+		<SimpleData name="ID">121</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN NO JARDIM DE ALLAH</SimpleData>
+		<SimpleData name="COD_LOGRAD">252.00000000000</SimpleData>
+		<SimpleData name="N§">7580</SimpleData>
+		<SimpleData name="TELEFONE">32730164.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">e</SimpleData>
+		<SimpleData name="INFANTIL">n</SimpleData>
+		<SimpleData name="TOTAL_VAGA">205.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">7580 FERNANDO OSORIO</SimpleData>
+		<SimpleData name="ID_2">44</SimpleData>
+		<SimpleData name="POINT_X">372992.11048999999</SimpleData>
+		<SimpleData name="POINT_Y">6493727.03926999960</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.341122621933,-31.6855433387335</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.45">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">45</SimpleData>
+		<SimpleData name="OBJECTID">45</SimpleData>
+		<SimpleData name="Score">50</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">2442 BARROSO</SimpleData>
+		<SimpleData name="ID">126</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN NOSSA SENHORA MEDIANEIRA</SimpleData>
+		<SimpleData name="COD_LOGRAD">55.00000000000</SimpleData>
+		<SimpleData name="N§">2442</SimpleData>
+		<SimpleData name="TELEFONE">32223033.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="TOTAL_VAGA">506.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">2442 BARROSO</SimpleData>
+		<SimpleData name="ID_2">45</SimpleData>
+		<SimpleData name="POINT_X">373618.93840200000</SimpleData>
+		<SimpleData name="POINT_Y">6484753.91359000094</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3356712285401,-31.7665479928523</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.46">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">46</SimpleData>
+		<SimpleData name="OBJECTID">46</SimpleData>
+		<SimpleData name="Score">50</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">100 ARNALDO DA SILVA FERREIRA</SimpleData>
+		<SimpleData name="ID">130</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN PROFESSOR LUIS CARLOS C DA SILVA</SimpleData>
+		<SimpleData name="COD_LOGRAD">188.00000000000</SimpleData>
+		<SimpleData name="N§">100</SimpleData>
+		<SimpleData name="TELEFONE">32745253.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">779.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">100 ARNALDO DA SILVA FERREIRA</SimpleData>
+		<SimpleData name="ID_2">46</SimpleData>
+		<SimpleData name="POINT_X">370267.32674799999</SimpleData>
+		<SimpleData name="POINT_Y">6487146.54977000039</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3707372245186,-31.7445912188092</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.47">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">47</SimpleData>
+		<SimpleData name="OBJECTID">47</SimpleData>
+		<SimpleData name="Score">50</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">587 TECLA DE</SimpleData>
+		<SimpleData name="ID">133</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS FUN PROFESSORA ZILDA MORRONE</SimpleData>
+		<SimpleData name="COD_LOGRAD">54.00000000000</SimpleData>
+		<SimpleData name="N§">587</SimpleData>
+		<SimpleData name="TELEFONE">32257552.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">191.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">587 TECLA DE</SimpleData>
+		<SimpleData name="ID_2">47</SimpleData>
+		<SimpleData name="POINT_X">372774.40751100000</SimpleData>
+		<SimpleData name="POINT_Y">6485063.57471999992</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3445468947947,-31.7636610819077</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.48">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">48</SimpleData>
+		<SimpleData name="OBJECTID">48</SimpleData>
+		<SimpleData name="Score">50</SimpleData>
+		<SimpleData name="Side">R</SimpleData>
+		<SimpleData name="ARC_Street">900 TRAMANDAHY DE</SimpleData>
+		<SimpleData name="ID">145</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS MED DR JOAQUIM DUVAL</SimpleData>
+		<SimpleData name="COD_LOGRAD">5803.00000000000</SimpleData>
+		<SimpleData name="N§">900</SimpleData>
+		<SimpleData name="TELEFONE">32231433.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">N</SimpleData>
+		<SimpleData name="TOTAL_VAGA">1657.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">900 TRAMANDAHY DE</SimpleData>
+		<SimpleData name="ID_2">48</SimpleData>
+		<SimpleData name="POINT_X">372102.19808700000</SimpleData>
+		<SimpleData name="POINT_Y">6490003.17245000042</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.3509964343382,-31.7190324378276</coordinates></Point>
+  </Placemark>
+  <Placemark id="escolas_estaduais.49">
+	<ExtendedData><SchemaData schemaUrl="#escolas_estaduais">
+		<SimpleData name="OBJECTID_1">49</SimpleData>
+		<SimpleData name="OBJECTID">49</SimpleData>
+		<SimpleData name="Score">50</SimpleData>
+		<SimpleData name="Side">L</SimpleData>
+		<SimpleData name="ARC_Street">1237 RUA MIMOSA ASSUMPCAO</SimpleData>
+		<SimpleData name="ID">144</SimpleData>
+		<SimpleData name="NOME">ESCOLA ESTADUAL ENS MED DR EDMAR FETTER</SimpleData>
+		<SimpleData name="COD_LOGRAD">6312.00000000000</SimpleData>
+		<SimpleData name="N§">1237</SimpleData>
+		<SimpleData name="TELEFONE">32263898.00000000000</SimpleData>
+		<SimpleData name="ESFE_ADM">E</SimpleData>
+		<SimpleData name="INFANTIL">S</SimpleData>
+		<SimpleData name="TOTAL_VAGA">593.00000000000</SimpleData>
+		<SimpleData name="ENDERECO">1237 RUA MIMOSA ASSUMPCAO</SimpleData>
+		<SimpleData name="ID_2">49</SimpleData>
+		<SimpleData name="POINT_X">382533.79134400003</SimpleData>
+		<SimpleData name="POINT_Y">6486169.08710999973</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-52.2413803111928,-31.7547361671775</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

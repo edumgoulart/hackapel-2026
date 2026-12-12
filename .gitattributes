@@ -1,0 +1,34 @@
+# Arquivos de dados e documentos: binários (sem diff) e fora das estatísticas de linguagem do GitHub
+*.pdf      binary linguist-documentation
+*.pptx     binary linguist-documentation
+*.docx     binary linguist-documentation
+*.xlsx     binary linguist-vendored
+*.xls      binary linguist-vendored
+*.kmz      binary linguist-vendored
+*.gpkg     binary linguist-generated
+*.parquet  binary linguist-generated
+*.tif      binary linguist-vendored
+*.png      binary
+*.jpg      binary
+*.jpeg     binary
+
+# Formatos geográficos em texto/binário: não contar como código
+*.kml      linguist-vendored -diff
+*.geojson  linguist-generated -diff
+*.qmd      linguist-vendored
+*.shp      binary linguist-vendored
+*.shx      binary linguist-vendored
+*.dbf      binary linguist-vendored
+*.sbn      binary linguist-vendored
+*.sbx      binary linguist-vendored
+*.idx      binary linguist-vendored
+*.prj      linguist-vendored
+*.cpg      linguist-vendored
+*.tfw      linguist-vendored
+
+# Pastas inteiras de dados
+"HackaPel 2026 - Material de Apoio/**" linguist-vendored
+dados_processados/** linguist-generated
+
+# Documentação
+*.md       linguist-documentation

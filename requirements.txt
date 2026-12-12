@@ -1,0 +1,15 @@
+pandas
+openpyxl
+pyarrow
+geopandas
+shapely
+pyogrio
+pyproj
+rasterio
+numpy
+matplotlib
+lxml
+# transcrição (opcional; GPU NVIDIA recomendada)
+faster-whisper
+nvidia-cublas-cu12
+nvidia-cudnn-cu12==9.*

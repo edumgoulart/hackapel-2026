@@ -2,7 +2,47 @@
 
 > Documento de trabalho do time. Números calculados a partir do kit oficial (pasta `HackaPel 2026 - Material de Apoio`) com o script [`analise/preparar_dados.py`](analise/preparar_dados.py). Dados limpos em `dados_processados/`.
 
-## 1. Resumo em 30 segundos
+## 0. ⚠️ Atualização depois da apresentação (vídeo + slides da Defesa Civil)
+
+Fontes: [transcrição do vídeo](<HackaPel 2026 - Material de Apoio/transcricao_apresentacao.md>) e slides `Hackathon Pelotas 2026.pdf`. **O que a Defesa Civil disse muda a prioridade do documento abaixo.**
+
+### O que eles pediram, com as palavras deles
+- **Focar no ANTES e no DEPOIS, não no DURANTE.** Segundo o Diego, durante um tornado ou microexplosão "a melhor solução tecnológica é o banheiro", ou seja, um cômodo pequeno para se abrigar.
+- **O problema de 2026 foi vento, não cheia.** Em 12/02 houve tornado. Em 06/08, tornado e vendaval: 1.065 ocorrências e 4.692 telhas. Em 27/08: 1.900 ocorrências e 10 mil telhas. Em 21/09: 2.799 ocorrências, 1.566 famílias e 12 mil telhas. Em dezembro, vendaval. No evento de agosto, a faixa destruída tinha 500 m de largura e atravessou a cidade do Gotuzzo ao Barro Duro.
+- **A dor nº 1 do DEPOIS é que o WhatsApp vira um funil.** Foram cerca de **2 mil mensagens em 4 horas**, sem luz e sem sinal, e a própria sede foi atingida. O Diego comentou que já estão trabalhando numa solução para isso com uma empresa (no áudio, algo como "Green Bell"). **Perguntar o que ela já faz, para não duplicar.**
+- **Dor nº 2: a logística de entrega.** O Diego disse que são cerca de 30 kg por telha e 15 por casa, o que dá cerca de 450 kg; fazer as contas desses números com a Defesa Civil. São mais de mil entregas com pressa, num mesmo caminhão, com chuva voltando dias depois. É preciso roteirizar pela capacidade do veículo e priorizar quem tem **mais vulnerabilidade**, cruzando com o **CadÚnico**. A área afetada é mapeada por drone.
+- **Dor nº 3: justiça e transparência.** A pessoa precisa ter garantia de que está na lista e de que ninguém "passou na frente". Recurso público "tem que ser justo". Isso conecta direto com a pergunta de rastreabilidade do desafio.
+- **Dor nº 4: vulneráveis invisíveis.** Exemplo citado: quem depende de **oxigênio ligado na tomada**, com cilindro reserva de cerca de 12 h, enfrentando 3 dias sem luz. Em setembro, quatro estações de tratamento de água ficaram sem energia, e os hospitais foram abastecidos por caminhão-pipa.
+- **Comunidade**: há 5 NUPDECs (núcleos comunitários) e o projeto Agentes Mirins nas escolas. O Estado tem uma rede pública de sensores hidrológicos em tempo real.
+- **Mentor (Felipe):** "vocês não precisam ficar presos aos dados", porque eles são complementares. Ele pediu para **validar a ideia com a Defesa Civil antes de construir**. O pessoal da Secretaria estará disponível de manhã e em algum momento da tarde.
+
+### Recomendação revisada
+A ideia da "cota por endereço" (seções 1 a 5) continua boa para **cheia**, mas a dor que a Defesa Civil viveu em 2026 e pediu explicitamente é o **DEPOIS de eventos de vento**. Proposta: um produto com dois módulos, em que o núcleo é o DEPOIS.
+
+**Núcleo: DEPOIS ("da mensagem à telha entregue, com fila justa e pública")**
+1. **Entrada estruturada**: um bot de WhatsApp ou SMS divulgado antes do evento. Coleta tipo de dano, foto, endereço e localização, quantas pessoas e se há alguém vulnerável. **Uma IA lê as mensagens livres**, classifica, junta duplicadas e extrai o endereço. Isso ataca as 2 mil mensagens em 4 horas.
+2. **Mapa e triagem**: ocorrências no mapa, com a faixa do dano (a foto do drone pode virar um polígono). **Prioridade = gravidade do dano × vulnerabilidade** (CadÚnico, idosos, eletrodependentes).
+3. **Logística**: lista de entrega agrupada por rota e por capacidade do caminhão (kg) e app do entregador que **funciona offline**.
+4. **Comprovante e transparência**: a entrega é confirmada com foto, QR ou assinatura. Cada família consulta sua **posição na fila** pelo número de protocolo. Um **painel público** mostra, por bairro, o que foi pedido, o que foi entregue e o que vem de doação. Isso responde ao "ninguém passou na frente" e à rastreabilidade de recursos e doações.
+
+**Módulo ANTES**
+- **Cadastro de vulneráveis**: eletrodependentes (oxigênio), acamados e pessoas com mobilidade reduzida, a partir de UBS e agentes comunitários. Quando há alerta de evento, a lista de visitas prioritárias e o alerta para a distribuidora de energia saem automaticamente.
+- **Alerta segmentado**: inscrição no bot por endereço; para cheia, entra a "cota por endereço" (seção 1).
+- **NUPDECs e Agentes Mirins** como rede de campo: confirmam ocorrências e entregas sem internet (SMS) e cadastram vulneráveis.
+
+**Por que essa combinação ganha:** a "solução para o problema" (20 pontos) responde à dor que eles descreveram. A "inovação" (20 pontos) vem de IA nas mensagens + prioridade por vulnerabilidade + fila pública verificável, algo que não encontramos nas ferramentas atuais (seção 7). Serve para qualquer evento: vento, granizo ou cheia. E escala para qualquer município (15 pontos).
+
+### Perguntas para validar com a Defesa Civil hoje
+1. O que a solução de WhatsApp que já está em andamento ("Green Bell"?) faz? Onde ela para?
+2. Como é a lista de entrega hoje? É uma planilha? Quem decide a ordem?
+3. Vocês têm acesso ao CadÚnico ou à lista de eletrodependentes da distribuidora?
+4. Que comprovante de entrega existe hoje? Há prestação de contas pública das telhas e lonas?
+5. Quantos veículos e quantas equipes de entrega existem? Qual é a capacidade de cada um?
+6. Aceitariam uma "fila pública" por protocolo, sem expor nomes?
+
+---
+
+## 1. Resumo em 30 segundos (versão inicial, focada em cheia; ver a seção 0)
 
 **Recomendação:** construir uma solução em que **cada casa tem um número**: a altitude do terreno daquele endereço, medida pelo LIDAR de 50 cm que veio no kit. Com esse número, o alerta de cheia vira uma comparação simples: "o canal vai chegar a 2,6 m; a sua casa está a 2,1 m". Isso funciona por WhatsApp, SMS, rádio, carro de som ou um ímã de geladeira, **inclusive sem internet nem energia**.
 

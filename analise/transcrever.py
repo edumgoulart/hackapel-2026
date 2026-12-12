@@ -8,11 +8,13 @@ import site
 from pathlib import Path
 
 # expõe as bibliotecas CUDA instaladas via pip (cuBLAS/cuDNN) ao ctranslate2
-for sp in site.getsitepackages():
-    for lib in ("nvidia/cublas/lib", "nvidia/cudnn/lib"):
-        p = Path(sp) / lib
-        if p.exists():
-            os.environ["LD_LIBRARY_PATH"] = f"{p}:{os.environ.get('LD_LIBRARY_PATH', '')}"
+# (o carregador só lê LD_LIBRARY_PATH na partida, então reinicia o processo uma vez)
+_libs = [str(Path(sp) / lib) for sp in site.getsitepackages()
+         for lib in ("nvidia/cublas/lib", "nvidia/cudnn/lib") if (Path(sp) / lib).exists()]
+if _libs and not os.environ.get("_TRANSCREVER_REEXEC"):
+    os.environ["LD_LIBRARY_PATH"] = ":".join(_libs + [os.environ.get("LD_LIBRARY_PATH", "")])
+    os.environ["_TRANSCREVER_REEXEC"] = "1"
+    os.execv(sys.executable, [sys.executable] + sys.argv)
 
 import subprocess  # noqa: E402
 
@@ -41,7 +43,7 @@ def main():
     except Exception as e:  # sem GPU utilizável: cai para CPU
         print("GPU indisponível, usando CPU:", e)
         model = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8")
-    segs, info = model.transcribe(carrega_audio(entrada), language="pt", vad_filter=True, beam_size=5,
+    segs, info = model.transcribe(carrega_audio(entrada), language="pt", vad_filter=False, beam_size=5, condition_on_previous_text=False,
                                   initial_prompt="Apresentação do HackaPel 2026, Defesa Civil de Pelotas, "
                                                  "Canal São Gonçalo, Lagoa dos Patos, Laranjal, Colônia Z3, dique.")
     linhas = [f"# Transcrição: {entrada.name}", "", f"Duração: {hhmmss(info.duration)} · transcrito com Whisper large-v3-turbo", ""]

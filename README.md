@@ -8,7 +8,6 @@ No caso real de 16/08/2026, no Arroio Pelotas, a plataforma teria dado o alerta 
 
 | Para ver | Onde |
 |---|---|
-| Os itens pedidos pela banca (objetivos, requisitos, uso de IA, wireframes, protótipos, pitch, softwares livres, SWOT, mockup) | [`entrega/`](entrega/LEIA-ME.md) |
 | A plataforma (API + mapa): como rodar, regras de alerta, manchas de risco e rotas | [`plataforma/`](plataforma/README.md) |
 | O hardware da estação de medição | [`HARDWARE_ESTACAO.md`](HARDWARE_ESTACAO.md) |
 | A pesquisa de rios, sensores existentes, APIs públicas e casos reais | [`PESQUISA_RIOS_SENSORES.md`](PESQUISA_RIOS_SENSORES.md) |

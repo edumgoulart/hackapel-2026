@@ -1,0 +1,198 @@
+[
+ {
+  "id": "sg-porto",
+  "nome": "Canal São Gonçalo — Porto",
+  "tipo": "lagoa",
+  "lat": -31.782,
+  "lon": -52.333,
+  "referencia": "Régua do Porto (cota de inundação a calibrar com o SANEP)",
+  "nivel_atencao_m": 2.0,
+  "nivel_alerta_m": 2.5
+ },
+ {
+  "id": "ap-adolfo-fetter",
+  "nome": "Arroio Pelotas — ponte da Av. Adolfo Fetter",
+  "tipo": "arroio",
+  "lat": -31.753,
+  "lon": -52.287,
+  "referencia": "Altura da água acima do fundo"
+ },
+ {
+  "id": "pepino",
+  "nome": "Canal do Pepino",
+  "tipo": "canal",
+  "lat": -31.7728,
+  "lon": -52.33127,
+  "referencia": "Altura da água acima do fundo"
+ },
+ {
+  "id": "dunas",
+  "nome": "Canal Dunas",
+  "tipo": "canal",
+  "lat": -31.74835,
+  "lon": -52.30227,
+  "referencia": "Altura da água acima do fundo"
+ },
+ {
+  "id": "santa-barbara",
+  "nome": "Canal Santa Bárbara",
+  "tipo": "canal",
+  "lat": -31.76118,
+  "lon": -52.35514,
+  "referencia": "Altura da água acima do fundo"
+ },
+ {
+  "id": "fragata",
+  "nome": "Arroio Fragata — entrada do bairro",
+  "tipo": "arroio",
+  "lat": -31.7263,
+  "lon": -52.44043,
+  "referencia": "Altura da água acima do fundo"
+ },
+ {
+  "id": "pontal",
+  "nome": "Pontal da Barra — foz do São Gonçalo",
+  "tipo": "lagoa",
+  "lat": -31.786,
+  "lon": -52.228,
+  "referencia": "Altura da água acima do fundo"
+ },
+ {
+  "id": "quilombo",
+  "nome": "Arroio Quilombo",
+  "tipo": "arroio",
+  "lat": -31.51514,
+  "lon": -52.48869,
+  "referencia": "Altura da água acima do fundo"
+ },
+ {
+  "id": "ap-foz",
+  "nome": "Arroio Pelotas — foz no São Gonçalo",
+  "tipo": "arroio",
+  "lat": -31.77289,
+  "lon": -52.2811,
+  "referencia": "Altura da água acima do fundo; sente o remanso do São Gonçalo"
+ },
+ {
+  "id": "sb-barragem",
+  "nome": "Canal Santa Bárbara — saída da barragem",
+  "tipo": "canal",
+  "lat": -31.72991,
+  "lon": -52.36603,
+  "referencia": "Altura da água acima do fundo; mede o que a Represa Santa Bárbara solta"
+ },
+ {
+  "id": "vala-juvenal",
+  "nome": "Vala Juvenal F. Silva — Fragata Sul",
+  "tipo": "canal",
+  "lat": -31.76413,
+  "lon": -52.3661,
+  "curso_dagua": "Vala Juvenal F. Silva",
+  "referencia": "Altura da água acima do fundo"
+ },
+ {
+  "id": "dunas-bom-jesus",
+  "nome": "Canal Dunas — Bom Jesus",
+  "tipo": "canal",
+  "lat": -31.74037,
+  "lon": -52.31962,
+  "curso_dagua": "Canal Dunas - Arroio Pelotas",
+  "referencia": "Altura da água acima do fundo"
+ },
+ {
+  "id": "lindoia",
+  "nome": "Canal Lindóia — Cohab Lindóia",
+  "tipo": "canal",
+  "lat": -31.7083,
+  "lon": -52.35027,
+  "curso_dagua": "Canal Lindóia",
+  "referencia": "Altura da água acima do fundo"
+ },
+ {
+  "id": "ap-br116",
+  "nome": "Arroio Pelotas — ponte da BR-116",
+  "tipo": "arroio",
+  "lat": -31.63122,
+  "lon": -52.32627,
+  "curso_dagua": "Arroio Pelotas",
+  "referencia": "Altura da água acima do fundo"
+ },
+ {
+  "id": "ceval-maua",
+  "nome": "Canal Ceval-Mauá — Simões Lopes",
+  "tipo": "canal",
+  "lat": -31.77528,
+  "lon": -52.35219,
+  "curso_dagua": "Canal Ceval-Mauá",
+  "referencia": "Altura da água acima do fundo"
+ },
+ {
+  "id": "sfp-carpena",
+  "nome": "Canal São Francisco de Paula — Carpena",
+  "tipo": "canal",
+  "lat": -31.74778,
+  "lon": -52.32279,
+  "curso_dagua": "Canal São Francisco de Paula",
+  "referencia": "Altura da água acima do fundo"
+ },
+ {
+  "id": "fragata-passo-carros",
+  "nome": "Arroio Fragata — Passo dos Carros",
+  "tipo": "arroio",
+  "lat": -31.7139,
+  "lon": -52.47685,
+  "curso_dagua": "Arroio Fragata",
+  "referencia": "Altura da água acima do fundo"
+ },
+ {
+  "id": "vila-princesa",
+  "nome": "Canal da Vila Princesa",
+  "tipo": "canal",
+  "lat": -31.65392,
+  "lon": -52.32852,
+  "curso_dagua": "Canal da Vila Princesa",
+  "referencia": "Altura da água acima do fundo"
+ },
+ {
+  "id": "bombas-leste",
+  "nome": "Canal da casa de bombas Leste — Umuharama",
+  "tipo": "canal",
+  "lat": -31.76051,
+  "lon": -52.30103,
+  "curso_dagua": "Canal da casa de bombas Leste",
+  "referencia": "Altura da água acima do fundo"
+ },
+ {
+  "id": "corrientes-br116",
+  "nome": "Arroio Corrientes — ponte da BR-116",
+  "tipo": "arroio",
+  "lat": -31.48007,
+  "lon": -52.21284,
+  "curso_dagua": "Arroio Corrientes",
+  "referencia": "Altura da água acima do fundo"
+ },
+ {
+  "id": "ana-88851000",
+  "nome": "Arroio Pelotas — zona rural (estação DC-RS / ANA 88851000)",
+  "tipo": "arroio",
+  "lat": -31.5928,
+  "lon": -52.4115,
+  "origem": "ana",
+  "codigo_externo": "88851000",
+  "provisorio": 0,
+  "referencia": "Cota da estação (m); zero próprio da DC-RS",
+  "max_sem_nivel_min": 240
+ },
+ {
+  "id": "ana-88690050",
+  "nome": "Eclusa do São Gonçalo (SEMA / ANA 88690050)",
+  "tipo": "lagoa",
+  "lat": -31.8111,
+  "lon": -52.3892,
+  "origem": "ana",
+  "codigo_externo": "88690050",
+  "provisorio": 0,
+  "referencia": "Régua da SEMA (m)",
+  "max_sem_nivel_min": 240
+ }
+]

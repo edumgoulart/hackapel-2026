@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pelotas Resiliente — nível d'água</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+<!-- O mapa ocupa a tela; o resto são cartões por cima. A lógica (estado, mancha, avisos) vem pronta da API
+     (/api/situacao); o front só desenha. Código em /static/js, um módulo por pedaço da tela. -->
+<div id="mapa" aria-label="Mapa de Pelotas"></div>
+
+<nav id="chips" aria-label="Camadas do mapa"></nav>
+
+<!-- painel dev (Shift+D): troca números e parâmetros sem gravar nada -->
+<button id="btn-dev" title="Painel dev (Shift+D)" aria-label="Painel dev">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+</button>
+<section id="dev" class="cartao" aria-label="Painel dev"></section>
+
+<section id="painel" class="cartao" aria-live="polite">
+  <div class="alca" aria-hidden="true"></div>
+  <div class="cab"><h2>Alertas ativos</h2><span class="n"></span>
+    <button class="recolher" aria-label="Recolher alertas" aria-expanded="true" title="Recolher">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg>
+    </button></div>
+  <div class="corpo"><div class="vazio">carregando…</div></div>
+</section>
+
+<!-- painel da estação: abre ao clicar num sensor (ou num alerta) -->
+<section id="estacao" class="cartao" aria-label="Estação"></section>
+
+<footer id="rodape" class="cartao"></footer>
+
+<div id="controles">
+  <button id="btn-marcar" title="Marcar sensor novo no mapa" aria-label="Marcar sensor novo no mapa">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><path d="M12 7v6M9 10h6"/></svg>
+  </button>
+  <button class="zoom" id="btn-mais" title="Aproximar" aria-label="Aproximar">+</button>
+  <button class="zoom" id="btn-menos" title="Afastar" aria-label="Afastar">−</button>
+  <button id="btn-tela" title="Tela cheia" aria-label="Tela cheia">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/></svg>
+  </button>
+</div>
+
+<div id="aviso-mira" class="cartao">Clique no mapa onde vai o sensor · <b>Esc</b> cancela</div>
+<form id="novo" class="cartao" autocomplete="off">
+  <h3>Sensor novo</h3>
+  <p class="onde"></p>
+  <label>Nome <input name="nome" required maxlength="80"></label>
+  <label>Tipo
+    <select name="tipo">
+      <option value="canal">Canal</option><option value="arroio">Arroio</option>
+      <option value="lagoa">São Gonçalo / lagoa</option><option value="casa_bombas">Casa de bombas</option>
+    </select>
+  </label>
+  <div class="acoes"><button type="button" class="botao" data-acao="cancelar">Cancelar</button>
+    <button type="submit" class="botao" style="background:#1d2329;color:#fff;border-color:#1d2329">Salvar</button></div>
+</form>
+
+<script type="module" src="/static/js/main.js"></script>
+</body>
+</html>

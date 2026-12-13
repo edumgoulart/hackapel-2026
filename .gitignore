@@ -28,3 +28,6 @@ Thumbs.db
 # Segredos
 .env
 .env.*
+
+# Banco local da plataforma
+plataforma/dados/

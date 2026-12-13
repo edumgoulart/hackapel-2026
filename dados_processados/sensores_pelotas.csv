@@ -1,0 +1,45 @@
+nome,operador,tipo,curso_dagua,lat,lon,coord_aproximada,status_12dez2026,acesso
+Pelotas - Colônia Z3 (DCRS-00039 / ANA 87953000),Defesa Civil RS,nível+chuva+vento,Lagoa dos Patos,-31.7023,-52.1566,não,ativa (0.46 m às 17h50),DCRS GraphQL; ANA DadosHidrometeorologicos
+Capão do Leão - Eclusa (DCRS-00063 / ANA 88690051),Defesa Civil RS,nível+chuva+vento,Canal São Gonçalo,-31.8109,-52.3890,não,ativa no DCRS (0.67 m); ANA nunca teve dados,DCRS GraphQL
+Eclusa São Gonçalo (ANA 88690050),SEMA-RS,nível+chuva,Canal São Gonçalo,-31.8111,-52.3892,não,ativa (103 cm; 15 min),ANA DadosHidrometeorologicos
+Pelotas - Arroio Pelotas (DCRS-00062 / ANA 88851000),Defesa Civil RS,nível+chuva+vento,Arroio Pelotas (zona rural; ~20 km ao norte do centro),-31.5928,-52.4115,não,ativa no DCRS (19.13 m); na ANA só chuva desde 16/08/2026,DCRS GraphQL
+Turuçu (DCRS-00126 / ANA 87929995),Defesa Civil RS,nível+chuva+vento,Arroio Turuçu,-31.4112,-52.1681,não,ativa (14.51 m),DCRS GraphQL; ANA
+Arroio Grande - Santa Isabel do Sul (DCRS-00111 / ANA 88406000),Defesa Civil RS,nível+chuva+vento,Canal São Gonçalo (entrada da Lagoa Mirim),-32.1202,-52.6001,não,ativa (1.23 m),DCRS GraphQL; ANA
+Rio Grande (DCRS-00038 / ANA 87979800),Defesa Civil RS,nível+chuva+vento,Lagoa dos Patos,-32.0275,-52.1021,não,ativa (0.45 m),DCRS GraphQL; ANA
+São Lourenço do Sul (DCRS-00045 / ANA 87920990),Defesa Civil RS,nível+chuva+vento,Lagoa dos Patos,-31.3774,-51.9599,não,ativa (0.49 m),DCRS GraphQL; ANA
+São Lourenço do Sul - Arroio São Lourenço (DCRS-00040 / ANA 87920600),Defesa Civil RS,nível+chuva+vento,Arroio São Lourenço,-31.3045,-52.0938,não,ativa,DCRS GraphQL; ANA
+Cerrito - Pedro Osório (DCRS-00052 / ANA 88640951),Defesa Civil RS,nível+chuva+vento,Rio Piratini,-31.8605,-52.8168,não,ativa (12.65 m),DCRS GraphQL; ANA
+Piratini - Cerrito (DCRS-00042 / ANA 88549001),Defesa Civil RS,nível+chuva+vento,Rio Piratini,-31.7192,-52.9010,sim,ativa; a ANA cadastra -31.8606 -52.8169,DCRS GraphQL; ANA
+Piratini - Herval (DCRS-00051 / ANA 88579700),Defesa Civil RS,nível+chuva+vento,Arroio Basílio,-31.8754,-53.0277,não,ativa,DCRS GraphQL
+Arroio Grande (DCRS-00050 / ANA 88370010),Defesa Civil RS,nível+chuva+vento,Arroio Grande,-32.2387,-53.0891,não,ativa,DCRS GraphQL; ANA
+Ponte Rio Piratini (ANA 88640950),UFPel,nível,Rio Piratini,-31.8603,-52.8167,não,ativa (188 cm),ANA DadosHidrometeorologicos
+Laranjal (ANA 87955001),UFPel,nível,Lagoa dos Patos,-31.7725,-52.2253,não,esparsa; última leitura 21/10/2026,ANA DadosHidrometeorologicos
+FURG sensor_7 Pelotas (Laranjal),FURG/Portos RS,nível,Lagoa dos Patos,-31.7719,-52.2232,não,ativa (15.9 cm; 30 min),API não oficial /dados/sensor_7
+FURG sensor_1 CCMAR,FURG/Portos RS,nível,Lagoa dos Patos (Rio Grande),-32.0274,-52.1021,não,ativa,API não oficial /dados/sensor_1
+FURG sensor_8 Saco da Mangueira,FURG/Portos RS,nível,Saco da Mangueira,-32.0509,-52.1099,não,ativa,API não oficial /dados/sensor_8
+FURG sensor_2 São Lourenço do Sul,FURG/Portos RS,nível,Lagoa dos Patos,-31.3691,-51.9613,não,ativa,API não oficial /dados/sensor_2
+FURG sensor_4 São José do Norte,FURG/Portos RS,nível,Lagoa dos Patos (canal),-32.0131,-52.0440,não,ativa,API não oficial /dados/sensor_4
+IOC rig2 Rio Grande,IOC SLSMF,nível,Barra de Rio Grande,-32.1667,-52.0939,não,ativa (radar; 1 min; zero arbitrário),IOC service.php
+Porto de Pelotas (ANA 88810100),Prefeitura de Pelotas,nível,Canal São Gonçalo,-31.7822,-52.3333,não,parada: dados só de 10/05 a 07/10/2024,ANA
+Monitoramento São Gonçalo - Anglo (ThingSpeak 2541390),UFPel HidroSens,nível,Canal São Gonçalo,-31.780,-52.326,sim,parada desde 18/09/2024,ThingSpeak API
+Trapiche Laranjal (ThingSpeak 2544062),UFPel HidroSens,nível,Lagoa dos Patos,-31.7723,-52.2250,não,parada desde 28/07/2024,ThingSpeak API
+HidroSens Arroio Pelotas (ultrassônico; out/2024),UFPel HidroSens,nível,Arroio Pelotas,-31.755,-52.285,sim,painel fora do ar (domínio sem DNS),ThingsBoard
+HidroSens Estação Laranjal (radar),UFPel HidroSens,nível,Lagoa dos Patos,-31.7723,-52.2250,sim,painel público pede login,tb.labhidrosens.com
+CEMADEN Arroio Pelotas (431440709H),CEMADEN,nível,Arroio Pelotas,-31.7534,-52.2869,não,cadastrada mas sem leitura (nível nulo),resources.cemaden.gov.br/dados/327mi_24.json
+Ponte Cordeiro de Farias (ANA 88850000),SGB/ANA,nível,Arroio Pelotas,-31.5736,-52.4625,não,régua convencional; último mês publicado jun/2026,ANA HidroSerieHistorica
+Passo dos Carros (ANA 88750000),SGB/ANA,nível,Arroio Fragata,-31.7139,-52.4767,não,régua convencional; último mês publicado jun/2026,ANA HidroSerieHistorica
+Laranjal (ANA 87955000),SGB/ANA,nível,Lagoa dos Patos,-31.7725,-52.2253,não,réguas arrancadas em 2024; série até jun/2026,ANA HidroSerieHistorica
+São Lourenço (ANA 87921000),SGB/ANA,nível,Lagoa dos Patos,-31.3778,-51.9589,não,régua convencional; último mês publicado jun/2026,ANA HidroSerieHistorica
+Pedro Osório (ANA 88641000),SGB/ANA,nível,Rio Piratini,-31.8633,-52.8161,não,régua convencional; último mês publicado jun/2026,ANA HidroSerieHistorica
+Ponte Arroio Turuçu (ANA 87237000),SEMA-RS,nível+chuva,Arroio Turuçu,-31.3678,-52.2928,não,parada desde 02/2023,ANA
+Régua SANEP no Porto,SANEP,nível,Canal São Gonçalo,-31.782,-52.333,sim,leitura manual divulgada pela Prefeitura,sem API
+CEMADEN G2-Fragata (7358 / 431440701A),CEMADEN,chuva,,-31.7522,-52.3779,não,ativa,getJson2 + 311_24.json
+CEMADEN G2-Centro (7359 / 431440702A),CEMADEN,chuva,,-31.7700,-52.3425,não,ativa,getJson2 + 311_24.json
+CEMADEN G2-Areal (7360 / 431440703A),CEMADEN,chuva,,-31.7468,-52.3175,não,ativa,getJson2 + 311_24.json
+CEMADEN G2-Colônia Z3 (7361 / 431440704A),CEMADEN,chuva,,-31.6932,-52.1605,não,ativa,getJson2 + 311_24.json
+CEMADEN G2-Sinott (7362 / 431440705A),CEMADEN,chuva,,-31.6513,-52.3598,não,ativa,getJson2 + 311_24.json
+CEMADEN Capão do Leão Centro (8916),CEMADEN,chuva,,-31.7644,-52.7645,sim,ativa; coordenada do cadastro parece errada,getJson2 + 311_24.json
+INMET A887 Capão do Leão (Pelotas),INMET,chuva+vento,,-31.8025,-52.4072,não,ativa (horária); velocidade do vento vazia em 12/12,tempo.inmet.gov.br (API com token)
+METAR SBPK Aeroporto de Pelotas,DECEA,vento,,-31.717,-52.328,não,ativa (horária),aviationweather.gov API
+Estação Agroclimatológica de Pelotas,Embrapa/UFPel,chuva+vento,,-31.80,-52.41,sim,boletim mensal em PDF,agromet.cpact.embrapa.br
+Rede GPHidro da bacia do Arroio Pelotas (10 pluviógrafos + 1 meteorológica + 2 de nível),UFPel GPHidro,nível+chuva,Arroio Pelotas e afluentes (ex.: Caneleira),-31.55,-52.50,sim,pesquisa; sem acesso público,contato com o laboratório

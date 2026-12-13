@@ -7,8 +7,12 @@ pyogrio
 pyproj
 rasterio
 numpy
+scipy
 matplotlib
 lxml
+# plataforma (API)
+fastapi
+uvicorn[standard]
 # transcrição (opcional; GPU NVIDIA recomendada)
 faster-whisper
 nvidia-cublas-cu12

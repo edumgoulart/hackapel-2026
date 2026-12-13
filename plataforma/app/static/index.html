@@ -16,11 +16,14 @@
 
 <nav id="chips" aria-label="Camadas do mapa"></nav>
 
-<!-- painel dev (Shift+D): troca números e parâmetros sem gravar nada -->
-<button id="btn-dev" title="Painel dev (Shift+D)" aria-label="Painel dev">
-  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+<!-- aba Simular (Shift+D): o que acontece se chove, se um canal sobe ou se a lagoa enche. Nada é gravado. -->
+<button id="btn-sim" class="cartao" title="Simular uma cheia (Shift+D)">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/><path d="M9 14.5a3 3 0 0 0 3 3"/></svg>
+  <span>Simular</span>
 </button>
-<section id="dev" class="cartao" aria-label="Painel dev"></section>
+<section id="sim" class="cartao" aria-label="Simulação"></section>
+<div id="faixa-sim" hidden><span><b>SIMULAÇÃO</b> · nada aqui está acontecendo de verdade</span>
+  <button>Voltar ao real</button></div>
 
 <section id="painel" class="cartao" aria-live="polite">
   <div class="alca" aria-hidden="true"></div>

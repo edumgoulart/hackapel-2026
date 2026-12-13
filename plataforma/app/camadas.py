@@ -294,6 +294,19 @@ def saude_geojson() -> dict:
     return json.loads(g.to_json(drop_id=True))
 
 
+@lru_cache
+def escolas_geojson() -> dict:
+    """Escolas do kit (estaduais, municipais e particulares) e faculdades/ensino técnico do OpenStreetMap."""
+    g = gpd.read_file(GPKG, layer="equipamentos")
+    g = g[g.tipo.str.startswith("Escola")][["nome", "tipo", "altitude_m", "alagado_2024", "geometry"]].to_crs(4326)
+    g["altitude_m"] = g.altitude_m.round(1)
+    escolas = json.loads(g.to_json(drop_id=True))
+    fac = config.RAIZ_REPO / "dados_processados" / "osm_faculdades.geojson"
+    if fac.exists():
+        escolas["features"] += json.loads(fac.read_text(encoding="utf-8"))["features"]
+    return escolas
+
+
 def sugestoes_sensores() -> list:
     """Pontos onde ainda faltam sensores (plataforma/sugestoes_sensores.json, gerado por analise/sugerir_sensores.py)."""
     p = config.PASTA / "sugestoes_sensores.json"

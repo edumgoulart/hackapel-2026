@@ -172,7 +172,7 @@
   "referencia": "Altura da água acima do fundo"
  },
  {
-  "id": "ana-88851000",
+  "id": "ana-88851000", "ativo": 0,
   "nome": "Arroio Pelotas — zona rural (estação DC-RS / ANA 88851000)",
   "tipo": "arroio",
   "lat": -31.5928,
@@ -184,7 +184,7 @@
   "max_sem_nivel_min": 240
  },
  {
-  "id": "ana-88690050",
+  "id": "ana-88690050", "ativo": 0,
   "nome": "Eclusa do São Gonçalo (SEMA / ANA 88690050)",
   "tipo": "lagoa",
   "lat": -31.8111,

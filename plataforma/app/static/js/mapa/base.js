@@ -6,7 +6,7 @@ import { NIVEIS_ZOOM, cls, esc } from "../util.js";
 
 // ordem das camadas, de baixo para cima. As BRs passam por cima da água (pontes);
 // as manchas de risco ficam abaixo dos rios para o rio continuar visível; sensores no markerPane (600).
-const PANES = { cidade: 290, agua: 300, tematicas: 320, ruas: 330, zonas: 340, bairros: 345, atencao: 355, perigo: 358, alagado: 362,
+const PANES = { cidade: 290, agua: 300, tematicas: 320, ruas: 330, zonas: 340, bairros: 345, atencao: 355, perigo: 358, alagado: 362, simulacao: 363, compara: 364,
   regiao: 380, rios: 420, vias: 430, contorno: 440, rotulos: 450, vento: 560 };
 
 export function criarMapa(elemento) {

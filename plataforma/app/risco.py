@@ -40,35 +40,75 @@ def _versao() -> float:
 
 
 @lru_cache(maxsize=4)
-def _modelos(versao: float) -> dict:
+def _dados(versao: float) -> tuple[dict, dict]:
+    """(sensores, cenários). Cenário = mancha sem divisão entre sensores: bacia inteira, cidade, lagoa com/sem dique.
+
+    Acima do limite do sensor (a mancha dele começaria a bater na borda do trecho, como uma parede reta), a curva e a
+    mancha do sensor passam a ser as da bacia dele no mesmo nível: a água já não cabe no trecho que ele representa."""
     if not versao:
-        return {}
+        return {}, {}
     c = sqlite3.connect(f"file:{MANCHAS}?mode=ro", uri=True)
+    curva = lambda sid: {r[0]: {"casas": r[1], "escolas": r[2], "saude": r[3], "area_km2": r[4]} for r in c.execute(
+        "SELECT nivel_cm, casas, escolas, saude, area_km2 FROM manchas WHERE sensor_id=? ORDER BY nivel_cm", (sid,))}
+    tabelas = {r[0] for r in c.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+    cen = {}
+    if "cenarios" in tabelas:
+        for cid, tipo, nome, nmin, nmax, passo in c.execute("SELECT id, tipo, nome, nivel_min_m, nivel_max_m, passo_m FROM cenarios"):
+            cen[cid] = {"id": cid, "tipo": tipo, "nome": nome, "nivel_min_m": nmin, "nivel_max_m": nmax, "passo_m": passo,
+                        "curva": curva(cid)}
+    colunas = {r[1] for r in c.execute("PRAGMA table_info(modelos)")}
+    extra = "nivel_limite_m, bacia" if "bacia" in colunas else "NULL, NULL"
     out = {}
-    for sid, modelo, cota, nmin, nmax, passo in c.execute(
-            "SELECT sensor_id, modelo, cota_perigo_m, nivel_min_m, nivel_max_m, passo_m FROM modelos"):
-        curva = c.execute("SELECT nivel_cm, casas, escolas, saude, area_km2 FROM manchas WHERE sensor_id=? ORDER BY nivel_cm",
-                          (sid,)).fetchall()
+    for sid, modelo, cota, nmin, nmax, passo, lim, bacia in c.execute(
+            f"SELECT sensor_id, modelo, cota_perigo_m, nivel_min_m, nivel_max_m, passo_m, {extra} FROM modelos"):
+        cv = curva(sid)
+        lim_cm = None
+        if modelo == "canal" and bacia in cen:
+            lim_cm = 0 if lim is None else round(lim * 100)
+            for cm, v in cen[bacia]["curva"].items():
+                if cm > lim_cm and cm in cv:
+                    cv[cm] = {**v, "da_bacia": True}
         out[sid] = {"modelo": modelo, "cota_perigo_m": cota, "nivel_min_m": nmin, "nivel_max_m": nmax, "passo_m": passo,
-                    "curva": {r[0]: {"casas": r[1], "escolas": r[2], "saude": r[3], "area_km2": r[4]} for r in curva}}
+                    "nivel_limite_m": None if lim_cm is None else lim_cm / 100, "bacia": bacia if lim_cm is not None else None,
+                    "curva": cv}
     c.close()
-    return out
+    return out, cen
 
 
 def modelos() -> dict:
-    return _modelos(_versao())
+    return _dados(_versao())[0]
+
+
+def cenarios() -> dict:
+    return _dados(_versao())[1]
+
+
+def _chave(versao: float, sensor_id: str, nivel_cm: int) -> str:
+    """Onde está a mancha: a do sensor, ou a da bacia dele se o nível passou do limite do trecho."""
+    m = _dados(versao)[0].get(sensor_id)
+    if m and m["bacia"] and m["nivel_limite_m"] is not None and nivel_cm > round(m["nivel_limite_m"] * 100):
+        return m["bacia"]
+    return sensor_id
 
 
 @lru_cache(maxsize=1024)
-def _geojson(versao: float, sensor_id: str, nivel_cm: int) -> str | None:
+def _bruto(versao: float, chave: str, nivel_cm: int) -> str | None:
     c = sqlite3.connect(f"file:{MANCHAS}?mode=ro", uri=True)
-    r = c.execute("SELECT geojson FROM manchas WHERE sensor_id=? AND nivel_cm=?", (sensor_id, nivel_cm)).fetchone()
+    r = c.execute("SELECT geojson FROM manchas WHERE sensor_id=? AND nivel_cm=?", (chave, nivel_cm)).fetchone()
     c.close()
     return r and r[0]
 
 
+def _geojson(versao: float, sensor_id: str, nivel_cm: int) -> str | None:
+    return _bruto(versao, _chave(versao, sensor_id, nivel_cm), nivel_cm)
+
+
 def mancha_geojson(sensor_id: str, nivel_cm: int) -> str | None:
     return _geojson(_versao(), sensor_id, nivel_cm) if _versao() else None
+
+
+def cenario_geojson(cenario_id: str, nivel_cm: int) -> str | None:
+    return _bruto(_versao(), cenario_id, nivel_cm) if _versao() else None
 
 
 @lru_cache(maxsize=256)
@@ -230,6 +270,11 @@ def situacao(c, ajustes: dict | None = None) -> dict:
         if aj and aj.get("rajada_kmh") is not None:
             v["rajada_kmh"] = float(aj["rajada_kmh"])
             v.setdefault("de_onde", "SE")
+        if aj and aj.get("vento_kmh") is not None:  # simulação: vento médio e direção
+            v.update(vel_kmh=float(aj["vento_kmh"]), fonte="simulado", origem="simulação", ts=analise.ts(agora))
+        if aj and aj.get("dir_graus") is not None:
+            d = float(aj["dir_graus"]) % 360
+            v.update(dir_graus=d, de_onde=["N", "NE", "L", "SE", "S", "SO", "O", "NO"][round(d / 45) % 8])
         item = {
             "id": s["id"], "nome": s["nome"], "curto": curto, "tipo": s["tipo"], "lat": s["lat"], "lon": s["lon"],
             "curso_dagua": s["curso_dagua"], "subbacia": s["subbacia"], "provisorio": bool(s["provisorio"]),
@@ -280,7 +325,7 @@ def _avisos_do_sensor(x: dict, abertos) -> list[dict]:
                       f"{x['curto']} pode chegar nas casas {quando}")
         detalhe = [nivel, ritmo]
         if eta:
-            detalhe.append(f"Previsão: {_fmt(x['nivel_previsto_m'])} m · nas casas às {pv['eta_hora']}")
+            detalhe.append(f"Previsão: {_fmt(x['nivel_previsto_m'])} m · cota de inundação às {pv['eta_hora']}")
         if (pv.get("chuva_prev_6h_mm") or 0) >= 5:
             detalhe.append(f"{pv['chuva_prev_6h_mm']:.0f} mm previstos em 6 h")
         alagado = x.get("alagado") or {}

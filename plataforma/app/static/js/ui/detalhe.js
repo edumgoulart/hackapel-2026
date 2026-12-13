@@ -117,7 +117,7 @@ export function criarDetalhe(el, { aoFechar, aoApagar, parametros }) {
         <div><small>Nível agora</small><b class="destaque">${s.nivel_m != null ? `${num(s.nivel_m)}<small> m</small>` : "—"}</b></div>
         <div><small>Ritmo</small><b>${s.variacao_cm_h != null ? `${setaTexto[s.tendencia] || ""} ${num(Math.abs(s.variacao_cm_h), 1)}<small> cm/h</small>` : "—"}</b></div>
         <div><small>Acima do normal</small><b>${s.acima_do_normal_m != null ? `${s.acima_do_normal_m >= 0 ? "+" : "−"}${num(Math.abs(s.acima_do_normal_m))}<small> m</small>` : "—"}</b></div>
-        <div><small>Água nas casas</small><b style="color:${pv?.eta_h != null ? (ESTADO[s.estado]?.cor || "inherit") : "inherit"}">${eta}</b></div>
+        <div><small>Atinge a cota de inundação</small><b style="color:${pv?.eta_h != null ? (ESTADO[s.estado]?.cor || "inherit") : "inherit"}">${eta}</b></div>
         <div><small>Chuva prevista 6 h</small><b>${pv ? `${inteiro(pv.chuva_prev_6h_mm)}<small> mm</small>` : "—"}</b></div>
       </div>
       <div class="grafico g-serie"><p class="sem">carregando…</p></div>
@@ -143,7 +143,7 @@ export function criarDetalhe(el, { aoFechar, aoApagar, parametros }) {
       fmtY: v => num(v, 2), fmtX: x => { const d = new Date(x); return x === t0 && minutosDesde(s.nivel_em) < 120 ? "agora" : `${z(d.getDate())}/${z(d.getMonth() + 1)} ${z(d.getHours())}h`; },
       ticksX: (a, b) => g ? [a, a + (t0 - a) / 3, a + (t0 - a) * 2 / 3, t0, b] : [a, (a + t0) / 2, t0, b],
       marcas: t0 ? [{ x: t0, rotulo: "", cor: "#c9cdd1" }] : [],
-      linhasH: cota != null ? [{ y: cota, rotulo: `${s.modelo ? "água nas casas" : "1 m acima do normal"} (${metros(cota)})`, cor: ALAGADO.borda }] : [],
+      linhasH: cota != null ? [{ y: cota, rotulo: `${s.modelo ? "cota de inundação" : "1 m acima do normal"} (${metros(cota)})`, cor: ALAGADO.borda }] : [],
       dica: q => q.prev ? `previsão ${(() => { const d = new Date(q.x); return `${z(d.getHours())}:${z(d.getMinutes())}`; })()} · <b>${metros(q.y)}</b>`
                         : `${dataHora(q.ts)} · <b>${metros(q.y)}</b>` });
   }
@@ -227,7 +227,7 @@ export function criarDetalhe(el, { aoFechar, aoApagar, parametros }) {
       <div class="numeros">
         <div><small>Já alagado</small><b style="color:${a ? ALAGADO.borda : "inherit"}">${a ? `~${inteiro(a.casas)}<small> casas</small>` : "nada"}</b></div>
         <div><small>Zona de aviso (pico previsto)</small><b>${m ? `~${inteiro(m.casas)}<small> casas</small>` : "—"}</b>${m ? `<small>${m.escolas || 0} escolas · ${m.saude || 0} saúde</small>` : ""}</div>
-        <div><small>Alerta a partir de</small><b>${s.cota_perigo_m != null ? u(s.cota_perigo_m) : "—"}</b><small>${lagoa ? "na régua" : "acima do normal do canal"}</small></div>
+        <div><small>Cota de inundação</small><b>${s.cota_perigo_m != null ? u(s.cota_perigo_m) : "—"}</b><small>${lagoa ? "na régua" : "acima do normal do canal"}</small></div>
       </div>
       <div class="grafico g-curva"><p class="sem">carregando…</p></div>
       <p class="fonte-tempo nota-curva">Casas dentro da mancha para cada nível. ${lagoa ? "Nível na régua (mesmo zero do LIDAR)." : "Subida acima do normal do canal."}</p>`;
@@ -238,7 +238,7 @@ export function criarDetalhe(el, { aoFechar, aoApagar, parametros }) {
     // abaixo dela a conta de casas não é confiável e o modelo não alerta. O gráfico mostra essa faixa como incerta.
     const abaixo = k.curva.filter(p => p.nivel_m < k.cota_perigo_m - 1e-9);
     const incerto = abaixo.length && abaixo.at(-1).casas >= 10;
-    const marcas = [{ x: k.cota_perigo_m, rotulo: incerto ? "alerta" : "começa a pegar casas", cor: ALAGADO.borda, tracejada: true }];
+    const marcas = [{ x: k.cota_perigo_m, rotulo: "cota de inundação", cor: ALAGADO.borda, tracejada: true }];
     if (incerto) c.querySelector(".nota-curva").insertAdjacentText("beforeend",
       ` Abaixo de ${u(k.cota_perigo_m)} a diferença de altura fica dentro do erro do LIDAR (~30 cm): o modelo não sabe se a casa está acima ou abaixo da água, então não conta para o alerta.`);
     if (s.entrada_modelo_m != null) marcas.push({ x: Math.min(Math.max(s.entrada_modelo_m, k.nivel_min_m), k.nivel_max_m),

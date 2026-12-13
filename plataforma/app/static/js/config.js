@@ -30,6 +30,10 @@ export const INICIO = { centro: [-31.755, -52.33], zoom: 13 };
 export const ZOOM_ROTULO_SENSOR = 12.5;   // abaixo disso, só a bola do sensor
 export const ATUALIZA_MS = 10_000;        // situação (sensores e avisos)
 export const ATUALIZA_VENTO_MS = 10 * 60_000;
+// Vento no mapa só na beira da lagoa: é onde ele represa a água (HARDWARE_ESTACAO.md, 5.1).
+// Sensores: Trapiche do Laranjal e Pontal da Barra (pelo começo do id); seta solta: estação da DC-RS na Colônia Z3.
+export const VENTO_RIBEIRINHO = { sensores: ["trapiche", "pontal"], estacoes: ["dcrs-z3"] };
+export const temVento = s => VENTO_RIBEIRINHO.sensores.some(p => s.id.startsWith(p));
 
 // Camadas dos botões do topo. Cada uma só é baixada da API na primeira vez que liga.
 // (As rotas de 2024, do mapa de risco e das sugestões continuam na API, só não têm botão.)
@@ -39,11 +43,11 @@ const dique = p => p.local_dique === "Dentro do Dique"
 export const TEMATICAS = [
   // Cotas do Decreto 7.072/2025: terreno abaixo de 2 m / 4 m de altitude. Dito pelo que importa: até onde a água
   // chega se a lagoa (régua do Porto, no São Gonçalo) subir até ali. Em maio de 2024 ela chegou a 3,13 m.
-  { id: "cota2", nome: "Alaga com a lagoa a 2 m", cor: "#8DBBE8", url: "/api/camadas/cotas?ate_m=2", padrao: true,
+  { id: "cota2", nome: "Alaga com a lagoa a 2 m", cor: "#8DBBE8", url: "/api/camadas/cotas?ate_m=2", padrao: false, soSimulacao: true,
     explica: "Terreno abaixo de 2 m de altitude: fica embaixo d'água se a lagoa chegar a 2 m na régua do Porto (em maio de 2024 chegou a 3,13 m)",
     estilo: { color: "#5d93cf", weight: 1, dashArray: "4 3", fillColor: "#8DBBE8", fillOpacity: .38 },
     dica: p => `<b>Alaga com a lagoa a 2 m</b> (terreno abaixo de 2 m)<br>${dique(p)}` },
-  { id: "cota4", nome: "Alaga com a lagoa a 4 m", cor: "#B7D2EE", url: "/api/camadas/cotas?ate_m=4", padrao: false,
+  { id: "cota4", nome: "Alaga com a lagoa a 4 m", cor: "#B7D2EE", url: "/api/camadas/cotas?ate_m=4", padrao: false, soSimulacao: true,
     explica: "Terreno abaixo de 4 m de altitude: fica embaixo d'água se a lagoa chegar a 4 m na régua do Porto (em maio de 2024 chegou a 3,13 m)",
     estilo: { color: "#8fb4dc", weight: 1, dashArray: "4 3", fillColor: "#B7D2EE", fillOpacity: .32 },
     dica: p => `<b>Alaga com a lagoa a ${p.faixa === "0-2m" ? "2 m" : "4 m"}</b> (terreno ${p.faixa === "0-2m" ? "abaixo de 2 m" : "entre 2 e 4 m"})<br>${dique(p)}` },
@@ -51,6 +55,9 @@ export const TEMATICAS = [
     explica: "Casas com o chão até 1 m acima da água do canal ou arroio mais próximo (relevo LIDAR)", cor: "#9b87c9", url: "/api/camadas/manchas_baixas", padrao: false,
     estilo: { color: "#9b87c9", weight: 1, opacity: .75, fillColor: "#9b87c9", fillOpacity: .3 },
     dica: p => `<b>${(p.domicilios || 0).toLocaleString("pt-BR")} casas</b> até 1 m acima do curso d'água<br>${p.curso || ""}` },
+  { id: "escolas", nome: "Escolas e faculdades", explica: "Escolas estaduais, municipais e particulares (kit) e faculdades e ensino técnico (OpenStreetMap)",
+    cor: "#c2702b", url: "/api/camadas/escolas", padrao: false, pontos: "escola",
+    dica: p => `<b>${p.nome}</b><br>${p.tipo}${p.altitude_m != null ? ` · terreno a ${String(p.altitude_m).replace(".", ",")} m` : ""}${p.alagado_2024 ? "<br>alagou em 2024" : ""}` },
   { id: "saude", nome: "UBS e hospitais", explica: "Unidades básicas de saúde e hospitais", cor: "#1f8a70", url: "/api/camadas/saude", padrao: false, pontos: "saude",
     dica: p => `<b>${p.nome}</b><br>${p.tipo}${p.altitude_m != null ? ` · terreno a ${String(p.altitude_m).replace(".", ",")} m` : ""}` },
 ];

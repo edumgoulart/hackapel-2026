@@ -1,5 +1,5 @@
 // Monta a tela e mantém tudo em dia. A lógica de risco está na API (/api/situacao); aqui só se desenha.
-import { ATUALIZA_MS, ATUALIZA_VENTO_MS, ESTADO } from "./config.js";
+import { ATUALIZA_MS, ATUALIZA_VENTO_MS, ESTADO, VENTO_RIBEIRINHO, temVento } from "./config.js";
 import { api } from "./api.js";
 import { criarMapa, carregarBase, criarEstacoesVento } from "./mapa/base.js";
 import { criarSensores } from "./mapa/sensores.js";
@@ -10,7 +10,7 @@ import { desenharAvisos } from "./ui/avisos.js";
 import { desenharRodape } from "./ui/rodape.js";
 import { criarDetalhe } from "./ui/detalhe.js";
 import { criarControles } from "./ui/controles.js";
-import { criarDev } from "./ui/dev.js";
+import { criarSimulacao } from "./ui/simular.js";
 
 const $ = s => document.querySelector(s);
 const painel = $("#painel"), corpo = $("#painel .corpo"), contador = $("#painel .n");
@@ -24,8 +24,8 @@ const manchas = criarManchas(mapa);
 const desenharVento = criarEstacoesVento(mapa);
 
 let situacao = null;
-const sensores = criarSensores(mapa, { aoClicar: id => abrir(id) });
-const dev = criarDev({ aoMudar: () => atualizar() });
+const sensores = criarSensores(mapa, { aoClicar: id => sim.clicarSensor(id) || abrir(id) });
+const sim = criarSimulacao(mapa, { aoMudar: () => atualizar(), aoAbrir: () => { if (detalhe.aberto) voltar(); }, tematicas });
 const estacao = $("#estacao");
 const detalhe = criarDetalhe(estacao, {
   parametros: () => situacao?.parametros || {},
@@ -56,7 +56,6 @@ function abrir(id) {
   document.body.classList.add("com-estacao");
   detalhe.abrir(s);
   sensores.focar(id, celular() ? [0, 0] : [estacao.offsetWidth / 2 + 10, 0]);
-  dev.selecionar(id);
 }
 
 // ---------- celular: o painel é uma gaveta que abre e fecha ----------
@@ -94,15 +93,18 @@ criarControles(mapa, { aoCriar: async s => { await atualizar(); abrir(s.id); } }
 // ---------- atualização periódica (pára quando a aba está escondida) ----------
 let timer = null, ocupado = false, deNovo = false;
 async function atualizar() {
-  if (ocupado) { deNovo = true; return; }  // pedido no meio de outro (painel dev): roda logo depois
+  if (ocupado) { deNovo = true; return; }  // pedido no meio de outro (aba Simular): roda logo depois
   ocupado = true;
   try {
-    const aj = dev.ajustes;
-    situacao = aj ? await api.simular(aj) : await api.situacao();
-    dev.receber(situacao);
+    const aj = sim.ajustes;
+    const sit = aj ? await api.simular(aj) : await api.situacao();
+    if (!!aj !== !!sim.ajustes) { deNovo = true; return; }  // abriu ou fechou a simulação no meio: pede de novo
+    situacao = sit;
+    sim.receber(situacao);
     sensores.atualizar(situacao.sensores);
     manchas.atualizar(situacao.sensores, situacao.parametros);
     desenharRodape($("#rodape"), situacao);
+    desenharSetas();
     contador.textContent = situacao.avisos.length;
     contador.style.setProperty("--cor", situacao.avisos.length ? ESTADO[situacao.avisos[0].nivel]?.cor : ESTADO.normal.cor);
     const s = detalhe.aberto && situacao.sensores.find(x => x.id === detalhe.aberto);
@@ -116,13 +118,17 @@ async function atualizar() {
   }
 }
 
+let estacoesVento = [];
+function desenharSetas() {
+  // a estação que já aparece no rótulo de um sensor não ganha seta própria; na simulação, o vento é o simulado
+  const usadas = new Set((situacao?.sensores || []).filter(temVento).map(s => s.vento?.origem).filter(Boolean));
+  const v = sim.vento;
+  desenharVento(estacoesVento.filter(e => VENTO_RIBEIRINHO.estacoes.includes(e.id) && !usadas.has(e.id))
+    .map(e => v ? { ...e, ...v } : e).filter(e => e.dir_graus != null && e.vel_kmh != null));
+}
 async function atualizarVento() {
-  try {
-    const estacoes = await api.vento();
-    // a estação que já aparece no rótulo de um sensor não ganha seta própria
-    const usadas = new Set((situacao?.sensores || []).map(s => s.vento?.origem).filter(Boolean));
-    desenharVento(estacoes.filter(e => !usadas.has(e.id) && e.dir_graus != null && e.vel_kmh != null));
-  } catch { /* vento é só contexto */ }
+  try { estacoesVento = await api.vento(); } catch { /* vento é só contexto */ }
+  desenharSetas();
 }
 
 function ligar() {

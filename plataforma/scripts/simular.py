@@ -15,6 +15,7 @@ import json
 import math
 import random
 import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
@@ -56,10 +57,12 @@ def main():
     sensores = [s for s in chamar(a.base, "GET", "/api/situacao")["sensores"]
                 if s["origem"] == "proprio" and not s["id"].startswith("replay")]
     for s in sensores:
-        base = 1.2 if s["tipo"] == "lagoa" else random.uniform(0.3, 0.9)
+        # o normal de cada sensor depende só do id: rodar de novo (com qualquer --horas) dá o mesmo normal
+        rs = random.Random(f"{a.semente}-{s['id']}")
+        base = 1.2 if s["tipo"] == "lagoa" else rs.uniform(0.3, 0.9)
         cota = s.get("cota_perigo_m")
         if cota and s.get("modelo") == "lagoa":
-            base = min(base, cota - random.uniform(0.6, 0.9))  # régua normal: longe das casas
+            base = min(base, cota - rs.uniform(0.6, 0.9))  # régua normal: longe das casas
         # Quase tudo é ANTES da água chegar: o alerta sai pela previsão (app/previsao.py).
         # alagado: já 12 cm acima da cota, subindo 3 cm/h (água nas casas agora: mancha azul);
         # evento: a 10 cm da cota subindo ~6 cm/h (chega em ~2 h: perigo);
@@ -90,12 +93,22 @@ def main():
     while a.continuo:
         time.sleep(a.continuo)
         t = datetime.now(ZoneInfo("America/Sao_Paulo")).replace(tzinfo=None, microsecond=0)
-        for s in sensores:
+        for s in list(sensores):
             # quem está em evento segue subindo no mesmo ritmo; o resto oscila em volta do normal
             s["_ultimo"] += (s["_ritmo"] or 0) * a.continuo / 3600
             alvo = s["_ultimo"] if s["id"] in subindo else s["_base"] + 0.05 * math.sin(2 * math.pi * t.hour / 24)
-            r = chamar(a.base, "POST", "/api/leituras", {"sensor_id": s["id"], "fonte": "simulado", "leituras": [
-                {"ts": t.isoformat(), "nivel_m": round(alvo + random.gauss(0, 0.01), 3), **radio(s, 0)}]}, a.chave)
+            try:
+                r = chamar(a.base, "POST", "/api/leituras", {"sensor_id": s["id"], "fonte": "simulado", "leituras": [
+                    {"ts": t.isoformat(), "nivel_m": round(alvo + random.gauss(0, 0.01), 3), **radio(s, 0)}]}, a.chave)
+            except urllib.error.HTTPError as e:
+                if e.code != 404:
+                    raise
+                print(f"{t:%H:%M} {s['id']}: apagado no painel, deixa de simular", flush=True)  # e segue com os outros
+                sensores.remove(s)
+                continue
+            except urllib.error.URLError:  # servidor reiniciando: tenta de novo na próxima rodada
+                print(f"{t:%H:%M} servidor fora do ar, tenta no próximo minuto", flush=True)
+                break
             for e in r["alertas"]:
                 print(f"{t:%H:%M} {s['id']}: {e['evento']} {e['nivel']} {e.get('mensagem', e['regra'])}", flush=True)
 

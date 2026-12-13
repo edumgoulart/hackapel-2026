@@ -1,10 +1,10 @@
 // Sensores no mapa: bola com onda e seta; ao lado, nível, chuva e vento (de perto); cartão com o nome no hover.
-import { ESTADO, ORDEM_ESTADO, TENDENCIA, ZOOM_ROTULO_SENSOR } from "../config.js";
+import { ESTADO, ORDEM_ESTADO, TENDENCIA, ZOOM_ROTULO_SENSOR, temVento } from "../config.js";
 import { svgSensor, setaVento } from "../simbolos.js";
 import { cls, esc, metros, num } from "../util.js";
 
 function conteudo(s) {
-  const v = s.vento || {};
+  const v = (temVento(s) && s.vento) || {};  // vento só nas estações da beira da lagoa
   const partes = [];
   if (s.chuva_24h_mm != null) partes.push(`${Math.round(s.chuva_24h_mm)} mm`);
   if (v.vel_kmh != null) partes.push(`${Math.round(v.vel_kmh)} km/h`);

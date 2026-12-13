@@ -22,7 +22,7 @@ Na primeira vez, o banco (`plataforma/dados/plataforma.db`) é criado com os sen
 Para ter dados no mapa:
 
 ```bash
-.venv/bin/python plataforma/scripts/simular.py --horas 72 --alagado santa-barbara --evento lindoia --atencao sg-porto,dunas --continuo 60
+.venv/bin/python plataforma/scripts/simular.py --horas 72 --continuo 60   # tudo tranquilo; cheias se testam na aba Simular
 ```
 
 ```bash
@@ -70,6 +70,7 @@ ES modules sem etapa de build, em `app/static/`:
 | `js/mapa/manchas.js` | azul: o que já está alagado; vermelho/amarelo tracejado: a zona de aviso (o que a água ainda vai pegar até o pico previsto) |
 | `js/mapa/tematicas.js`, `js/ui/chips.js` | camadas do topo; cada uma só é baixada na primeira vez que liga |
 | `js/ui/avisos.js`, `js/ui/detalhe.js`, `js/ui/grafico.js` | painel "Alertas ativos" e o painel da estação: cartões Água, Vento, Tempo, Sensor e Quem a água pega |
+| `js/ui/simular.js` | aba **Simular**: chove muito (numa bacia, na cidade toda ou no Quilombo), um canal sobe, a lagoa enche (com e sem dique) |
 | `js/ui/rodape.js`, `js/ui/controles.js` | legenda, zoom, tela cheia e marcar sensor novo |
 | `js/main.js` | junta tudo; atualiza a cada 10 s e pára com a aba escondida |
 
@@ -77,17 +78,20 @@ No celular (até 720 px) o painel vira uma gaveta embaixo.
 
 ## Manchas de risco (`scripts/gerar_manchas.py`, `app/risco.py`)
 
-As manchas são **pré-calculadas** com o MDT LIDAR 2015 (reamostrado a 5 m) e ficam em `dados/manchas.sqlite`: para cada sensor e cada nível, a área alagada, quantas casas (CNEFE), escolas e unidades de saúde ela pega. O servidor só lê; o mapa baixa o polígono de um nível uma vez. Rodar de novo quando mudar ou entrar sensor (≈ 2 min, ≈ 1,6 GB de RAM):
+As manchas são **pré-calculadas** com o MDT LIDAR 2015 (reamostrado a 5 m) e ficam em `dados/manchas.sqlite`: para cada sensor e cada nível, a área alagada, quantas casas (CNEFE), escolas e unidades de saúde ela pega. O servidor só lê; o mapa baixa o polígono de um nível uma vez. **Esse arquivo não está no Git** (a pasta `dados/` é local), e o MDT de 1,4 GB também não: num clone novo, a plataforma roda sem as áreas alagadas até o script abaixo ser rodado com o MDT na pasta do kit. Rodar de novo quando mudar ou entrar sensor (≈ 30 min, ≈ 2,1 GB de RAM):
 
 ```bash
 .venv/bin/python plataforma/scripts/gerar_manchas.py
 ```
 
-- **Canal e arroio:** altura acima do fundo do canal mais próximo (até 500 m dele). Cada trecho de canal é do sensor mais perto na mesma sub-bacia (até 5 km). A entrada é **quanto a água subiu acima do normal** (mediana de 7 dias), então não precisa saber o zero de cada sensor. Só conta área ligada ao canal.
+- **Canal e arroio:** altura acima do fundo do canal mais próximo (até 500 m dele). Cada sensor representa até 1,5 km de canal para cada lado, contados seguindo o canal (não em linha reta), dividindo com o vizinho pelo caminho mais curto e sem passar para outra sub-bacia. A entrada é **quanto a água subiu acima do normal** (mediana de 7 dias), então não precisa saber o zero de cada sensor. Só conta área ligada ao canal. **Áreas baixas enchem aos poucos:** um terreno mais baixo que a borda por onde a água entra (ex.: o centro junto do Santa Bárbara, ~1 m abaixo do canal) não aparece cheio de uma vez quando a água passa a borda; molha primeiro o ponto mais fundo e fica cheio até a beira só 30 cm depois (`ENCHE_BURACO`). Na banheira pura, 10 cm a mais no canal punham 1.400 casas debaixo d'água.
 - **São Gonçalo e lagoa:** "banheira" na cota da régua, só área ligada à água grande e fora do dique (camada do Decreto 7.072/2025). Conferido com 2024: fora do dique alagaram 100% das casas abaixo de 2,5 m.
-- **Cota de perigo:** o primeiro nível em que a mancha pega 10 casas (no mínimo 0,3 m acima do normal no canal, 0,5 m na lagoa).
+- **Bacia inteira e cidade toda:** para a simulação e para o sensor que passa do limite do trecho dele. Todos os trechos com sensor de uma sub-bacia sobem juntos, sem divisão entre sensores (sem parede reta), até 500 m do canal como no sensor. Na chuva, os primeiros 20 cm de subida são a **margem baixa** (várzea do Arroio Pelotas, beiras de canal: o LIDAR não separa da água e ela já molha com vento e lagoa): a mancha e as casas contam só o que a água pega além dela. Os trechos de canal sem sensor (galerias do centro, linhas sobre a rua) ficam de fora: ali o fundo do LIDAR é o asfalto. O **limite** de cada sensor é o último nível em que a mancha dele ainda cabe no trecho; acima disso o mapa mostra a bacia.
+- **Lagoa com e sem dique:** a mesma banheira para a cidade toda, com o dique de pé e se ele falhar.
+- **Cota de inundação:** o primeiro nível em que a mancha pega 10 casas (no mínimo 0,3 m acima do normal no canal, 0,5 m na lagoa).
 - **Estado, pela previsão (`app/previsao.py`):** o nível das próximas 12 h é o de agora + o ritmo atual (que perde metade da força a cada 6 h no canal e 24 h na lagoa) + a chuva prevista nas próximas 6 h (Open-Meteo no ponto). **Perigo** se a previsão passa da cota das casas em até 3 h (ou já passou); **atenção** se passa em até 12 h; normal no resto. No mapa: **azul** (a cor da água, mais transparente) é o que já está alagado (o nível de agora passou da cota); **vermelho/amarelo tracejado** é a zona de aviso, a mancha do pico previsto sem a parte azul. A legenda fica no rodapé. Tendência: subindo ou descendo a partir de 2 cm/h; abaixo disso, variação irrelevante. Sensor sem mancha usa a mesma previsão contra 1 m acima do normal. Os coeficientes de chuva são chutes a calibrar com o histórico.
-- **Painel dev** (botão no canto de cima à esquerda, ou Shift+D): troca nível, ritmo, chuva e vento de um sensor e os parâmetros da previsão; o mapa reage na hora. Usa `POST /api/situacao/simulada` e não grava nada.
+- **Aba Simular** (botão no canto de cima à esquerda, ou Shift+D): para a banca. Escolhe o caso, arrasta, vê a água no mapa, quantas casas, escolas e postos ela pega e que alertas a plataforma daria. Na chuva há uma linha do tempo: a chuva cai, o pluviômetro de cada estação soma, o nível sobe (canal, lagoa ou arroio rural, este calibrado pelo 16/08/2026) e o vento sopra (só aparece nas estações da beira da lagoa). Usa `POST /api/situacao/simulada` e não grava nada.
+- **Vento no mapa:** só no Trapiche, no Pontal da Barra e na estação da DC-RS na Colônia Z3, onde o vento represa a lagoa.
 - **Limites:** LIDAR de 2015; profundidade igual ao longo do trecho; distância em linha reta até o canal. É uma estimativa para priorizar, não um mapa oficial.
 
 ## Regras de alerta (`app/regras.py`)
@@ -107,11 +111,12 @@ Cada sensor pode trocar seus limiares (`PATCH /api/sensores/{id}`). Um alerta fi
 | Rota | O quê |
 |---|---|
 | `GET /api/situacao` | tudo que o mapa precisa: cada sensor com estado (perigo, atenção, normal, sem dado), tendência e mancha, e a lista de avisos |
-| `POST /api/situacao/simulada` | a mesma situação com números trocados (`{"sensores": {id: {nivel_m, variacao_cm_h, chuva_prev_mm, chuva_24h_mm, rajada_kmh}}, "parametros": {...}}`); nada é gravado |
-| `GET /api/manchas/{id}` e `/api/manchas/{id}/{nivel_cm}` | casas, escolas e saúde por nível; polígono de um nível (cache de 1 h). `?menos=N` tira a mancha do nível N (zona de aviso sem o que já alagou) |
+| `POST /api/situacao/simulada` | a mesma situação com números trocados (`{"sensores": {id: {nivel_m, variacao_cm_h, chuva_prev_mm, chuva_24h_mm, rajada_kmh, vento_kmh, dir_graus}}, "parametros": {...}}`); nada é gravado |
+| `GET /api/cenarios`, `/api/cenarios/mancha?id=&cm=` | cenários da aba Simular (bacia, cidade toda, lagoa com e sem dique), com a curva e os sensores de cada um; polígono de um nível |
+| `GET /api/manchas/{id}` e `/api/manchas/{id}/{nivel_cm}` | casas, escolas e saúde por nível; polígono de um nível; acima do limite do sensor, o da bacia. `?menos=N` tira a mancha do nível N (zona de aviso sem o que já alagou) |
 | `GET /api/sensores/{id}/tempo` | Open-Meteo no ponto: umidade, temperatura, pressão, chance de chuva e rajadas de hoje e das próximas 24 h (guardado 20 min) |
 | `GET /api/sensores/{id}/aparelho` | online/offline, sinal (dBm), bateria e leituras em 24 h |
-| `GET /api/camadas/alagadas_2024`, `/cotas?ate_m=2\|4`, `/risco_2024`, `/saude` | camadas em GeoJSON; 2024 e o mapa de risco ficaram sem botão no mapa (2024 vem só com a causa, sem nome nem relato) |
+| `GET /api/camadas/alagadas_2024`, `/cotas?ate_m=2\|4`, `/risco_2024`, `/saude`, `/escolas` | camadas em GeoJSON (escolas do kit + faculdades e ensino técnico do OpenStreetMap, `dados_processados/osm_faculdades.geojson`); 2024 e o mapa de risco ficaram sem botão no mapa (2024 vem só com a causa, sem nome nem relato) |
 | `GET /api/sugestoes` | pontos sugeridos para sensor, com prioridade e motivo (`analise/sugestoes_sensores.md`); os 10 já estão cadastrados |
 | `GET /api/sensores` | GeoJSON com estado (normal, atenção, alerta, sem dado) e resumo de cada sensor |
 | `GET /api/sensores/{id}/serie?horas=48&agregacao=hora` | nível médio, mínimo e máximo e chuva por hora (ou `bruto`) |
@@ -129,7 +134,10 @@ Cada sensor pode trocar seus limiares (`PATCH /api/sensores/{id}`). Um alerta fi
 
 ## O que falta
 
-- O modelo de IA de correlação: hoje `correlacao` é uma correlação simples. O lugar dele é uma nova regra em `regras.py`, usando a chuva do Open-Meteo e a série de cada sensor.
+- Ligar o modelo de IA da previsão. Ele já está escrito em `app/previsao_ia.py`: um LightGBM para todas as estações, que prevê a subida em 1, 3, 6 e 12 h (p10, p50 e p90) como correção da fórmula de `previsao.py`, e explica cada alerta. Falta histórico para treinar (hoje o banco só tem dezembro e o replay de 16/08) e guardar cada previsão de chuva do Open-Meteo sem sobrescrever. O topo do arquivo lista os passos.
 - A rede estadual da Defesa Civil (API GraphQL): só aceita a consulta exata do site e tem limite de 15 pedidos por minuto (ver `PESQUISA_RIOS_SENSORES.md`, seção 2.4).
 - Mandar o alerta para fora (WhatsApp, SMS, Defesa Civil). Hoje ele só aparece no mapa e na API.
 - Calibrar as cotas de cada sensor com o SANEP e a Defesa Civil.
+  
+  
+  

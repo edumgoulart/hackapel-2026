@@ -2,7 +2,7 @@
 import { esc } from "../util.js";
 
 export function criarChips(el, tematicas) {
-  el.innerHTML = tematicas.defs.map(t => `<button class="chip" data-id="${t.id}" style="--cor:${t.cor}"
+  el.innerHTML = tematicas.defs.filter(t => !t.soSimulacao).map(t => `<button class="chip" data-id="${t.id}" style="--cor:${t.cor}"
     aria-pressed="${tematicas.ligada(t.id)}" title="${esc(t.explica || "")}"><span class="q"></span>${esc(t.nome)}</button>`).join("");
   el.addEventListener("click", async ev => {
     const b = ev.target.closest(".chip");

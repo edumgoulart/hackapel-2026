@@ -95,7 +95,7 @@ def inserir_sensor(c, s: dict) -> dict:
     s["id"] = s.get("id") or f"{slug(s['nome'])}-{secrets.token_hex(2)}"
     cols = [k for k in ["id", "nome", "tipo", "curso_dagua", "subbacia", "lat", "lon", "origem", "codigo_externo",
                         "referencia", "nivel_atencao_m", "nivel_alerta_m", "subida_atencao_m_h", "subida_alerta_m_h",
-                        "acima_normal_atencao_m", "acima_normal_alerta_m", "max_sem_nivel_min", "provisorio"] if k in s]
+                        "acima_normal_atencao_m", "acima_normal_alerta_m", "max_sem_nivel_min", "provisorio", "ativo"] if k in s]
     c.execute(f"INSERT INTO sensores ({','.join(cols)}) VALUES ({','.join('?' * len(cols))})", [s[k] for k in cols])
     return {**s, "lugar": lugar}
 
@@ -413,7 +413,7 @@ def curva_mancha(sensor_id: str):
     m = risco.modelos().get(sensor_id)
     if not m:
         raise HTTPException(404, "Sem mancha calculada para este sensor (rode plataforma/scripts/gerar_manchas.py)")
-    return {**{k: m[k] for k in ("modelo", "cota_perigo_m", "nivel_min_m", "nivel_max_m", "passo_m")},
+    return {**{k: m[k] for k in ("modelo", "cota_perigo_m", "nivel_min_m", "nivel_max_m", "passo_m", "nivel_limite_m", "bacia")},
             "curva": [{"nivel_m": cm / 100, **v} for cm, v in sorted(m["curva"].items())]}
 
 
@@ -426,7 +426,36 @@ def mancha(sensor_id: str, nivel_cm: int, menos: int | None = None):
         raise HTTPException(404, "Nível fora da curva ou sem área alagada")
     m = risco.modelos()[sensor_id]["curva"][nivel_cm]
     corpo = '{"type":"Feature","properties":' + json.dumps({"sensor_id": sensor_id, "nivel_cm": nivel_cm, **m}) + ',"geometry":' + g + "}"
-    return Response(corpo, media_type="application/geo+json", headers={"Cache-Control": "public, max-age=3600"})
+    return Response(corpo, media_type="application/geo+json", headers={"Cache-Control": "no-cache"})
+
+
+@app.get("/api/cenarios", tags=["simulação"],
+         summary="Cenários do painel Simular: bacia inteira, cidade toda, lagoa com e sem dique, com a curva de cada um")
+def lista_cenarios(c=Depends(conexao)):
+    mods = risco.modelos()
+    ativos = c.execute("SELECT id, subbacia FROM sensores WHERE ativo=1").fetchall()
+
+    def sensores(cid, nome):  # quem está nesse cenário: os sensores da bacia, todos (cidade) ou os de lagoa
+        if cid.startswith("bacia/"):
+            return [s["id"] for s in ativos if s["subbacia"] == nome]
+        if cid == "cidade/canais":
+            return [s["id"] for s in ativos]
+        return [s["id"] for s in ativos if (mods.get(s["id"]) or {}).get("modelo") == "lagoa"]
+    return [{**{k: v for k, v in x.items() if k != "curva"}, "sensores": sensores(cid, x["nome"]),
+             "curva": [{"nivel_m": cm / 100, **v} for cm, v in sorted(x["curva"].items())]} for cid, x in risco.cenarios().items()]
+
+
+@app.get("/api/cenarios/mancha", tags=["simulação"],
+         summary="Mancha (GeoJSON) de um cenário num nível, em cm. Ex.: ?id=lagoa/sem_dique&cm=310",
+         description="Com ?menos=N, tira a mancha do nível N (na chuva: a margem baixa que já fica molhada no normal)")
+def mancha_cenario(id: str, cm: int, menos: int | None = None):
+    x = risco.cenarios().get(id)
+    if not x or cm not in x["curva"]:
+        raise HTTPException(404, "Cenário ou nível desconhecido")
+    g = risco.cenario_geojson(id, cm) if menos is None else risco.mancha_sem(id, cm, menos)
+    props = json.dumps({"id": id, "nivel_cm": cm, **x["curva"][cm]})
+    corpo = '{"type":"Feature","properties":' + props + ',"geometry":' + (g or "null") + "}"
+    return Response(corpo, media_type="application/geo+json", headers={"Cache-Control": "no-cache"})
 
 
 @app.get("/api/camadas/alagadas_2024", tags=["mapa"], summary="Áreas que alagaram em 2024 (só a causa)")
@@ -444,6 +473,11 @@ def cotas(ate_m: int = Query(2, description="2 ou 4")):
 @app.get("/api/camadas/risco_2024", tags=["mapa"], summary="Mapa de risco da Defesa Civil de 07/05/2024")
 def risco_2024():
     return camadas.risco_2024_geojson()
+
+
+@app.get("/api/camadas/escolas", tags=["mapa"], summary="Escolas (kit) e faculdades/ensino técnico (OpenStreetMap)")
+def escolas_camada():
+    return camadas.escolas_geojson()
 
 
 @app.get("/api/camadas/saude", tags=["mapa"], summary="UBS e hospitais")

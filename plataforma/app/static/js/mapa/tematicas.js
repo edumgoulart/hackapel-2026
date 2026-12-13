@@ -11,8 +11,9 @@ function pontos(tipo, dados, def) {
     : dados.features.map(f => ({ p: f.properties, ll: [f.geometry.coordinates[1], f.geometry.coordinates[0]] }));
   return L.layerGroup(lista.map(({ p, ll }) => {
     const html = tipo === "saude" ? `<div class="saude-ic">+</div>`
+      : tipo === "escola" ? `<div class="escola-ic${p.tipo === "Faculdade" || p.tipo === "Ensino técnico" ? " fac" : ""}"></div>`
       : `<div class="sugestao p${p.prioridade}">${p.prioridade}</div>`;
-    const tam = tipo === "saude" ? 18 : 26;
+    const tam = tipo === "saude" ? 18 : tipo === "escola" ? 16 : 26;
     return L.marker(ll, { pane: "rotulos", icon: L.divIcon({ className: "", iconSize: [tam, tam], html }), interactive: true })
       .bindTooltip(def.dica(p), { direction: "top", offset: [0, -10], maxWidth: 300, className: "dica-larga" });
   }));
@@ -20,7 +21,8 @@ function pontos(tipo, dados, def) {
 
 export function criarTematicas(mapa) {
   const salvo = JSON.parse(localStorage.getItem(CHAVE) || "null");
-  const ligadas = new Set(salvo ?? TEMATICAS.filter(t => t.padrao).map(t => t.id));
+  const daSim = new Set(TEMATICAS.filter(t => t.soSimulacao).map(t => t.id));  // ligadas só pela aba Simular
+  const ligadas = new Set((salvo ?? TEMATICAS.filter(t => t.padrao).map(t => t.id)).filter(id => !daSim.has(id)));
   const camadas = new Map();
 
   async function camada(def) {
@@ -36,7 +38,7 @@ export function criarTematicas(mapa) {
   async function ligar(id, quer) {
     const def = TEMATICAS.find(t => t.id === id);
     quer ? ligadas.add(id) : ligadas.delete(id);
-    localStorage.setItem(CHAVE, JSON.stringify([...ligadas]));
+    localStorage.setItem(CHAVE, JSON.stringify([...ligadas].filter(id => !daSim.has(id))));
     const c = await camada(def);
     if (ligadas.has(id)) c.addTo(mapa); else mapa.removeLayer(c);
   }

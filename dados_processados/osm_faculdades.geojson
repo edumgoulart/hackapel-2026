@@ -1,0 +1,258 @@
+{
+"type": "FeatureCollection",
+"fonte": "OpenStreetMap (amenity=university|college), © colaboradores do OSM, ODbL",
+"features": [
+{
+"type": "Feature",
+"properties": {
+"nome": "CAVG - Instituto Federal de Educação, Ciência e Tecnologia",
+"tipo": "Faculdade"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-52.309061,
+-31.716191
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nome": "SEST SENAT - Pelotas",
+"tipo": "Ensino técnico"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-52.318025,
+-31.72873
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nome": "UFPel - Campus Anglo",
+"tipo": "Faculdade"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-52.323761,
+-31.780271
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nome": "Instituto Federal Sul Riograndense",
+"tipo": "Ensino técnico"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-52.352318,
+-31.766513
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nome": "Campus II do Instituto de Ciências Humanas - UFPel",
+"tipo": "Faculdade"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-52.33892,
+-31.776187
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nome": "Universidade Católica de Pelotas Campus I",
+"tipo": "Faculdade"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-52.341362,
+-31.774477
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nome": "Faculdade de Direito da UFPel",
+"tipo": "Faculdade"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-52.342494,
+-31.775092
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nome": "UFPel Campus Capão do Leão",
+"tipo": "Faculdade"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-52.413328,
+-31.804429
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nome": "Faculdade de Tecnologia Senac Pelotas",
+"tipo": "Faculdade"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-52.338646,
+-31.77027
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nome": "Santa Margarida (UCPel)",
+"tipo": "Faculdade"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-52.342053,
+-31.774056
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nome": "Faculdade de Medicina (UFPel)",
+"tipo": "Faculdade"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-52.361368,
+-31.759325
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nome": "Centro de Pesquisas em Saúde Dr. Amilcar Gigante (UFPel)",
+"tipo": "Faculdade"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-52.339396,
+-31.756406
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nome": "UFPEL-Escola Superior de Educação Física-ESEF",
+"tipo": "Faculdade"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-52.332524,
+-31.738252
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nome": "Campus da Saúde (UCPel)",
+"tipo": "Faculdade"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-52.342492,
+-31.737462
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nome": "Anhanguera Pelotas",
+"tipo": "Faculdade"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-52.342917,
+-31.732935
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nome": "Sesc Senac Pelotas",
+"tipo": "Ensino técnico"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-52.34462,
+-31.773039
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nome": "Centro de Formação Profissional SENAI Eraldo Giacobbe",
+"tipo": "Ensino técnico"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-52.352522,
+-31.758967
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nome": "Faculdade de Odontologia (UFPel)",
+"tipo": "Faculdade"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-52.340302,
+-31.772284
+]
+}
+}
+]
+}
